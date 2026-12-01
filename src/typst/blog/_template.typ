@@ -146,15 +146,19 @@
   let img
   if url.starts-with(regex("^.*youtube|^.*youtu.be")) {
     img = youtube(url, title: title)
-  } else if url.ends-with(regex("png|jpg|jpeg|gif|webp")) {
+  }
+  else if url.ends-with(regex("mp4|webm")) {
+     img = html.elem("video", attrs: (
+       controls: "true",
+       src: url,
+       alt: alt,
+       title: title,
+     ))
+   }
+  else {// if url.ends-with(regex("png|jpg|jpeg|gif|webp")) {
     img = html.elem("img", attrs: (src: url, alt: alt, title: title))
-  } else if url.ends-with(regex("mp4|webm")) {
-    img = html.elem("video", attrs: (
-      controls: "true",
-      src: url,
-      alt: alt,
-      title: title,
-    ))
+    // todo: warn on missing suffix
+    // see https://github.com/typst/typst/issues/1322
   }
   if type(linked) == bool and linked {
     img = link(url)[#img]
