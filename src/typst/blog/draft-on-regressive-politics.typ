@@ -1,9 +1,9 @@
 #import "_template.typ": *
 #show: post.with(
-  title: "On the concept of purity in politics",
+  title: "AI Purity Politics",
   tags: (),
   draft: true,
-  date: datetime(year: 2026, month: 11, day: 30)
+  date: datetime(year: 2026, month: 11, day: 30) // TODO: UPDATE ME
 )
 
 I recently had a very large and effortful PR rejected because I disclosed AI
@@ -32,21 +32,17 @@ codebase to support modern YarnSpinner features.
 
 When I got into the codebase there was, as predicted, a lot of work to do. The
 codebase had originally shipped a rust port of the YarnSpinner compiler as well
-as a runtime and Bevy plugin. But time moves on and maintenance fell behind,
-leaving this project a major version behind. After discussion with Jan Hohenheim,
-the maintainer of the crate, we agreed that I could take a stab at it.
+as a runtime and Bevy plugin. But time moves on. The project was left a major
+version behind. After discussion with the maintainer of the
+crate, we agreed that I could take a stab at it. He warned me ahead of time that
+AI usage would likely be rejected. No problem, I thought. I'll go without.
 
-I contributed a few PRs without AI assistance, but two weeks into this journey,
+I contributed a few PRs without AI assistance but, two weeks into this journey,
 as the holidays crept up and my financial situation turned dire, I decided that
 I just didn't have it in me to trudge through all the busywork needed to migrate
-this crate on my own. So I "hired an intern." This was clearly a bad faith
-decision on my part. I probably shouldn't have done this if I wanted to remain
-in the company's good graces -- though, not to point fingers, I have seen a few
-PRs merged to the YarnSpinner project which very clearly were vibe-coded and
-cleaned up before merging. There has been discussion elsewhere about
-'stealthing' with AI usage in projects with strict AI policies. In fact, some of
-those policies explicitly amount to "if you can trick me into believing that
-it's not AI, then I'll merge it." (TODO: Sources)
+this crate on my own. So, rather than give up, I "hired an intern." This was
+clearly a bad faith decision on my part. If I wanted to remain in the company's
+good graces, I shouldn't have done that.
 
 Still, I carefully proceeded, using my judgment at every turn and writing the
 majority of the code by hand. Most of what was written by the AI were things
@@ -54,8 +50,9 @@ like tiny snippets of CI code or code-review style fixes for small bugs. Some
 tests were authored by LLMs, later edited for style and consistency. They were
 also used for semantic search and help grokking the codebase, as well as
 discussions on design, i.e. to point out any unintended consequences of my
-actions. As I've emphasized in prior writing, my style of AI usage is as an
-accelerator. I use them to help me get unstuck, not to do things for me.
+actions. As I've emphasized in prior writing, my style of AI usage is focused on
+making better code, faster. I use them to help me get unstuck, not to do things
+for me.
 
 After another week of work on this PR, in which I removed the compiler, rewrote
 large portions of the inner mechanisms, and rewrote substantial portions of the
@@ -63,8 +60,7 @@ public API, I posted this PR.
 
 I sent this in the maintainer's DMs. He, for his part, is not the author of
 YarnSpinner's YSPL or staunch anti-AI contributor policy (which is not published
-anywhere, if it exists at all), but was the original author of this crate (3
-years ago!) and current maintainer.
+anywhere, if it exists at all).
 
 #quote(block: true)[ i feel the need to preemptively apologize for the ai usage
 in this pr and any headaches it may cause you. i figured it would be better to
@@ -83,7 +79,7 @@ argue against utopian socialism and unattainable ideals of purity. ... but all
 of that is unsolicited and i hope i do not overshare.
 ]
 
-Jan was kind enough to check in with the project leads for me. This is what he
+He was kind enough to check in with the project leads for me. This is what he
 sent back, quoting them:
 
 #quote(block: true)[
@@ -112,8 +108,30 @@ choice then I want to join them.
 
 Otherwise, I will be either forking this project or switching to something else.
 
+== On contribution policies
+
+#media("/media/ai-purity-politics/hyperbaroque.webp", caption: "Hyperbaroque Christmas sale flyer", linked: true, crop: crop(16, 9, anchor.top))
+
+There has been discussion elsewhere
+e.g. on Hacker News and Lobste.rs about 'stealthing' AI usage in projects with
+strict AI policies. Most AI policies practically amount to, "if you can
+trick me into believing that it's not AI, then I'll merge it."
+The more moderate policies#footnote[
+#link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
+#link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
+#link("https://godotengine.org/article/contribution-policy-2026/")[Godot]; see
+especially the Bevy policy for a discussion on the effects of such a policy ]
+amount to something on that line. It's about maintaining quality, since you
+cannot realistically police whether or not people are contributing to your
+project with AI. I believe that any attempt to do so is not only naïve, but
+actively harmful, leading to witch-hunts and fear-mongering.
+
+There are several reasons a project might want a strict AI policy.
+Unconstrainted AI usage results in a massive deluge of slop, as we're
+all aware.
 
 == Ethics, Pragmatics, and Value Capture
+// I need to make the argument of this section clearer.
 
 #media("https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ", caption: "IT'S POWERED BY A FORSAKEN CHILD?")
 
@@ -121,10 +139,11 @@ As we all know, LLMs are powered by the torment nexus. Large-scale data centers
 \= environmental catastrophe, etc. -- you know the story by now. And I don't say
 this to brush it off, it's truly appalling stuff. But until a few weeks ago I
 was intensely value-captured. What follows in this section is a bit of
-autobiography. You'll have to forgive my sob story. Consider it an autobiography
-in the style of Derrida, which is to say, it's never really just about
-me.#footnote[For Derrida autobiography is always already an analysis of
-the relations between the individual and their conditions. Cf.
+autobiography, to explain why and how that value capture occurred. You'll have
+to forgive my sob story. Consider it an autobiography in the style of Derrida,
+which is to say, it's never really just about me.#footnote[For Derrida
+autobiography is always already an analysis of the relations between the
+individual and their conditions. Cf.
 #link("https://plato.stanford.edu/entries/derrida/")[SEP, _Derrida_], §3.
 #quote[We find the idea of auto-affection (or self-affection) in ancient Greek
 philosophy, for example in Aristotle’s definition of God as "thought thinking
@@ -136,68 +155,102 @@ the same (I am thinking about myself) is the experience of the other (insofar as
 I think about myself I am thinking of someone or something else at the same
 time)]]
 
-I am trans woman born and raised in Kansas who has traditionally worked software
-contracts and the occasional WFH W-2. I got lucky to have my start in software around
-2019, when WFH became the norm, and that I managed to stick with it for this
-long. But with recent return-to-office mentalities and the utter displacement of
-my style of work with AI-skilled contractors, it should go without saying that
-the past few years have been _extremely trepidatious._ Up to this point I have
-managed to avoid spending a substantial amount of time in the company of
-bigots, largely by staying at home. I'm no longer afforded this luxury. Attempts
-during financial downturns to get a stable 'shit job' e.g. at a local bakery
-almost always end up in consistent misgendering and debilitating anxiety
-episodes. So, circa June 2025, I felt myself pushed to use AI. I had previously
-been a 'refusenik,' but rising debts, social precariousness, and my partner's
-exhaustion pushed me to give in. Either I get a job using LLMs, I thought, or I
-die. And as much as I want to die, (BELIEVE ME), I can't do that to my daughter.
+I am trans woman born and raised in Kansas who has for the past seven years
+worked software contracts and the occasional WFH W-2. I got lucky to have my
+start in software around 2019, when WFH became the norm, and that I managed to
+stick with it for this long. But with recent return-to-office mentalities and
+the utter displacement of my style of work with AI-skilled contractors, it
+should go without saying that the past few years have been _extremely
+trepidatious._ Up to this point I have managed to avoid spending a substantial
+amount of time in the company of bigots, largely by staying at home. I'm no
+longer afforded this luxury. My attempts during financial downturns to get a stable
+'shit job' e.g. at a local bakery almost always end up in consistent
+misgendering and debilitating anxiety episodes. So, circa June 2025, I felt
+myself pushed to use AI. I had previously been a 'refusenik,' but rising debts,
+social precariousness, and my partner's exhaustion pushed me to give in. Either
+I get a job using LLMs, I thought, or I die.
 
-As I starting writing the code above, I had just gotten off contract with Microsoft
-Research. Up until I signed this contract, my primary issue with using LLMs as
-coding assistance was their efficacy. I still believed that Anthropic, at least,
-was attempting to do things
-right. As you might expect, at MS Research
-we were encouraged to use LLMs heavily. In fact, at the start, I went a bit off
-the deep-end and created an extremely vibe-coded project, my thought process
-being that I ought to see exactly how much I can get away with before I dial
-back in. The majority of the time thereafter was spent cleaning it up (though I
-would have much rather tossed it and started over, having learned something). In
-comparison with my prior LLM usage, unlimited access to frontier models was an absolutely mind-blowing
+As I started writing the code above, I had just gotten off contract with
+Microsoft Research. As you might expect, at MS Research we were encouraged to
+use LLMs heavily. In fact, at the start, I went a bit off the deep-end and
+created an extremely vibe-coded project, my thought process being that I ought
+to see exactly how much I can get away with before I dial back in. The majority
+of the time thereafter was spent cleaning it up (though I would have much rather
+tossed it and started over, having learned something). Up until I signed this
+contract, my primary issue with using LLMs as coding assistance was their
+efficacy. I had been using free tier models (when possible), or just
+copy-pasting stuff from a Claude web chat. In comparison with my prior LLM
+usage, unlimited access to frontier models was an absolutely mind-blowing
 experience. And this was right as Fable and Astra were being released -- very
 exciting times! We were right on the heel of the Millennium problems in
-mathematics. Navier-Stokes fell shortly after my contract expired, and the
-Reimann hypothesis while I was writing the PR above. For many people like me who
-are enamored with the notion of epistemological progress, it was -- and still is
--- hard _not_ to be enthusiastic about these gains and the potential for the
+mathematics. Navier-Stokes fell shortly after my contract expired, the Reimann
+hypothesis while I was writing the PR above. For many people like me who are
+enamored with the notion of epistemological progress, it was -- and still is --
+hard _not_ to be enthusiastic about these gains and the potential for the
 future.
 
+I was in the midst of value capture. I had to value LLMs because refusing to do
+so meant a refusal of my chosen career and my financial wellbeing. I was forced
+into bad faith, to accept a contradiction within myself in order to survive.
+That contradiction was between the efficacy of AI and its social harms.
 
+// todo: define value capture via nguyen quote
 
-It should be clear by now that LLMs are extremely
-good at what they do,#footnote[Namely, the quantitative sciences and content
-aggregation. I find them lacking in most other scenarios. I haven't seen them
-generate much if any original philosophical insight, for example, and god forbid
-they write any prose. I'm largely convinced that large-scale transformer models
-are very good at pointing out hidden structures within datasets, but that they
-are inherently limited by their form, i.e. digitized information. We as humans
-have a far richer interaction with the world. What LLMs share with us is
-historicity and inference, not experience.] but that they need careful piloting
-to work well.#footnote[The efficacy of an agent harness in the codebase is no
-doubt because the tooling for it has been extensively polished by now. Copilot
-was first introduced to VSCode in 2021 -- hard to believe it's been that long. I
-don't doubt that LLM assistance in other contexts is on the way, and will be
-just as revolutionary a tool, both to lower the barrier of entry and to increase
-the ceiling for highly skilled individuals.]
+I do believe that AI is being pushed on us in many awful ways. But I want to
+argue that that is not the technology's fault. We shouldn't hate the clanker, which
+after all is only following instructions. We should hate the structure which has
+forced them on us, and which incentivizes our employers to weed us out for the
+sake of these machines, the structure which values profit over human wellbeing.
+
+It should be clear by now that LLMs are extremely good at what they have been
+built to do. Currently, that's the quantitative sciences and content
+aggregation. I'm not convinced that they'll ever be able to solve major problems
+in the humanities. I could be wrong -- I didn't think they'd solve the Reimann
+hypothesis -- but I have good reason for believing this. Transformer models are
+good at pointing out hidden structures within datasets, but they are inherently
+limited by their form. They operate exclusively on digitized information --
+metrics.
+
+// todo get a quote here
+What is a metric? What does it mean to quantify something? Nguyen defines a
+metric as a universalizable, numerical measure. But he stresses that in making
+metrics we trade local specificity for global legibility. For example, no metric
+will be able to capture the style points of a sick kickflip. If we want to
+measure a skateboard trick, we have to operate on something that can be
+objectively measured -- the height off a halfpipe, or the number of spins, for
+example. This means that we miss out on ineffable things like grace in our
+measurements. That sort of trade is massive, but in many cases it's worthwhile
+so that we can have an objective standard. This objectification and
+quantification is essential for the operations of socialized labor, for
+centralized planning, for governance in general.
+
+We humans have far richer interactions with the world than any metric could
+measure. What LLMs share with us is historicity and inference, not experience,
+not understanding. All this to say, they need careful piloting to work well. The
+amateur software engineer, given access to a LLM, can certainly make
+_something._ But that something will be an ill-defined, mushy little amalgam,
+useful perhaps for a few days or weeks at best before it becomes unmaintainable.
+It takes a skilled operator to keep the codebase in a clean and extensible
+state. The junior will still make mistakes, and the senior will still make
+better decisions -- but the speed at which the consequences of those decisions
+become apparent are now accelerated.
+
+Cybersecurity breaches, airplane groundings, commerce halting -- all because
+of the accelerated rate of change brought on by LLMs.
 
 In May 2026,
 #link("https://www.reuters.com/business/retail-consumer/anthropic-unveils-dreaming-feature-help-its-ai-agents-self-improve-2026-05-06/")[Anthropic
 made a deal with SpaceX] to use their methane-burning datacenter(s) for compute.
-In the beginning I had high hopes for Anthropic. I genuinely thought they were
-doing good things for the field -- and I still believe they are the most
-humanistically inclined out of the major US corporations. But this was extremely
-disappointing for me. How could a company whose entire premise was to be a
-HASS-inspired AI company be swayed into doing something so obviously evil? I
-admit am naïve to ever have had that opinion, but I suppose I didn't understand
-the scope of the harms the development of this technology would cause.
+
+When the AI companies were just becoming big, I had modestly high hopes for
+Anthropic. I genuinely thought they were doing good things for the field -- and
+I still believe they are the most humanistically inclined out of the major US
+corporations. But this SpaceX deal was extremely disappointing for me. How could
+a company whose entire premise was centered on alignment be swayed into doing
+something so obviously evil? I admit I am naïve to have ever believed, or hoped,
+that a large corporation would have our best interests at heart, I suppose I
+didn't understand the scope of the harms the development of this technology
+would cause.
 
 But this brings me to what I take to be the crux of this whole post. Anthropic
 found itself in a situation where, earnestly believing the fate of humanity lies
@@ -206,15 +259,9 @@ disproportionately Black and impoverished. How could they justify this? Well,
 according to the utilitarian logic driving all of these organizations, a few
 hundred lives is a small price to pay for the vast improvement of human welfare.
 
-Was slavery justified for the development of the economy of the United States,
-and its consequential effects on the welfare of the people reading this blog?
-Was the entrapment of generations of impoverished white people in the cogs of
-industrial Britain and Chicago just, so we could have the commodity goods they
-produced?
-
 But ask yourself, in all honesty, if you could go without your fast fashion,
 your mass-produced produce and factory-farmed meat. Could you go without a smart
-phone? Could you go without a car?
+phone? Could you go without a car? What would that take?
 
 Let's examine that last one a bit more closely. What would it mean to go without
 a car? For the majority of people living in the United States it is absolutely
@@ -231,13 +278,14 @@ into something walkable, or to get everybody to switch to electric vehicles, whi
 still need to account for the amount of carbon they emit through the generation of
 electricity which powers them -- this is mostly done by burning coal!
 
-The analogy falls flat when you consider that nobody is proposing we ditch cars
-and retvrn to horse. (I would argue, though, that people who suggest bikes are
-beginning to crawl into this regressive trap.) The commonly given solution is to
-replace the system with something else that would allow for totally green energy
-production, or walkable urban centers, or at the very least busses, trams, and
-trains. I agree that these would all be good things! The only thing I wonder
-about is the logistics: how on earth are we going to get there from here?
+The analogy seems to fall flat when you consider that nobody (nobody serious) is
+proposing we ditch cars and retvrn to horse. (I would argue, though, that people
+who suggest bikes are beginning to crawl into this regressive trap.) The
+commonly given solution is to replace the system with something else that would
+allow for totally green energy production, or walkable urban centers, or at the
+very least busses, trams, and trains. I agree that these would all be good
+things! The only thing I wonder about is the logistics: how on earth are we
+going to get there from here?
 
 I think it's clear that a lot of the anti-AI sentiment would never had happened
 if it hadn't disrupted our livelihoods and filled our online communities with
@@ -254,21 +302,22 @@ the slower, quieter violence that entraps us, keeps us hungry and afraid. We're
 just awaiting a catalyst, I think -- and perhaps the impending AI bubble pop and
 the large-scale, disastrous fallout which will follow will be that catalyst.
 
-But let's not throw the baby out with the bathwater. I know I'm not alone when I
-say that, having gotten my hands on this technology, having now attained
-competence, I am extremely reluctant to stop using it. I feel the same way about
-coding agents as I do about an IDE. I can't see myself programming without a
-language server or symbol search. It's frankly remarkable to me that the
-majority of history with code happened without hover documentation and inline
-errors. Syntax highlighting must have been a revelation to those poor souls who
-grew up punching cards. I would reckon this is familiar to anyone who has lived
-through a large change in their workflows -- the change from manual to automatic
-cars for example. Though in this case, I think the more appropriate historical
-example would be the invention of the car itself. I would rather have gone an
-alternate path down the invention of rapid transit (trains!! :yippee:).
-I would rather have gone down a different road on the development of artificial
-intelligence, perhaps one that focused on slower progress and the integration of
-local inference. (Ah yes, llama.cpp, the Ford Fusion of inference engines.)
+But I digress. I think we shouldn't throw the baby out with the bathwater. I
+know I'm not alone when I say that, having gotten my hands on this technology,
+having now attained competence, I am extremely reluctant to stop using it. I
+feel the same way about coding agents as I do about an IDE. I can't see myself
+programming without a language server or symbol search. It's frankly remarkable
+to me that the majority of history with code happened without hover
+documentation and inline errors. Syntax highlighting must have been a revelation
+to those poor souls who grew up punching cards. I would reckon this is familiar
+to anyone who has lived through a large change in their workflows -- the change
+from manual to automatic cars for example. Though in this case, I think the more
+appropriate historical example would be the invention of the car itself. Just as
+I would rather have gone down an alternate path on the rapid transit tech tree
+(trains!! :yippee:), I would rather have gone down a different road on the
+development of artificial intelligence -- one that had slower
+progress, consent given for training data, and a focus on local inference.
+But we are here now. And we have to work with what we've got.
 
 Now a history lesson on the luddites. They were not anti-technology or
 primitivist. What they were protesting was rampant exploitation and
@@ -278,13 +327,13 @@ was a reasonable response, perhaps the _only_ reasonable response to the
 innumerable lives cut short by the barbarity of the period. But the luddites
 did not stop industrial labor, nor would I argue they should have.
 
-From a Marxist perspective: the advancement of technology necessitates a
+From a Marxist perspective, the advancement of technology necessitates a
 reduction in the labor force as capital becomes self-reproducing. This must be
-leveled out with a reduced _requirement_ for labor in the form of redistributive
-equity. The exact shape varies, but it could be universal access to basic
-surplus goods like food and shelter or more advanced goods like Internet access
-and higher education. Otherwise, many are left in the lurch, and we're left
-with luddites.
+leveled out with a reduced _requirement_ for labor through the redistribution of
+wealth. The exact shape of this redistribution varies, but it could be universal
+access to basic surplus goods like food and shelter or more advanced goods like
+Internet access and higher education. Without redistribution, many are left in
+the lurch, and we're left with no recourse but to smash the machine.
 
 AI has created a large jump in productive capacity at reduced cost for many
 fields -- anything which touches a computer. Simultaneously, we lack social
@@ -292,27 +341,50 @@ safety nets and are already in a preexisting economic downturn due to the dual
 effects of the COVID-19 pandemic (get your booster) and the idiotic economic
 policies of the split Trump presidencies. Many are left without work, or
 underemployed. Political unrest is already everywhere. Now, we're facing a
-bubble due to unregulated insider trading among the magnificent 7 (Alphabet,
-Amazon, Apple, Tesla, Meta, Microsoft, and NVIDIA), who among themselves own
-more than a _quarter_ of the public market. Jensen Huang, head of NVIDIA, who
-supplies the chips needed for the other 6 to run their AI businesses, was
-recently removed from office due to natural security offenses, and
-embarrassingly, _reinstated._ Speculation surrounding this says that his style
-of under-the-table deal-making ensures that he is effectively impossible to oust
-without taking the entire company down with him. And if NVIDIA goes down, the
-entire economy crumbles. Should we let it?
+bubble due to unregulated insider trading among the magnificent 7#footnote[
+Alphabet, Amazon, Apple, Tesla, Meta, Microsoft, and NVIDIA ], who among
+themselves own more than a _quarter_ of the public market. Jensen Huang, head of
+NVIDIA, who supplies the chips needed for the other 6 to run their AI
+businesses, was recently removed from office due to national security offenses,
+and embarrassingly, _reinstated._ Speculation states that his style of
+under-the-table deal-making ensured that he was effectively impossible to oust
+without taking the entire company down with him. And if NVIDIA goes down, we
+lose access to Taiwanese chip manufacturers, who are especially fond of Huang.
+If we loose the chips, the entire economy crumbles.
 
-
-
-
-Who is to blame for this? Are people like me -- consumers -- to blame? What
-about the producers? On some level I am a producer as well, considering I use
-the LLMs. Where does the buck stop -- at the CEO level? Downing a single CEO
-would not be enough. No individual actor, or group of actors, is to blame. The
-blame lies in the organization of labor and the distribution of goods. It is not
-as simple as eating the rich. But pointing fingers won't get us anywhere.
-
+Should we let it?
 
 == Moving forward
 
-The interesting question is not _who is to blame,_ but _where do we go from here?_
+Who is to blame for this? Are people like me to blame, consumers trying to make
+the best of our circumstances? What about the producers? But who _is_ the
+producer -- under capitalism that's all of us, coerced into working wage labor
+for the interests of the bourgeois class -- the day traders and executives. So
+do we chop the head off the machine and see what happens? Downing a single CEO
+would not be enough, downing any number of CEOs would fix nothing. We can't
+Luigi our way out of this, unfortunately. No individual actor, or group of
+actors, is to blame. The blame lies in the organization of labor and the
+distribution of goods. It is not as simple as eating the rich. Pointing fingers
+won't fix anything.
+
+The interesting question is not _who is to blame,_ but _where do we go from
+here?_
+
+I am not going to stop using AI, just like I am not going to stop using a car.
+Does this boil down to personal convenience? Perhaps. But again, no man is an
+island, and my actions reflect what I believe is correct for society at large.
+Right now AI is owned and operated by the capitalist class. I do not believe
+that this is an inherent feature. We can take this technology and harness it for
+good. This hardware and the software it runs are an increasingly large part of
+the means of production. We should seize them, not destroy them.
+
+How? I honestly don't know. I have some ideas a municipal data centers, and I
+believe strongly that local inference is the future of this tech, but how to
+move from the mess we're in now to that beautiful future? I don't know. Not yet.
+But no matter what vision shapes our future, it's essential that the economic
+interests align with it. Anything else is a utopian fantasy. If there is a
+single thing to take away from Marx, it's that any successful struggle for a
+better future will rely on a scientific study of the incentives that govern the
+structures of power economic and political.
+
+// TODO: dual power.

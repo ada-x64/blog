@@ -160,6 +160,18 @@ details.queue ::marker {
 	aspect-ratio: 16 / 9;
 }
 
+figure .cropped {
+	aspect-ratio: var(--ar);
+	object-fit: cover;
+	width: 100%;
+}
+
+figure .cropped.vertical {
+	width: auto;
+	height: min(80vh, 40rem);
+	max-width: 100%;
+}
+
 .carousel-wrap {
 	display: grid;
 	grid-template-columns: auto 1fr auto;

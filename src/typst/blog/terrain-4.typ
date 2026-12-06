@@ -667,7 +667,7 @@ fn build(seed: u64, teases: &[(Node, Node)]) -> Layout {
 }
 ```
 
-#anchor("reflections-on-method")
+#page_anchor("reflections-on-method")
 == Reflections on Method
 
 #youtube("https://www.youtube.com/embed/LKrwhjOI8Nc")

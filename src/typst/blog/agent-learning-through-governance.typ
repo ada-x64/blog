@@ -401,7 +401,7 @@ where they struggled and potential process improvements are noted. Sometimes
 these improvement suggestions are bunk ("it would improve my process if you just
 told me exactly what to do"), but they sometimes offer real insight.
 
-#anchor("xaif-failure-governance")
+#page_anchor("xaif-failure-governance")
 == xAIF: A Failure → Governance Case Study
 
 #carousel(

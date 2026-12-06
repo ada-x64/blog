@@ -128,7 +128,7 @@
 
 /// A linkable point in a post, e.g. `/blog/post#id`. Typst only emits ids for
 /// labels that are linked within the same document, so this sets one directly.
-#let anchor(id) = html.elem("div", attrs: (id: id))
+#let page_anchor(id) = html.elem("div", attrs: (id: id))
 
 #let youtube(url, title: "YouTube video player") = {
   html.elem("iframe", attrs: (
@@ -142,9 +142,37 @@
   ))
 }
 
-#let media(url, caption: none, linked: false, alt: "", title: "") = {
+/// Crop anchors, as CSS `object-position` values. Use as `anchor.top_left` etc.
+#let anchor = (
+  top_left:    "left top",    top:    "center top",    top_right:    "right top",
+  left:        "left center", center: "center center", right:        "right center",
+  bottom_left: "left bottom", bottom: "center bottom", bottom_right: "right bottom",
+)
+
+/// Crop media to a `w`:`h` aspect ratio, keeping the region at anchor `a`.
+/// e.g. `crop(16, 9, anchor.top)`
+#let crop(w, h, a) = {
+  assert(w > 0 and h > 0, message: "crop: ratio must be positive")
+  assert(a in anchor.values(), message: "crop: anchor must be an `anchor.*` value")
+  (kind: "crop", w: w, h: h, position: a)
+}
+
+#let _crop-attrs(c) = {
+  if c == none { return (:) }
+  assert(
+    type(c) == dictionary and c.at("kind", default: none) == "crop",
+    message: "media: crop must be none or a `crop(w, h, anchor)` value",
+  )
+  (
+    class: "cropped" + if c.w < c.h { " vertical" } else { "" },
+    style: "--ar: " + str(c.w) + " / " + str(c.h) + "; object-position: " + c.position + ";",
+  )
+}
+
+#let media(url, caption: none, linked: false, alt: "", title: "", crop: none) = {
   let img
   if url.starts-with(regex("^.*youtube|^.*youtu.be")) {
+    assert(crop == none, message: "media: crop is not supported for youtube embeds")
     img = youtube(url, title: title)
   }
   else if url.ends-with(regex("mp4|webm")) {
@@ -153,10 +181,11 @@
        src: url,
        alt: alt,
        title: title,
+       .._crop-attrs(crop),
      ))
    }
   else {// if url.ends-with(regex("png|jpg|jpeg|gif|webp")) {
-    img = html.elem("img", attrs: (src: url, alt: alt, title: title))
+    img = html.elem("img", attrs: (src: url, alt: alt, title: title, .._crop-attrs(crop)))
     // todo: warn on missing suffix
     // see https://github.com/typst/typst/issues/1322
   }
