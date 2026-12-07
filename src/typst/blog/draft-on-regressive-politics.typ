@@ -119,7 +119,7 @@ trick me into believing that it's not AI, then I'll merge it."
 The more moderate policies#footnote[
 #link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
 #link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
-#link("https://godotengine.org/article/contribution-policy-2026/")[Godot]; see
+#link("https://godotengine.org/article/contribution-policy-2026/")[Godot;] see
 especially the Bevy policy for a discussion on the effects of such a policy ]
 amount to something on that line. It's about maintaining quality, since you
 cannot realistically police whether or not people are contributing to your
@@ -131,7 +131,6 @@ Unconstrainted AI usage results in a massive deluge of slop, as we're
 all aware.
 
 == Ethics, Pragmatics, and Value Capture
-// I need to make the argument of this section clearer.
 
 #media("https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ", caption: "IT'S POWERED BY A FORSAKEN CHILD?")
 
@@ -154,6 +153,8 @@ Derrida tries to show that auto-affection is hetero-affection; the experience of
 the same (I am thinking about myself) is the experience of the other (insofar as
 I think about myself I am thinking of someone or something else at the same
 time)]]
+
+=== A brief autobiography
 
 I am trans woman born and raised in Kansas who has for the past seven years
 worked software contracts and the occasional WFH W-2. I got lucky to have my
@@ -192,15 +193,59 @@ future.
 I was in the midst of value capture. I had to value LLMs because refusing to do
 so meant a refusal of my chosen career and my financial wellbeing. I was forced
 into bad faith, to accept a contradiction within myself in order to survive.
-That contradiction was between the efficacy of AI and its social harms.
+That contradiction was between the efficacy of AI and its social harms. C. Thi
+Nguyen defines value capture in his 2026 book, _The Score._
 
-// todo: define value capture via nguyen quote
+#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "7.25ff"))[
+  [S]ometimes, we let some external, institutional systems -- rankings, metrics,
+  and measures -- set our desires and goals. Let’s give this phenomenon a name.
+  Call it value capture. Value capture happens when:
+  1. Your values are rich and subtle -- or developing that way.
+  2. You enter some social (typically institutional) setting that offers you
+    simplified, often quantified renditions of your values.
+  3. The simplified versions take over.
+]
+
+In my case, my values -- namely, technological optimism -- was captured by the
+apparatus of silicon valley tech bros. My original enthusiasm had the shape not
+of naïve adherence to whatever new changes were happening, but in a faith in
+technology to, under the right guidance, progress toward the betterment of
+mankind. This value was taken up by the tech execs, who simplified it, stripped
+out the nuance, and crucially, placed themselves in leadership.
+
+The first alarm was the intentional psychological manipulation of social media
+users in favor of ad revenue. Tech execs genuinely believed that they were doing
+something good by harnessing behavioral psychology to encourage online
+socialization -- or at least, that is the narrative. The like button and its
+fallout is perhaps the most visible and explicit metric-to-value-capture
+pipeline we've seen.
+
+#quote(block: true)[
+  It’s particularly easy, with Twitter, to see the exact contours of the value
+  shift. The platform’s scoring system -- its Likes and Retweets and
+  Follows -- doesn’t register empathy, or understanding, or finding out something
+  that really transforms you down the line. It measures quick-fire popularity.
+  Twitter’s metrics don’t capture the difference between somebody who chuckled
+  for a second at your tweet and somebody who was shaken to their core. If they
+  both just click Like, then Twitter counts them the same.
+]
+
+Techno-optimism is not the only way I've been value-captured. I also spend way
+too much time on bluesky, like everybody else. And like everybody else, this
+pushes me to value certain things -- short, snappy comments over thoughtful
+dialogue, for example, a defense pattern of in-group behavior. Flattening out
+every possible response into a click or an SMS length message incentivizes us to
+create content which is engaging over content which is insightful. Hate and fear
+are by far the most engaging. And there has been a lot of hate and fear over AI.
+
+=== Incentives, algorithms, and metrics
 
 I do believe that AI is being pushed on us in many awful ways. But I want to
-argue that that is not the technology's fault. We shouldn't hate the clanker, which
-after all is only following instructions. We should hate the structure which has
-forced them on us, and which incentivizes our employers to weed us out for the
-sake of these machines, the structure which values profit over human wellbeing.
+argue that that is not the technology's fault. We shouldn't hate the clanker,
+which after all is only following instructions. We should hate the structure
+which has forced them on us, and which incentivizes our employers to weed us out
+for the sake of these machines, the structure which values profit over human
+wellbeing.
 
 It should be clear by now that LLMs are extremely good at what they have been
 built to do. Currently, that's the quantitative sciences and content
@@ -208,21 +253,43 @@ aggregation. I'm not convinced that they'll ever be able to solve major problems
 in the humanities. I could be wrong -- I didn't think they'd solve the Reimann
 hypothesis -- but I have good reason for believing this. Transformer models are
 good at pointing out hidden structures within datasets, but they are inherently
-limited by their form. They operate exclusively on digitized information --
-metrics.
+limited by their form. They operate exclusively on digitized information, and
+are trained to reach some formal goal. That is, they operate entirely on
+_metrics._
 
-// todo get a quote here
-What is a metric? What does it mean to quantify something? Nguyen defines a
-metric as a universalizable, numerical measure. But he stresses that in making
-metrics we trade local specificity for global legibility. For example, no metric
-will be able to capture the style points of a sick kickflip. If we want to
-measure a skateboard trick, we have to operate on something that can be
-objectively measured -- the height off a halfpipe, or the number of spins, for
-example. This means that we miss out on ineffable things like grace in our
-measurements. That sort of trade is massive, but in many cases it's worthwhile
-so that we can have an objective standard. This objectification and
+Nguyen defines a metric as an extension of a _score,_ which he defines as follows:
+
+#quote(block:true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "p55"))[
+  A scoring system is a social process that delivers a _quantified evaluation,_
+  and so enters a _singular verdict_ into some _official record._
+]
+
+So a score is a quantified (not necessarily numerical) measure of value. Metrics
+are then a particular kind of scoring system -- they're scoring systems taken to
+their absolute limit. "Metrics are an _unbounded_ scoring system. They
+reach across the human universe, aiming to speak and coordinate more and more of
+it, to put it under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement: "p229").
+
+Scores can be wonderful things. They are what makes a game a game, for instance.
+But our attitude toward scores and the boundaries we place on them matter a
+great deal. Nguyen talks a lot about striving play and achievement play in his
+first book, _Games: Agency as Art._ _The Score_ extends this account to
+understand why games and _gamification_ feel so different. His answer? Scores
+are bounded. Metrics are not. And our attitude towards metrics -- often deadly
+serious -- lend themselves to an inflexibility characteristic of value capture.
+In particular, this is striving play -- striving toward an ever greater number
+in your bank account, rather than seeing the metric as a temporary end, to be
+taken up lightly and later discarded when it no longer meets your needs.
+
+In making scoring systems we trade local specificity for global legibility. For
+example, no score will be able to capture the style points of a sick kickflip.
+If we want to measure a skateboard trick, we have to operate on something that
+can be objectively measured -- the height off a halfpipe, or the number of
+spins, for example. This means that we miss out on ineffable things like grace
+in our measurements. That sort of trade is massive, but in many cases it's
+worthwhile so that we can have an objective standard. This objectification and
 quantification is essential for the operations of socialized labor, for
-centralized planning, for governance in general.
+centralized planning, for governance in general. But it has tradeoffs.
 
 We humans have far richer interactions with the world than any metric could
 measure. What LLMs share with us is historicity and inference, not experience,
@@ -257,11 +324,108 @@ found itself in a situation where, earnestly believing the fate of humanity lies
 in its hands, it agreed to effectively kill or poison several hundred people,
 disproportionately Black and impoverished. How could they justify this? Well,
 according to the utilitarian logic driving all of these organizations, a few
-hundred lives is a small price to pay for the vast improvement of human welfare.
+hundred lives is a small price to pay for the vast improvement of human welfare
+which AI will inevitably cause; and only they can shepard it in as the rightful
+winners of the AI arms race. And I have to admit that I would prefer Anthropic
+over OpenAI or SpaceX.#footnote[If you weren't aware, SpaceX and XAI merged,
+placing SpaceX, X the Everything App, and Grok under one roof. X - the
+everything company.] It doesn't have to be like this. We'll explore alternatives
+later, but for now -- what on Earth is leading them down this path?
 
-But ask yourself, in all honesty, if you could go without your fast fashion,
-your mass-produced produce and factory-farmed meat. Could you go without a smart
-phone? Could you go without a car? What would that take?
+The lesswrong tech doomer has been intensely value-captured. Their reliance on
+statistics is a reliance on metrics, a faith toward the quantitative above all.
+I'm not trying to cast doubt on the efficacy of Bayesian statistics in any
+scientific scenario, but I don't believe it's a suitable general-purpose tool,
+especially for interacting with your fellow man. All of this seems quite obvious
+to anybody who has taken a few courses in the humanities, arts, or social
+sciences, but this attitude is surprisingly prevalent even in philosophy
+circles.
+
+Since the 1940s there has been a tendency for Anglo-American philosophy to value
+metrics -- quantitative measures or formal logic -- over intuition, over the
+poetics of the ineffable. The rest of Europe proceeded in a more literary style,
+especially the French- and German-speaking philosophers writing in, or against,
+the tradition of existential phenomenology. If you spoke English, you most
+likely were following the tradition of Russell, Whitehead, Carnap, and the early
+Wittgenstein.#footnote[Or, at least, the reading which Carnap and his Vienna
+circle took of him. Wittgenstein, for his part, disavowed their belief that
+formal language was key to understanding.] If you spoke a continental language,
+you were likely following Husserl, Heidegger, Sartre, and the Frankfurt school.
+This split cleaved philosophy into very different worlds which, until quite
+recently, had very little cross-pollination.
+
+But this rift wasn't felt only in philosophy. In the US our academic
+institutions are split between the well-known STEM fields and the less
+well-known HASS, comprising the humanities, arts, and social sciences.
+The STEM fields attain prestige and plenty of funding, while poor HASS is seen
+as a vestige of a bygone era, largely kept around out of pity and a strange
+sense that maybe there is something valuable there, but the administration
+_can't_ quite put their fingers on what...
+
+This ineffable quality is the _unmeasurable,_ that which fails to easily lend
+itself to counting, tracking, and sharing. The are qualities which typically
+correspond to what we call _qualia,_ or private sensory experience. The
+particular way a piece of art feels, the particular experience that you and only
+you have -- that's qualia. The worst part for our metric society it is that
+these ineffable qualities are often those which matter the most.
+
+Nguyen relates a story about a team of engineers attempting to create an AI
+model that would generate good art. When he asked them how they were training
+the models,
+
+#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "7.59ff, emphasis mine"))[
+  One team explained that they were using the Netflix database about engagement
+  hours. [...] The problem is that engagement hours are not the same as good
+  art. Art can be good in so many ways. [...] But none of those qualities are
+  necessarily measured by engagement hours.
+
+  [...] The AI wranglers responded, “Well, that’s the dataset we have. Show us a
+  better dataset for good art and we’ll optimize for that instead.”
+
+  And that’s the core problem: We don’t have a massive dataset for good art, but
+  we do have a massive dataset for engagement hours. And this is no accident.
+  *Some kinds of things are systematically harder to measure because they are
+  more variable, more personal, or more delicate.* [...] They vanish from sight
+  when we insist on using the measurement tools of large-scale institutions and
+  bureaucracy. What’s meaningful is intimate and unpredictable; it eludes easy
+  classification. If we let institutional metrics set our values and drive our
+  lives, we end up chasing what’s easy to count, and not what’s really
+  important.
+]
+
+The split in academic culture parallels the split in political culture. STEM
+favors metrics over all, feeding into the capitalist machine, which favors
+universal metrics so that we can have everything the same everywhere -- a
+perfect monoculture, a leveling-out of desire toward the path of least
+resistance. It turns the human into standing-reserve. It lays the groundwork for
+authoritarianism.
+
+#quote(block: true, attribution: cite(<nietzscheGoodEvil2026>, supplement: "§242"))[
+  The same new conditions under which on an average a levelling and mediocrising
+  of man will take place -- a useful, industrious, variously serviceable, and
+  clever gregarious man -- are in the highest degree suitable to give rise to
+  exceptional men of the most dangerous and attractive qualities. [... T]he
+  democratising of Europe will tend to the production of a type prepared for
+  SLAVERY in the most subtle sense of the term: the STRONG man will necessarily
+  in individual and exceptional cases, become stronger and richer than he has
+  perhaps ever been before [... T]he democratising of Europe is at the same time
+  an involuntary arrangement for the rearing of TYRANTS -- taking the word in
+  all its meanings, even in its most spiritual sense.
+]
+
+// TODO: Transition.
+// This section is about bad faith; how capitalism forces us into
+// bad faith by capturing our values through metrics -- capital
+// as the measure of all things, as the ultimate metric; bad faith
+// as value capture on the largest possible scale.
+
+=== Tyranny
+
+It might be tempting to claim that we should just burn it all down, start from
+scratch. Buy a plot of land (or steal it) and settle it, bring your friends,
+start society over again. But ask yourself, in all honesty, if you could go
+without mass-produced produce and factory-farmed meat. Could you go without a
+smart phone? Could you go without a car? What would that take?
 
 Let's examine that last one a bit more closely. What would it mean to go without
 a car? For the majority of people living in the United States it is absolutely
@@ -388,3 +552,5 @@ better future will rely on a scientific study of the incentives that govern the
 structures of power economic and political.
 
 // TODO: dual power.
+
+#bibliography("../assets/bib/ai-purity-politics.yaml", style: "chicago-author-date")

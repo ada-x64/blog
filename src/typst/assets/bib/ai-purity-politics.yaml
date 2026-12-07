@@ -1,0 +1,23 @@
+nguyenScoreHowStop2026:
+  type: book
+  title: 'The score: how to stop playing somebody else''s game'
+  language: eng
+  publisher:
+    name: Penguin Press
+    location: New York
+  date: 2026
+  serial-number:
+    isbn: 978-0-593-65566-5 978-0-593-65565-8
+  author: Nguyen, C. Thi
+nietzscheGoodEvil2026:
+  type: web
+  title: Beyond Good and Evil
+  url:
+    value: https://www.gutenberg.org/cache/epub/4363/pg4363-images.html
+    date: 2026-12-06
+  parent:
+    type: web
+    title: Project Gutenburg
+  date: 2026-10-02
+  author: Nietzsche, Friedrich
+  translator: Zimmern, Helen
