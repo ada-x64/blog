@@ -1,34 +1,29 @@
 #import "_template.typ": *
 #show: post.with(
-  title: "AI Purity Politics",
+  title: "Can AI Be Used in Good Faith?",
   tags: (),
   draft: true,
   date: datetime(year: 2026, month: 11, day: 30) // TODO: UPDATE ME
 )
+
+// todo: better introduction.
+// say what you'll say, say it, then say what you just said
 
 I recently had a very large and effortful PR rejected because I disclosed AI
 usage. I anticipated this, though I felt it better to disclose the AI usage than
 to unwittingly place somebody in a bad faith situation regarding their own code
 base.
 
-#media(
-   "https://opengraph.githubassets.com/2032bc7628400490ce8065d26a3a8bc76ee1760cf9ecd482aed562b0f9f707fd/YarnSpinnerTool/YarnSpinner-Rust/pull/303",
-   alt: "Github opengraph preview",
-   caption: "The PR in question",
-   linked: "https://github.com/YarnSpinnerTool/YarnSpinner-Rust/pull/303"
-)
-
 Needless to say I am miffed, but what's far more important to me is to know
 whether or not I was _right._
 
-== Background
+== Using AI in Bad Faith, or, How I Shot Myself In The Foot
 
-For context, the PR is targeting the community-owned #link("https://bevy.org")[Bevy] port of #link("https://yarnspinner.dev/")[YarnSpinner.]
-The crate has largely lagged behind official integrations e.g. for Godot, Unity,
-and Unreal, but I've been planning on using YarnSpinner and Bevy for my game
-project for some time now -- that was in fact the backbone of the project. I
-figured that if I wanted to see progress I should contribute and update the
-codebase to support modern YarnSpinner features.
+I've been planning on using a particular dialogue runner for my game project for
+some time now. It finally came time for me to start writing, and I realized that
+the integration for my engine of choice was behind. I figured that if I wanted
+to see progress I should contribute and update the codebase to support modern
+features.
 
 When I got into the codebase there was, as predicted, a lot of work to do. The
 codebase had originally shipped a rust port of the YarnSpinner compiler as well
@@ -58,9 +53,9 @@ After another week of work on this PR, in which I removed the compiler, rewrote
 large portions of the inner mechanisms, and rewrote substantial portions of the
 public API, I posted this PR.
 
-I sent this in the maintainer's DMs. He, for his part, is not the author of
-YarnSpinner's YSPL or staunch anti-AI contributor policy (which is not published
-anywhere, if it exists at all).
+I sent this in the maintainer's DMs. He, for his part, is not the author of the
+staunch anti-AI contributor policy (which is not published anywhere, if it
+exists at all), and seems to me to be a moderate on AI usage in code.
 
 #quote(block: true)[ i feel the need to preemptively apologize for the ai usage
 in this pr and any headaches it may cause you. i figured it would be better to
@@ -95,40 +90,75 @@ sent back, quoting them:
  would not be able to refer to this project as one that doesn't use AI.
 ]
 
-So I think it's fairly clear that I fucked this up by using AI assistance. I
-could brush this aside by saying that I did a read-through of the YSPL and found
-no issue with my particular usage, but truth be told I was unsure and I should
-have asked -- though truthfully, the writing was on the wall from the start. That is on me.
+It was suggested that I simply remove any AI-written code from the codebase.
+That struck me as a blatantly impossible task. What would it even entail? The
+project lead seems to have a complete abstinence mindset toward AI. In order to
+meet those standards I would have to rectify the entire process of creating the
+written artefact -- the semantic search, the arrangement of commits, the design
+discussion with the LLM -- which simply isn't possible. Even if I were to
+start it over from scratch with all AI features disabled, there is no way to
+extricate the _influence_ of the design discussion from the finished product.
+Not to mention, _I already wrote all the code._
 
-Nonetheless I want to use this opportunity to investigate the ethics and pragmatics
-involved here, so that I can decide whether or not it is reasonable for such an
-anti-AI policy to exist, and to evaluate my own AI usage. I want to do right, so
-if the YarnSpinner folks' commitment to absolute abstinence is in fact the better
+// todo: media: ai cook poop meme. note this is literally puritanical in origin i.e.
+// dog poop brownie
+
+I'm not the only one who's done this, and on whom this puritanical stance has
+been levied. Consider the case of _Big Walk,_ house house's 2026 masterpiece
+about exploring an Australian island with your friends. Several IGF jurors
+#link("https://blog.lauramichet.com/some-igf-jurors-released-a-statement-about-ai-usage/")[released
+a joint statement] where they collectively rally against AI usage, prompting
+house house to disclose and apologize for a small amount of AI usage in their
+game. I imagine the authors of this library are in total agreement, or at the
+very least that their business relies on their total agreement.
+
+#quote(block: true)[
+  The IGF has affirmed that we may cast our votes according to our own tastes
+  and values. But we, a contingent of IGF jurors, feel that this trend [(AI
+  usage)] and the games embracing it deserve stronger pushback than a vote in
+  silence.
+
+  We, the undersigned IGF jury members, believe the following:
+
+  1. That generative AI has [various negative social and ecological] effects
+  2. That these harms do not depend on what is generated
+  3. That AI-generated code is not an exception to these harms[, and that the
+    harms perpetuated by AI extend to] past work used to train these models
+    without the creator's consent.
+  4. Finally, that the use of these tools is neither a forgone conclusion [...]
+    nor that their adoption has been wholly voluntary.
+]
+
+I can't bring myself to disagree with any of this. AI is being used right now to
+prop up fascism;#footnote[ Lower-case-f fascism, as used in the common parlance as
+a far-right movement or ideology. I'm not thoroughly convinced that's the
+technically correct term for what's happening in American society at the moment
+-- we're in an authoritarian _neoliberalism,_ perhaps closer to Italian fascist
+corporatism than German fascism. Thus Zuckerberg's commitment to 'moving fast
+and breaking things' -- often compared with
+#link("https://www.arthistoryproject.com/artists/filippo-tommaso-marinetti/the-futurist-manifesto/")[the
+Futurist Manifesto.]]; it's being used to obviate workers; the deleterious
+effects of its unconstrained usage are well-known and widespread; and the very
+training of this data has been a massive breach of contemporary norms
+surrounding intellectual property. Yet nonetheless I feel they're missing
+something incredibly important. These tools work, and, when trained and used
+properly, accelerate both the production of and the improves the quality of
+goods. -- At the very least, this is true of code. I cannot speak for the visual
+and auditory arts, though it seems all evidence points to the contrary. Then
+again, I am untrained in AI usage to this end -- and a one-shot codebase is
+_always_ going to pale to a human-in-the-loop process.
+
+So I think it's fairly clear that I was acting in bad faith here. On the one
+hand, I am an anti-authoritarian to my core, and the techno-fascists are my
+enemy. On the other hand, I use their tools.
+
+I want to use this opportunity to investigate the ethics and pragmatics involved
+here, so that I can decide whether or not a staunch anti-AI contribution policy
+is necessary or good, and to evaluate my own AI usage. I want to do right, so if
+the AI luddite's commitment to absolute abstinence is in fact the better
 choice then I want to join them.
 
-Otherwise, I will be either forking this project or switching to something else.
-
-== On contribution policies
-
-#media("/media/ai-purity-politics/hyperbaroque.webp", caption: "Hyperbaroque Christmas sale flyer", linked: true, crop: crop(16, 9, anchor.top))
-
-There has been discussion elsewhere
-e.g. on Hacker News and Lobste.rs about 'stealthing' AI usage in projects with
-strict AI policies. Most AI policies practically amount to, "if you can
-trick me into believing that it's not AI, then I'll merge it."
-The more moderate policies#footnote[
-#link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
-#link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
-#link("https://godotengine.org/article/contribution-policy-2026/")[Godot;] see
-especially the Bevy policy for a discussion on the effects of such a policy ]
-amount to something on that line. It's about maintaining quality, since you
-cannot realistically police whether or not people are contributing to your
-project with AI. I believe that any attempt to do so is not only naïve, but
-actively harmful, leading to witch-hunts and fear-mongering.
-
-There are several reasons a project might want a strict AI policy.
-Unconstrainted AI usage results in a massive deluge of slop, as we're
-all aware.
+Otherwise, I will be switching to something else.
 
 == Ethics, Pragmatics, and Value Capture
 
@@ -153,8 +183,6 @@ Derrida tries to show that auto-affection is hetero-affection; the experience of
 the same (I am thinking about myself) is the experience of the other (insofar as
 I think about myself I am thinking of someone or something else at the same
 time)]]
-
-=== A brief autobiography
 
 I am trans woman born and raised in Kansas who has for the past seven years
 worked software contracts and the occasional WFH W-2. I got lucky to have my
@@ -238,7 +266,7 @@ every possible response into a click or an SMS length message incentivizes us to
 create content which is engaging over content which is insightful. Hate and fear
 are by far the most engaging. And there has been a lot of hate and fear over AI.
 
-=== Incentives, algorithms, and metrics
+== Incentives, algorithms, and metrics
 
 I do believe that AI is being pushed on us in many awful ways. But I want to
 argue that that is not the technology's fault. We shouldn't hate the clanker,
@@ -413,13 +441,17 @@ authoritarianism.
   all its meanings, even in its most spiritual sense.
 ]
 
-// TODO: Transition.
+== Tyranny
+
 // This section is about bad faith; how capitalism forces us into
 // bad faith by capturing our values through metrics -- capital
 // as the measure of all things, as the ultimate metric; bad faith
 // as value capture on the largest possible scale.
-
-=== Tyranny
+// Want to bring in de Beauvoir on bad faith here;
+// the serious man from the ethics of ambiguity
+// Existentialist philosophers are important here because
+// they help us grapple with the fallout of a culture which
+// enabled fascism.
 
 It might be tempting to claim that we should just burn it all down, start from
 scratch. Buy a plot of land (or steal it) and settle it, bring your friends,
@@ -551,6 +583,67 @@ single thing to take away from Marx, it's that any successful struggle for a
 better future will rely on a scientific study of the incentives that govern the
 structures of power economic and political.
 
-// TODO: dual power.
+// TODO: dual power. The answer to "should we let it?" is "we're not ready for that."
+//
+// TODO: The master's tools. This was originally used to mean: don't use racist,
+// homophobic, patriarchal norms as tools to fight against racism, homophobia,
+// and patriarchy. Lorde is arguing that we ought not to proceed in bad faith,
+// and that we ought to examine our prejudices honestly and openly. I am arguing
+// the same thing -- my detractors who would argue that i am using the master's
+// tool (AI) to bring down the master's house (techno-fascism) would be correct
+// if I were uncritical. I argue that AI can be used to bring down the master's
+// house because it is a means of production, which, when trained and utilized
+// appropriately, can be used to bring us closer to proletarian revolution. This
+// entails small-scale, open-weight models which work on consumer hardware. Cf
+// Inkling as an example of this direction. Additionally, I argue that those who
+// wholesale refuse AI are being uncritical -- luddites, in the full sense of
+// the term, both laudatory and scornful.
 
 #bibliography("../assets/bib/ai-purity-politics.yaml", style: "chicago-author-date")
+
+= Appendix
+
+== On contribution policies
+
+#media("/media/ai-purity-politics/hyperbaroque.webp", caption: "Hyperbaroque Christmas sale flyer", linked: true, crop: crop(16, 9, anchor.top))
+
+// The point of this section is to critique the contribution policies
+// as being regressive, Medievalist in their ambitions. Utopian.
+
+There has been discussion elsewhere
+e.g. on Hacker News and Lobste.rs about 'stealthing' AI usage in projects with
+strict AI policies. Most AI policies practically amount to, "if you can
+trick me into believing that it's not AI, then I'll merge it."
+The more moderate policies#footnote[
+#link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
+#link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
+#link("https://godotengine.org/article/contribution-policy-2026/")[Godot;] see
+especially the Bevy policy for a discussion on the effects of such a policy ]
+amount to something on that line. It's about maintaining quality, since you
+cannot realistically police whether or not people are contributing to your
+project with AI. I believe that any attempt to do so is not only naïve, but
+actively harmful, leading to witch-hunts and fear-mongering.
+
+There are several reasons a project might want a strict AI policy.
+Unconstrainted AI usage results in a massive deluge of slop, as we're
+all aware.
+
+
+A case for seizing, rather than destroying:
+
+// engels: socialism utopian and scientific
+// marx-engels reader p712
+#quote()[
+  Active social forces work exactly like natural forces: blindly, forcibly,
+  destructively, so long as we do not understand, and reckon with, them. But
+  when once we understand them, when once we grasp their action, their
+  direction, their effects, it depends only upon ourselves to subject them more
+  and more to our own will, and by means of them to reach our own ends. and this
+  holds quite especially of the mighty productive forces of today. As long as we
+  obstinately refuse to understand the nature and the character of these social
+  means of production -- and this understanding goes against the grain of the
+  capialist mode of production and its defenders -- so long these forces are at
+  wor in spite of us, in opposition to us, so long they master us[.] But when
+  once their nature is understood, they can, in the hands of the producers
+  working together, be transformed from master demons into willing servants.
+]

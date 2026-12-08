@@ -1,3 +1,20 @@
+marxMarxEngelsReader1978:
+  type: chapter
+  title: 'Socialism: Utopian and Scientific'
+  page-range: 683-717
+  parent:
+    type: book
+    title: The Marx-Engels reader
+    publisher:
+      name: W. W. Norton
+  date: 1978
+  serial-number:
+    isbn: 978-0-393-09040-6
+  author: Engels, Friedrich
+  editor: Tucker, Robert C.
+  collaborator:
+    - Marx, Karl
+    - Engels, Friedrich
 nguyenScoreHowStop2026:
   type: book
   title: 'The score: how to stop playing somebody else''s game'
