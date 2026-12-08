@@ -9,11 +9,11 @@
 ]
 
 #document(
-  "now.html",
-  title: [Now],
-  description: "What I'm up to.",
+  "ai.html",
+  title: [ai],
+  description: "My personal AI policy",
 )[
-  #include "./now.typ"
+  #include "./ai.typ"
 ]
 
 #let blog-description = "An index of blog posts."

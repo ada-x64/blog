@@ -89,8 +89,7 @@ _compile_blog:
 build-resume:
     #!/bin/bash
     mkdir out 2>/dev/null
-    cd ./resume
-    RESUME_ONLY=true OUT_DIR=../out RESUME_NAME=resume.pdf just c
+    typst c "./resume/resume/resume.typ" "out/Phoenix-Mandala-Resume.pdf" --root=./resume
 
 dev:
     just check_deps bun

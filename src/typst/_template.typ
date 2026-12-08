@@ -3,10 +3,10 @@
 
 #let nav = block[
   #link("/")[home] |
-  #link("/now")[now] |
+  #link("/ai")[ai policy] |
   #link("/blog")[blog] |
   #html.elem("a", attrs: (rel: "noopener noreferrer", target: "_blank", href: "https://github.com/ada-x64/blog"))[source] |
-  #link("/resume.pdf")[résumé] |
+  #link("/Phoenix-Mandala-Resume.pdf")[résumé] |
   #link("#")[#html.elem("span", attrs: (class: "toggle-lights"))[toggle theme]]
 ]
 
@@ -22,7 +22,7 @@
     footer_nav
   }
 
-  _Looking for work. Email me at #link("mailto:scout@cubething.dev")[`scout@cubething.dev`]_
+  _Looking for work. Email me at #link("mailto:ada@cubething.dev")[`ada@cubething.dev`]_
 ]
 
 #let conf(content, header: header, footer: footer()) = {
