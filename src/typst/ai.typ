@@ -1,17 +1,13 @@
 #import "./blog/_template.typ": *
 #show: post.with(
   title: "ai policy",
-  description: "my personal ai policy",
+  description: "toward the possibility of ethical inference",
   date: datetime(year: 2026, month: 12, day: 8),
-  tags: ("ai"),
+  tags: "ai",
   aliases: none,
   draft: false,
   cover: none,
 )
-
-I use AI to make things. Sorry about that. I understand the ethical concerns
-surrounding it and have put a lot of thought into my usage, including the
-possibility of abstinence. // You can read more about my stance #link("/blog/can-ai-be-used-in-good-faith")[here.]
 
 In a word, I think *AI should be used as a supplement for human creative
 potential,* not as a replacement. It can unblock us in otherwise intractable
@@ -22,7 +18,8 @@ not to destroy it. To this end I argue for *local-first inference and open-weigh
 models,* with a focus on trimming model size and memory usage down over scaling
 inference quality up. This technology should be able to run on consumer
 hardware, and that hardware should not be hoarded by the capitalist class to
-work against us.
+work against us. //If you are interested in the deliberations behind this policy,
+// you can view them #link(/blog/can-ai-be-used-in-good-faith)[here.]
 
 In accordance with this worldview I have adopted the following non-exhaustive
 personal AI usage policy. And in accordance with the categorical imperative,
@@ -53,7 +50,7 @@ the table:*
 - Visuals, including static images and video
 - Audio, excluding text-to-speech for personal use
 - Public-facing prose, including documentation and blog posts#footnote[Snippets
-  from LLMs may be reproduced there when relevant]
+    from LLMs may be reproduced there when relevant]
 
 Note that these are restrictions on what can be generated _wholesale._ I am not
 opposed to creating _tools_ to improve the creative process. _One-shot
@@ -64,10 +61,10 @@ use the hardware and inference models created by tech giants. If at all
 possible, I will try to avoid the models created by the capitalist class for the
 capitalist class, e.g. those by Anthropic, OpenAI, NVIDIA, Microsoft,
 etc.#footnote[These companies have and may in the future release open-source
-models, e.g. Nemotron, GPT-OSS. This is a step in the right direction and I will
-not deny that. However, the training process for these models, as well as their
-massive size and compute requirements, make them unsuitable for proletarian use,
-and for this reason among others I reject them.] As of writing, this relies on
+  models, e.g. Nemotron, GPT-OSS. This is a step in the right direction and I will
+  not deny that. However, the training process for these models, as well as their
+  massive size and compute requirements, make them unsuitable for proletarian use,
+  and for this reason among others I reject them.] As of writing, this relies on
 me either acquiring better hardware or using cloud services. For the sake of
 understanding and having sway in the usage of LLMs moving forward, I choose to
 use cloud inference for now. I intend to get a decently powerful GPU and run a
@@ -94,10 +91,10 @@ lot more than subscriptions, so I cannot blame somebody who prefers to spend
 \$20/month on an Anthropic subscription instead of \$100+ on OpenRouter tokens.
 The economics of ethical inference just don't make sense for the wage worker at
 the moment, unfortunately.#footnote[I exclude here the professional-managerial
-class, e.g. software engineers, IT professionals, C-suites, and administration,
-whose vested interest in advancing the aims of the capitalist class is richly
-rewarded. You have no excuse: use your capital to work against the capitalist
-machine.] But it will not be this way forever, if we fight for a better future.
+  class, e.g. software engineers, IT professionals, C-suites, and administration,
+  whose vested interest in advancing the aims of the capitalist class is richly
+  rewarded. You have no excuse: use your capital to work against the capitalist
+  machine.] But it will not be this way forever, if we fight for a better future.
 
 Finally, it should be noted that this ideal of inference sovereignty is a
 natural extension of data sovereignty and the free software movement. The above

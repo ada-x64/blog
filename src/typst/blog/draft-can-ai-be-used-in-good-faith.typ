@@ -3,7 +3,7 @@
   title: "Can AI Be Used in Good Faith?",
   tags: (),
   draft: true,
-  date: datetime(year: 2026, month: 11, day: 30) // TODO: UPDATE ME
+  date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
 )
 
 // todo: better introduction.
@@ -58,20 +58,20 @@ staunch anti-AI contributor policy (which is not published anywhere, if it
 exists at all), and seems to me to be a moderate on AI usage in code.
 
 #quote(block: true)[ i feel the need to preemptively apologize for the ai usage
-in this pr and any headaches it may cause you. i figured it would be better to
-be upfront about it. unsolicited opinion below. feel free to ignore it i just
-really think i need to make my stance clear.
+  in this pr and any headaches it may cause you. i figured it would be better to
+  be upfront about it. unsolicited opinion below. feel free to ignore it i just
+  really think i need to make my stance clear.
 
-i am myself of two minds about the
-subject. the whole software industry these days strikes me as a bad faith
-institution. yet i am unwilling to turn time backwards and go back to the lower
-quality standards i had before using llms. as an engineer i love the technology
-but as a human being trying to raise my daughter in a just and humane world i am
-appalled by the utter callous viciousness of the perpetuators of this tech and
-the systems of power which have brought it about. but as a good marxist i have
-to say that capitalism brings upon its own demise... and like engels i will
-argue against utopian socialism and unattainable ideals of purity. ... but all
-of that is unsolicited and i hope i do not overshare.
+  i am myself of two minds about the
+  subject. the whole software industry these days strikes me as a bad faith
+  institution. yet i am unwilling to turn time backwards and go back to the lower
+  quality standards i had before using llms. as an engineer i love the technology
+  but as a human being trying to raise my daughter in a just and humane world i am
+  appalled by the utter callous viciousness of the perpetuators of this tech and
+  the systems of power which have brought it about. but as a good marxist i have
+  to say that capitalism brings upon its own demise... and like engels i will
+  argue against utopian socialism and unattainable ideals of purity. ... but all
+  of that is unsolicited and i hope i do not overshare.
 ]
 
 He was kind enough to check in with the project leads for me. This is what he
@@ -83,11 +83,11 @@ sent back, quoting them:
   not a contributor agreement. Additionally, generated prose is something we
   also want to avoid.
 
- I appreciate that the user has put in effort of their own, and this is a more
- detailed AI disclosure than you usually see, but it's important to us (and to
- our userbase) that Yarn Spinner doesn't incorporate contributions where there's
- any doubt about whether there's AI or not. If we merged this PR, I feel that we
- would not be able to refer to this project as one that doesn't use AI.
+  I appreciate that the user has put in effort of their own, and this is a more
+  detailed AI disclosure than you usually see, but it's important to us (and to
+  our userbase) that Yarn Spinner doesn't incorporate contributions where there's
+  any doubt about whether there's AI or not. If we merged this PR, I feel that we
+  would not be able to refer to this project as one that doesn't use AI.
 ]
 
 It was suggested that I simply remove any AI-written code from the codebase.
@@ -107,7 +107,7 @@ I'm not the only one who's done this, and on whom this puritanical stance has
 been levied. Consider the case of _Big Walk,_ house house's 2026 masterpiece
 about exploring an Australian island with your friends. Several IGF jurors
 #link("https://blog.lauramichet.com/some-igf-jurors-released-a-statement-about-ai-usage/")[released
-a joint statement] where they collectively rally against AI usage, prompting
+  a joint statement] where they collectively rally against AI usage, prompting
 house house to disclose and apologize for a small amount of AI usage in their
 game. I imagine the authors of this library are in total agreement, or at the
 very least that their business relies on their total agreement.
@@ -131,13 +131,13 @@ very least that their business relies on their total agreement.
 
 I can't bring myself to disagree with any of this. AI is being used right now to
 prop up fascism;#footnote[ Lower-case-f fascism, as used in the common parlance as
-a far-right movement or ideology. I'm not thoroughly convinced that's the
-technically correct term for what's happening in American society at the moment
--- we're in an authoritarian _neoliberalism,_ perhaps closer to Italian fascist
-corporatism than German fascism. Thus Zuckerberg's commitment to 'moving fast
-and breaking things' -- often compared with
-#link("https://www.arthistoryproject.com/artists/filippo-tommaso-marinetti/the-futurist-manifesto/")[the
-Futurist Manifesto.]]; it's being used to obviate workers; the deleterious
+  a far-right movement or ideology. I'm not thoroughly convinced that's the
+  technically correct term for what's happening in American society at the moment
+  -- we're in an authoritarian _neoliberalism,_ perhaps closer to Italian fascist
+  corporatism than German fascism. Thus Zuckerberg's commitment to 'moving fast
+  and breaking things' -- often compared with
+  #link("https://www.arthistoryproject.com/artists/filippo-tommaso-marinetti/the-futurist-manifesto/")[the
+    Futurist Manifesto.]]; it's being used to obviate workers; the deleterious
 effects of its unconstrained usage are well-known and widespread; and the very
 training of this data has been a massive breach of contemporary norms
 surrounding intellectual property. Yet nonetheless I feel they're missing
@@ -162,7 +162,10 @@ Otherwise, I will be switching to something else.
 
 == Ethics, Pragmatics, and Value Capture
 
-#media("https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ", caption: "IT'S POWERED BY A FORSAKEN CHILD?")
+#media(
+  "https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ",
+  caption: "IT'S POWERED BY A FORSAKEN CHILD?",
+)
 
 As we all know, LLMs are powered by the torment nexus. Large-scale data centers
 \= environmental catastrophe, etc. -- you know the story by now. And I don't say
@@ -171,18 +174,18 @@ was intensely value-captured. What follows in this section is a bit of
 autobiography, to explain why and how that value capture occurred. You'll have
 to forgive my sob story. Consider it an autobiography in the style of Derrida,
 which is to say, it's never really just about me.#footnote[For Derrida
-autobiography is always already an analysis of the relations between the
-individual and their conditions. Cf.
-#link("https://plato.stanford.edu/entries/derrida/")[SEP, _Derrida_], §3.
-#quote[We find the idea of auto-affection (or self-affection) in ancient Greek
-philosophy, for example in Aristotle’s definition of God as "thought thinking
-itself." Auto-affection occurs when I affect myself, when the affecting is the
-same as the affected. As we said above, Derrida will frequently write about
-autobiography as a form of auto-affection or self-relation. \[...\] Always,
-Derrida tries to show that auto-affection is hetero-affection; the experience of
-the same (I am thinking about myself) is the experience of the other (insofar as
-I think about myself I am thinking of someone or something else at the same
-time)]]
+  autobiography is always already an analysis of the relations between the
+  individual and their conditions. Cf.
+  #link("https://plato.stanford.edu/entries/derrida/")[SEP, _Derrida_], §3.
+  #quote[We find the idea of auto-affection (or self-affection) in ancient Greek
+    philosophy, for example in Aristotle’s definition of God as "thought thinking
+    itself." Auto-affection occurs when I affect myself, when the affecting is the
+    same as the affected. As we said above, Derrida will frequently write about
+    autobiography as a form of auto-affection or self-relation. \[...\] Always,
+    Derrida tries to show that auto-affection is hetero-affection; the experience of
+    the same (I am thinking about myself) is the experience of the other (insofar as
+    I think about myself I am thinking of someone or something else at the same
+    time)]]
 
 I am trans woman born and raised in Kansas who has for the past seven years
 worked software contracts and the occasional WFH W-2. I got lucky to have my
@@ -224,7 +227,10 @@ into bad faith, to accept a contradiction within myself in order to survive.
 That contradiction was between the efficacy of AI and its social harms. C. Thi
 Nguyen defines value capture in his 2026 book, _The Score._
 
-#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "7.25ff"))[
+#quote(block: true, attribution: cite(
+  <nguyenScoreHowStop2026>,
+  supplement: "7.25ff",
+))[
   [S]ometimes, we let some external, institutional systems -- rankings, metrics,
   and measures -- set our desires and goals. Let’s give this phenomenon a name.
   Call it value capture. Value capture happens when:
@@ -287,7 +293,10 @@ _metrics._
 
 Nguyen defines a metric as an extension of a _score,_ which he defines as follows:
 
-#quote(block:true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "p55"))[
+#quote(block: true, attribution: cite(
+  <nguyenScoreHowStop2026>,
+  supplement: "p55",
+))[
   A scoring system is a social process that delivers a _quantified evaluation,_
   and so enters a _singular verdict_ into some _official record._
 ]
@@ -335,7 +344,7 @@ of the accelerated rate of change brought on by LLMs.
 
 In May 2026,
 #link("https://www.reuters.com/business/retail-consumer/anthropic-unveils-dreaming-feature-help-its-ai-agents-self-improve-2026-05-06/")[Anthropic
-made a deal with SpaceX] to use their methane-burning datacenter(s) for compute.
+  made a deal with SpaceX] to use their methane-burning datacenter(s) for compute.
 
 When the AI companies were just becoming big, I had modestly high hopes for
 Anthropic. I genuinely thought they were doing good things for the field -- and
@@ -356,8 +365,8 @@ hundred lives is a small price to pay for the vast improvement of human welfare
 which AI will inevitably cause; and only they can shepard it in as the rightful
 winners of the AI arms race. And I have to admit that I would prefer Anthropic
 over OpenAI or SpaceX.#footnote[If you weren't aware, SpaceX and XAI merged,
-placing SpaceX, X the Everything App, and Grok under one roof. X - the
-everything company.] It doesn't have to be like this. We'll explore alternatives
+  placing SpaceX, X the Everything App, and Grok under one roof. X - the
+  everything company.] It doesn't have to be like this. We'll explore alternatives
 later, but for now -- what on Earth is leading them down this path?
 
 The lesswrong tech doomer has been intensely value-captured. Their reliance on
@@ -376,8 +385,8 @@ especially the French- and German-speaking philosophers writing in, or against,
 the tradition of existential phenomenology. If you spoke English, you most
 likely were following the tradition of Russell, Whitehead, Carnap, and the early
 Wittgenstein.#footnote[Or, at least, the reading which Carnap and his Vienna
-circle took of him. Wittgenstein, for his part, disavowed their belief that
-formal language was key to understanding.] If you spoke a continental language,
+  circle took of him. Wittgenstein, for his part, disavowed their belief that
+  formal language was key to understanding.] If you spoke a continental language,
 you were likely following Husserl, Heidegger, Sartre, and the Frankfurt school.
 This split cleaved philosophy into very different worlds which, until quite
 recently, had very little cross-pollination.
@@ -401,7 +410,10 @@ Nguyen relates a story about a team of engineers attempting to create an AI
 model that would generate good art. When he asked them how they were training
 the models,
 
-#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "7.59ff, emphasis mine"))[
+#quote(block: true, attribution: cite(
+  <nguyenScoreHowStop2026>,
+  supplement: "7.59ff, emphasis mine",
+))[
   One team explained that they were using the Netflix database about engagement
   hours. [...] The problem is that engagement hours are not the same as good
   art. Art can be good in so many ways. [...] But none of those qualities are
@@ -428,7 +440,10 @@ perfect monoculture, a leveling-out of desire toward the path of least
 resistance. It turns the human into standing-reserve. It lays the groundwork for
 authoritarianism.
 
-#quote(block: true, attribution: cite(<nietzscheGoodEvil2026>, supplement: "§242"))[
+#quote(block: true, attribution: cite(
+  <nietzscheGoodEvil2026>,
+  supplement: "§242",
+))[
   The same new conditions under which on an average a levelling and mediocrising
   of man will take place -- a useful, industrious, variously serviceable, and
   clever gregarious man -- are in the highest degree suitable to give rise to
@@ -538,7 +553,7 @@ effects of the COVID-19 pandemic (get your booster) and the idiotic economic
 policies of the split Trump presidencies. Many are left without work, or
 underemployed. Political unrest is already everywhere. Now, we're facing a
 bubble due to unregulated insider trading among the magnificent 7#footnote[
-Alphabet, Amazon, Apple, Tesla, Meta, Microsoft, and NVIDIA ], who among
+  Alphabet, Amazon, Apple, Tesla, Meta, Microsoft, and NVIDIA ], who among
 themselves own more than a _quarter_ of the public market. Jensen Huang, head of
 NVIDIA, who supplies the chips needed for the other 6 to run their AI
 businesses, was recently removed from office due to national security offenses,
@@ -599,13 +614,21 @@ structures of power economic and political.
 // wholesale refuse AI are being uncritical -- luddites, in the full sense of
 // the term, both laudatory and scornful.
 
-#bibliography("../assets/bib/ai-purity-politics.yaml", style: "chicago-author-date")
+#bibliography(
+  "../assets/bib/ai-purity-politics.yaml",
+  style: "chicago-author-date",
+)
 
 = Appendix
 
 == On contribution policies
 
-#media("/media/ai-purity-politics/hyperbaroque.webp", caption: "Hyperbaroque Christmas sale flyer", linked: true, crop: crop(16, 9, anchor.top))
+#media(
+  "/media/ai-purity-politics/hyperbaroque.webp",
+  caption: "Hyperbaroque Christmas sale flyer",
+  linked: true,
+  crop: crop(16, 9, anchor.top),
+)
 
 // The point of this section is to critique the contribution policies
 // as being regressive, Medievalist in their ambitions. Utopian.
@@ -615,10 +638,10 @@ e.g. on Hacker News and Lobste.rs about 'stealthing' AI usage in projects with
 strict AI policies. Most AI policies practically amount to, "if you can
 trick me into believing that it's not AI, then I'll merge it."
 The more moderate policies#footnote[
-#link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
-#link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
-#link("https://godotengine.org/article/contribution-policy-2026/")[Godot;] see
-especially the Bevy policy for a discussion on the effects of such a policy ]
+  #link("https://bevy.org/learn/contribute/policies/ai/")[Bevy],
+  #link("https://github.com/rust-lang/rust-forge/blob/daaa3a77dcce8ce0b915097b4bd97ce49e507ac7/src/policies/llm-usage.md")[Rust],
+  #link("https://godotengine.org/article/contribution-policy-2026/")[Godot;] see
+  especially the Bevy policy for a discussion on the effects of such a policy ]
 amount to something on that line. It's about maintaining quality, since you
 cannot realistically police whether or not people are contributing to your
 project with AI. I believe that any attempt to do so is not only naïve, but

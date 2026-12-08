@@ -144,16 +144,25 @@
 
 /// Crop anchors, as CSS `object-position` values. Use as `anchor.top_left` etc.
 #let anchor = (
-  top_left:    "left top",    top:    "center top",    top_right:    "right top",
-  left:        "left center", center: "center center", right:        "right center",
-  bottom_left: "left bottom", bottom: "center bottom", bottom_right: "right bottom",
+  top_left: "left top",
+  top: "center top",
+  top_right: "right top",
+  left: "left center",
+  center: "center center",
+  right: "right center",
+  bottom_left: "left bottom",
+  bottom: "center bottom",
+  bottom_right: "right bottom",
 )
 
 /// Crop media to a `w`:`h` aspect ratio, keeping the region at anchor `a`.
 /// e.g. `crop(16, 9, anchor.top)`
 #let crop(w, h, a) = {
   assert(w > 0 and h > 0, message: "crop: ratio must be positive")
-  assert(a in anchor.values(), message: "crop: anchor must be an `anchor.*` value")
+  assert(
+    a in anchor.values(),
+    message: "crop: anchor must be an `anchor.*` value",
+  )
   (kind: "crop", w: w, h: h, position: a)
 }
 
@@ -165,27 +174,47 @@
   )
   (
     class: "cropped" + if c.w < c.h { " vertical" } else { "" },
-    style: "--ar: " + str(c.w) + " / " + str(c.h) + "; object-position: " + c.position + ";",
+    style: "--ar: "
+      + str(c.w)
+      + " / "
+      + str(c.h)
+      + "; object-position: "
+      + c.position
+      + ";",
   )
 }
 
-#let media(url, caption: none, linked: false, alt: "", title: "", crop: none) = {
+#let media(
+  url,
+  caption: none,
+  linked: false,
+  alt: "",
+  title: "",
+  crop: none,
+) = {
   let img
   if url.starts-with(regex("^.*youtube|^.*youtu.be")) {
-    assert(crop == none, message: "media: crop is not supported for youtube embeds")
+    assert(
+      crop == none,
+      message: "media: crop is not supported for youtube embeds",
+    )
     img = youtube(url, title: title)
-  }
-  else if url.ends-with(regex("mp4|webm")) {
-     img = html.elem("video", attrs: (
-       controls: "true",
-       src: url,
-       alt: alt,
-       title: title,
-       .._crop-attrs(crop),
-     ))
-   }
-  else {// if url.ends-with(regex("png|jpg|jpeg|gif|webp")) {
-    img = html.elem("img", attrs: (src: url, alt: alt, title: title, .._crop-attrs(crop)))
+  } else if url.ends-with(regex("mp4|webm")) {
+    img = html.elem("video", attrs: (
+      controls: "true",
+      src: url,
+      alt: alt,
+      title: title,
+      .._crop-attrs(crop),
+    ))
+  } else {
+    // if url.ends-with(regex("png|jpg|jpeg|gif|webp")) {
+    img = html.elem("img", attrs: (
+      src: url,
+      alt: alt,
+      title: title,
+      .._crop-attrs(crop),
+    ))
     // todo: warn on missing suffix
     // see https://github.com/typst/typst/issues/1322
   }
