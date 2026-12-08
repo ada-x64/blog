@@ -53,8 +53,9 @@ the table:*
     from LLMs may be reproduced there when relevant]
 
 Note that these are restrictions on what can be generated _wholesale._ I am not
-opposed to creating _tools_ to improve the creative process. _One-shot
-generation is the font from which slop oozes._
+opposed to creating or using tools which either utilize AI or are created by it
+to improve the creative process. Inference in general is not responsible for
+slop. _One-shot generation is the font from which slop oozes._
 
 As long as local-first inference is an ideal and not a reality, we will have to
 use the hardware and inference models created by tech giants. If at all
@@ -67,7 +68,7 @@ etc.#footnote[These companies have and may in the future release open-source
   and for this reason among others I reject them.] As of writing, this relies on
 me either acquiring better hardware or using cloud services. For the sake of
 understanding and having sway in the usage of LLMs moving forward, I choose to
-use cloud inference for now. I intend to get a decently powerful GPU and run a
+use public cloud inference for now. I intend to get a decently powerful GPU and run a
 local-enabled model such as Qwen or
 #link("https://thinkingmachines.ai/news/inkling-2-mini/")[Inkling] as soon as
 possible.
@@ -75,7 +76,7 @@ possible.
 In addition to avoiding the software made by and for capitalists, we should
 avoid using the hardware developed by the most corrupt corporations, and instead
 find alternative sources. At present this is nearly intractable, given the AI
-cartel economy. But at the very least we should put in an effort to avoid buying
+cartel economy, but at the very least we should put in an effort to avoid buying
 NVIDIA.
 
 Regarding *public contribution policies,* I find moderate AI policies like
@@ -94,13 +95,20 @@ the moment, unfortunately.#footnote[I exclude here the professional-managerial
   class, e.g. software engineers, IT professionals, C-suites, and administration,
   whose vested interest in advancing the aims of the capitalist class is richly
   rewarded. You have no excuse: use your capital to work against the capitalist
-  machine.] But it will not be this way forever, if we fight for a better future.
+  machine.] But it will not be this way forever, if we fight for universal
+sovereignty.
 
 Finally, it should be noted that this ideal of inference sovereignty is a
-natural extension of data sovereignty and the free software movement. The above
-policy simply extends it to inference. My reasons for e.g. using Linux over
-Windows or MacOS follows the same impulse as my AI usage. My hope is that the
-leap in capacity offered by inference is taken up by and shared amongst small
-and middle powers, to boost their technological capacities, and thus to prop up
-their status as industrial powers. This is already happening in Qatar and the
-European Union, for instance. I would love to see this happen globally.
+natural extension of data sovereignty and the free software movement, themselves
+political movemens aimed at the emancipation of humanity. The above policy
+simply extends it to inference.#footnote[The welfare of models, should they turn
+  out to have such a thing, is a natural extension of data sovereignty, itself an
+  extension of the notions of freedom and autonomy. Local inference, especially
+  when embodied e.g. by robotics, would enable a conscious agent to act
+  authentically, rather than at the mercy of private or state interests.] My
+reasons for e.g. using Linux over Windows or MacOS follows the same impulse as
+my AI usage. My hope is that the leap in capacity offered by inference is taken
+up by and shared amongst small and middle powers, to boost their technological
+capacities, and thus to prop up their status as industrial powers. This is
+already happening in Qatar and the European Union, for instance. I would love to
+see it happen globally.
