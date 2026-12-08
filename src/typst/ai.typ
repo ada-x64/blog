@@ -100,7 +100,7 @@ sovereignty.
 
 Finally, it should be noted that this ideal of inference sovereignty is a
 natural extension of data sovereignty and the free software movement, themselves
-political movemens aimed at the emancipation of humanity. The above policy
+political movements aimed at the emancipation of humanity. The above policy
 simply extends it to inference.#footnote[The welfare of models, should they turn
   out to have such a thing, is a natural extension of data sovereignty, itself an
   extension of the notions of freedom and autonomy. Local inference, especially
