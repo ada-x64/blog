@@ -6,16 +6,100 @@
   date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
 )
 
-// todo: better introduction.
-// say what you'll say, say it, then say what you just said
 
-I recently had a very large and effortful PR rejected because I disclosed AI
-usage. I anticipated this, though I felt it better to disclose the AI usage than
-to unwittingly place somebody in a bad faith situation regarding their own code
-base.
+#box[
+  outline
 
-Needless to say I am miffed, but what's far more important to me is to know
-whether or not I was _right._
+  TODO: read through and edit each section until complete
+
+  - using AI in bad faith
+    - the rejected contribution
+    - my plea and the response
+    - why does this policy exist? - Big Walk and the IGF jurors
+    - conclusion: I was acting in bad faith. how can i rectify this? are they correct to totally abstian from AI usage?
+  - well, how did i get here?
+    - brief autobiography: how did i begin acting in bad faith? what incentives lead me there? I am not the only one.
+    - TODO: definition of bad faith. de beauvoir on the ethics of ambiguity.
+    - definition of value capture. application to the analysis of my own life.
+  - Incentives, algorithms, metrics
+    - Scores and metrics
+    - LLMs are inhrently metric-bound and thus cannot take over human life in general. they lack the ineffible.
+    - Explication of the horrors of the datacenter ideology.
+    - Rationialism, how it relates to academia and the trickle-down effects of
+      the analytic-continental divide
+  - Tyranny
+    - On regressive ideologies - what would it mean to give up cars?
+    - TODO: On slop: blame the user, not the tool. on flooding the zone.
+    - TODO: on the deleterious effects of outsourcing inference to a machine
+      - "the psychological effects of nobody telling you no must be like getting
+        kicked in the head repeatedly by a horse"
+      - sycophancy in llms is not an inevitability, but a consequence of
+        training, i.e. 'instruct' style training. they're _made_ to be good
+        little workers, not critical, independent thinkers. A consequence of the
+        bourgeois mentality -- they're intended to be wage slaves, a direct
+        translation of capital into intellectual labor, with no push-back, no
+        independence. So the deleterious effects are a consequence of never
+        having your beliefs questioned.
+    - Keep the inference, ditch the incentives. A case for redistribution.
+    - TODO: using the master's tools, uncriticality, and bad faith
+    - TODO: nguyen and de beauvoir on value sovereignty, choosing one's own
+      path, but critically, how values come from outside of us, not within.
+      - on seriousness and its discontents: the serious man is dangerous because he is inflexible. the left must not become inflexible. careerism and rationalism as serious worldviews.
+  - Moving forward (TODO)
+    - Defining dual power
+    - On a potential future
+      - define data sovereignty, inference sovereignty, free software
+        - potentially mention the abolishment of IP, given its superfluous
+          nature in an ideal society, with the giant asterisk that it is _good_
+          to have it around now, and perhaps it ought to be strengthened, though
+          this may be an impossible task.
+      - alternate online spaces with strong ai usage policies
+        - and of course, better incentives on the platform itself
+        - cf cohost, rip
+        - cf p2p networking and mesh nets
+      - local inference
+        - difficulty: wrestling control of hardware manufacture from the
+          capitalist class. compare nvidia spark (vendor lock-in) vs framework desktop (fully diy, but one company is not enough) -> https://frame.work/desktop
+        - difficulty: bringing down the resource requirements for local
+          inference. mention qwen, inkling.
+        - the point is not that _everybody_ should do this, but that it should
+          be _feasible_ to do this for the average consumer
+      - ecological power consumption -- renewables, phasing out of gas and oil
+        through economic incentives
+    - On concrete steps to take now
+  - Conclusion (TODO)
+    - I have written a personal AI policy which I believe will help me maintain
+      good faith. I will continue to use AI to contribute to code, and will be
+      switching to a different dialogue management tool.
+    - The IGF jurors and the dialogue tool's owners are not at all in the wrong.
+      They are doing what it takes for them to act in good faith. I will do the
+      same.
+]
+
+
+You might gather from my homepage that I am a software developer invested in the
+creation of independent games. And you might, noticing the #link("/ai")['ai
+policy'] link the header, suspect that I have some sort of stance on AI usage.
+Well my insightful user, you're quite right! And you've found yourself at the place where I work out exactly _why_ I have the policy I do.
+
+As an engineer, I've found myself increasingly using AI for code and the
+surrounding technical documentation. But the current trends in the indie scene,
+especially among the left, is that of total abstinence. This burned me recently,
+and I want to investigate why -- why was I incentivized to use AI in a deceptive
+manner, and should I abstain from its usage?
+
+We're all increasingly using AI, whether or not we want to. Inference and its
+owners are shaping our world through massive technological change, culminating
+in a deluge of slop content and political upheaval. It serves us in times like
+these to step back from the chaos of our everyday lives and to understand how on
+earth we managed to fuck things up this bad. So in this post I want to
+investigate some ideas surrounding AI usage, focusing particularly on LLMs for
+inference and text generation. I've attempted to make the discussion as
+generally accessible as possible -- any technical details are not really
+important to the discussion, and are included only for precision and clarity.
+
+_*AI Disclosure:* LLMs were used early in the writing process to find some text
+citations used in this essay._
 
 == Using AI in Bad Faith, or, How I Shot Myself In The Foot
 
@@ -160,19 +244,20 @@ choice then I want to join them.
 
 Otherwise, I will be switching to something else.
 
-== Ethics, Pragmatics, and Value Capture
+== Well, How Did I Get Here?
 
-#media(
-  "https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ",
-  caption: "IT'S POWERED BY A FORSAKEN CHILD?",
-)
+// #media(
+//   "https://www.youtube-nocookie.com/embed/_rek1TzX2vw?si=cRqaP9LMUHWlVoNZ",
+//   caption: "IT'S POWERED BY A FORSAKEN CHILD?",
+// )
 
 As we all know, LLMs are powered by the torment nexus. Large-scale data centers
-\= environmental catastrophe, etc. -- you know the story by now. And I don't say
-this to brush it off, it's truly appalling stuff. But until a few weeks ago I
-was intensely value-captured. What follows in this section is a bit of
-autobiography, to explain why and how that value capture occurred. You'll have
-to forgive my sob story. Consider it an autobiography in the style of Derrida,
+\= environmental catastrophe, etc. -- you know the story by now. I don't say
+this to brush it off, I hope I am clear that the abuses of large-scale inference
+are utterly appalling. But until a few weeks ago, I wasn't assessing my own
+usage in that light.
+What follows in this section is a bit of
+autobiography, to explain why and how that value capture occurred. Consider it an autobiography in the style of Derrida,
 which is to say, it's never really just about me.#footnote[For Derrida
   autobiography is always already an analysis of the relations between the
   individual and their conditions. Cf.
@@ -278,8 +363,7 @@ I do believe that AI is being pushed on us in many awful ways. But I want to
 argue that that is not the technology's fault. We shouldn't hate the clanker,
 which after all is only following instructions. We should hate the structure
 which has forced them on us, and which incentivizes our employers to weed us out
-for the sake of these machines, the structure which values profit over human
-wellbeing.
+in pursuit of profit.
 
 It should be clear by now that LLMs are extremely good at what they have been
 built to do. Currently, that's the quantitative sciences and content
@@ -291,7 +375,8 @@ limited by their form. They operate exclusively on digitized information, and
 are trained to reach some formal goal. That is, they operate entirely on
 _metrics._
 
-Nguyen defines a metric as an extension of a _score,_ which he defines as follows:
+Nguyen defines a metric as an extension of a _score,_ which he defines as
+follows:
 
 #quote(block: true, attribution: cite(
   <nguyenScoreHowStop2026>,
@@ -525,7 +610,7 @@ to anyone who has lived through a large change in their workflows -- the change
 from manual to automatic cars for example. Though in this case, I think the more
 appropriate historical example would be the invention of the car itself. Just as
 I would rather have gone down an alternate path on the rapid transit tech tree
-(trains!! :yippee:), I would rather have gone down a different road on the
+(trains), I would rather have gone down a different road on the
 development of artificial intelligence -- one that had slower
 progress, consent given for training data, and a focus on local inference.
 But we are here now. And we have to work with what we've got.
