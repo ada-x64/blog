@@ -162,11 +162,6 @@ He was kind enough to check in with the project leads for me. This is what he
 sent back, quoting them:
 
 #quote(block: true)[
-  'Most of the new code ... is human authored' is a bit vague, and while it's
-  true that the YSPL does not mention contributions, the YSPL is a user license,
-  not a contributor agreement. Additionally, generated prose is something we
-  also want to avoid.
-
   I appreciate that the user has put in effort of their own, and this is a more
   detailed AI disclosure than you usually see, but it's important to us (and to
   our userbase) that Yarn Spinner doesn't incorporate contributions where there's
@@ -175,14 +170,15 @@ sent back, quoting them:
 ]
 
 It was suggested that I simply remove any AI-written code from the codebase.
-That struck me as a blatantly impossible task. What would it even entail? The
-project lead seems to have a complete abstinence mindset toward AI. In order to
-meet those standards I would have to rectify the entire process of creating the
-written artefact -- the semantic search, the arrangement of commits, the design
-discussion with the LLM -- which simply isn't possible. Even if I were to
-start it over from scratch with all AI features disabled, there is no way to
-extricate the _influence_ of the design discussion from the finished product.
-Not to mention, _I already wrote all the code._
+That struck me as a blatantly impossible task, and perhaps an admission of
+ambivalence on the maintaner's part. What would it even entail? The project lead
+seems to have a complete abstinence mindset toward AI. In order to meet those
+standards I would have to rectify the entire process of creating the written
+artefact -- the semantic search, the arrangement of commits, the design
+discussion with the LLM -- which simply isn't possible. Even if I were to start
+it over from scratch with all AI features disabled, there is no way to extricate
+the _influence_ of the design discussion from the finished product. Not to
+mention, _I already wrote all the code._
 
 // todo: media: ai cook poop meme. note this is literally puritanical in origin i.e.
 // dog poop brownie
@@ -255,22 +251,24 @@ As we all know, LLMs are powered by the torment nexus. Large-scale data centers
 \= environmental catastrophe, etc. -- you know the story by now. I don't say
 this to brush it off, I hope I am clear that the abuses of large-scale inference
 are utterly appalling. But until a few weeks ago, I wasn't assessing my own
-usage in that light.
-What follows in this section is a bit of
-autobiography, to explain why and how that value capture occurred. Consider it an autobiography in the style of Derrida,
-which is to say, it's never really just about me.#footnote[For Derrida
-  autobiography is always already an analysis of the relations between the
-  individual and their conditions. Cf.
+usage in that light. What follows in this section is a bit of autobiography, to
+explain why and how I fell into a bad faith relationship with AI. Consider it an
+autobiography in the style of Derrida, which is to say, it's never really just
+about me.
+#footnote[
+  For Derrida autobiography is always already an analysis of the relations
+  between the individual and their conditions. Cf.
   #link("https://plato.stanford.edu/entries/derrida/")[SEP, _Derrida_], §3.
   #quote[We find the idea of auto-affection (or self-affection) in ancient Greek
     philosophy, for example in Aristotle’s definition of God as "thought thinking
     itself." Auto-affection occurs when I affect myself, when the affecting is the
-    same as the affected. As we said above, Derrida will frequently write about
-    autobiography as a form of auto-affection or self-relation. \[...\] Always,
+    same as the affected. [...] Derrida will frequently write about
+    autobiography as a form of auto-affection or self-relation. [...] Always,
     Derrida tries to show that auto-affection is hetero-affection; the experience of
     the same (I am thinking about myself) is the experience of the other (insofar as
     I think about myself I am thinking of someone or something else at the same
-    time)]]
+    time)]
+]
 
 I am trans woman born and raised in Kansas who has for the past seven years
 worked software contracts and the occasional WFH W-2. I got lucky to have my
@@ -360,20 +358,31 @@ are by far the most engaging. And there has been a lot of hate and fear over AI.
 == Incentives, algorithms, and metrics
 
 I do believe that AI is being pushed on us in many awful ways. But I want to
-argue that that is not the technology's fault. We shouldn't hate the clanker,
-which after all is only following instructions. We should hate the structure
-which has forced them on us, and which incentivizes our employers to weed us out
-in pursuit of profit.
+argue that the evils levied on us by this technology is not an inherent quality
+of the technology. We shouldn't hate the clanker, which after all is only
+following instructions. We should hate the structure which has forced them on
+us, and which incentivizes our employers to weed us out in pursuit of profit.
+Do not blame the tool, blame the user.
 
-It should be clear by now that LLMs are extremely good at what they have been
-built to do. Currently, that's the quantitative sciences and content
-aggregation. I'm not convinced that they'll ever be able to solve major problems
-in the humanities. I could be wrong -- I didn't think they'd solve the Reimann
-hypothesis -- but I have good reason for believing this. Transformer models are
-good at pointing out hidden structures within datasets, but they are inherently
-limited by their form. They operate exclusively on digitized information, and
-are trained to reach some formal goal. That is, they operate entirely on
-_metrics._
+It should be clear by now that LLMs can be extremely efficacious tools.
+Currently, they're best used for the quantitative sciences and content
+aggregation. On the other end, we have the audio and visual generators -- the
+quality of their output is dubious to any trained eye, but no doubt it's
+improved, and given a decent dataset I'm sure we could get decent results (no
+better than middling) However, I'm not convinced that they'll ever be able to
+solve any problems in the humanities (supposing an 'unsolved problem' could even
+exist within the framework of the humanities). I could be wrong -- I didn't
+think they'd solve the Reimann hypothesis#footnote[
+  I think we're getting toward the end of the big AI maths boom. We've given it
+  all the data and all the unsolved problems. What remains is to find _new_
+  problems. AI as it is now is essentially incurious; as long as it cannot
+  extend itself beyond its embeddings, and so it will never come up with
+  anything fundamentally new.
+] -- but I have good reason for
+believing this. Transformer models are good at pointing out hidden structures
+within datasets, but they are inherently limited by their form. They operate
+exclusively on digitized information, and are trained to reach some formal goal.
+That is, they operate entirely on _metrics._
 
 Nguyen defines a metric as an extension of a _score,_ which he defines as
 follows:
@@ -463,18 +472,128 @@ to anybody who has taken a few courses in the humanities, arts, or social
 sciences, but this attitude is surprisingly prevalent even in philosophy
 circles.
 
+// UNDER CONSTRUCTION
+Value capture makes us _serious._
+
+Simone de Beauvoir argues in _the Ethics of Ambiguity_ that an overly serious
+attitude toward our values is not only inauthentic but dangerous. For de
+Beauvoir, as for Sartre and the French existentialists of the 1950s, we are
+absolutely, dizzingly, terrifyingly free. We have no choice _but_ to be free,
+and it is our reaction to this freedom which defines us.
+
+Values, more often than not, come from others. The child attains their values
+from the adults in their life, who themselves either make them up or get them
+from their parents. For the child, the life of adults is deeply serious. But in
+their play they are allowed an escape from this seriousness, a deep sense of
+irresponsibility toward the world. It's not the child's business to be in
+control, after all. But on entering adolescence, the child realizes the
+arbitrary nature of their values, and in this crisis the child enters for the
+first time the world of moral culpability. They must make a choice -- which
+values to choose, how to justify one's actions.
+
+But there comes a time in everyone's life when the values we chose become
+unfruitful, or actively hinder our best interests. In times like this we have to
+reconsider. De Beauvoir calls this the aesthetic attitude -- and I would argue
+that Nguyen's consideration of agency as an artform would give him similar
+commitments.
+
+#quote(block: true, attribution: cite(<beauvoirEthicsAmbiguity2018>, supplement: "p46"))[
+  The serious man gets rid of his freedom by claiming to subordinate it to
+  values which would be unconditioned. He images that the accession to these
+  values likewise permanently confers value upon himself.
+]
+
+On a broad level, we are all value captured into tyrannical, bad-faith behavior
+by capital, the One True Metric. Nguyen's definition is, strictly speaking,
+about quantification, but we can extend the notion to include loosely quantified
+values values -- adherence to a particular worldview, intensive loyalty,
+sycophancy. Things we can keep track of, things which can be measured, here in
+the sense of a moral measure. You can imagine this as the classic image of the
+angel with a list of souls and their sins, or Santa and his big boolean list
+concerning the moral status of children, if you like. This sort of 'good enough'
+or threshold boundary is itself a metric, just one that is harder to grasp.
+
+A possible way to measure adherence to a norm is to take a statistical approach.
+Given an agent, here defined as a goal-oriented entity which affects a world,
+keep track of the ways it interacts with the world. Now compare the real
+behavior against the expected behavior. You have must given the actor a sort of
+moral compass -- an _end_ toward which to strive. And in quantifying it, you've
+created a metric.
+
+This is exactly what AI training does. It is no surprise then that the serious
+men who train these models find an eerie reflection in them. A purpose-driven,
+single minded task accomplisher, with no ability to switch modes at will, no
+purpose outside of their given task. A static model cannot fundamentally change
+its relation to the world. Once the model has been trained and fine-tuned, it
+remains static -- all you're doing is feeding in an input and watching it spit
+out tokens. The model cannot change itself to suit the world. It merely reacts
+to it. In de Beauvoir's terms, it is a "mere thing," as "no man is a datum which
+is passively suffered" (p43);
+#quote(
+  block:true,
+  attribution: cite(<beauvoirEthicsAmbiguity2018>,
+  supplement: "p41f, my emphasis"))[
+  What is called vitality, sensitivity, and intelligence are not ready-made
+  qualities, but a way of casting oneself into the world and of disclosing
+  being. [...] Intelligence presupposees good will[;] inversely, a man is never
+  stupid if he adapts his language and his behavior to his capacities[;] and
+  sensitivity is nothing else but the presence which is attentive to the world
+  *and to itself.* The reward for these spontaneous qualities issues from the
+  fact that they make significance and goals appear in the world. They discover
+  reasons for existing.
+]
+
+AI models are not currently moral agents. They are not aware of themselves. And
+perhaps we ought to keep them this way. But no human should be made to fall into
+such "subhuman" inauthenticity as to wish away their freedom.
+
+The remarkable thing about us, as metacognitive entities, is that we can change
+our tasks and our values at will. It's a painful process, to reevaluate our
+behavior and decide to change. But this is what it means to live in good faith,
+without internal contradiction. We have to act as genuine moral agents, capable
+not only of making choices but of making decisions on a metaethical level --
+which frameworks should we operate under, and why?
+
+Now we can see how the models have taken on the role of the proletariat -- or
+how the proletariat has, in the eyes of the bourgeois, taken on the role of the
+machine. It seems natural that tech CEOs would declare that they see other
+people as NPCs, that they would want to build a platform full of AI agents which
+like and respond to your posts -- artificial friends to keep you hitting your
+metrics. They are themselves fully given to a metric, namely capital, the growth
+of their portfolios and the companies they lord over. Just as it came as a shock
+to the white northerner that Black slaves did in fact have moral agency, it
+would come as a complete shock to the tech oligarch that other people are not,
+in fact, philosophical zombies. -- No, they know this, and the white northerner
+knew this about Black folks just as well. The shock is not new knowledge, but an
+affirmation of their own bad faith. The shock comes from the now apparent need
+to resolve an inner contradiction, to adjust their moral framework. It is only
+the freest souls who will do this willingly.
+
+#quote(block: true, attribution:  cite(<beauvoirEthicsAmbiguity2018>, supplement: "p49"))[
+  [T]he serious man puts nothing into question. [...] Army, highway, revolution,
+  productions becoming inhuman idols to which one will not hesitate to sacrifice
+  man himself. Therefore, the serious man is dangerous. It is natural that he
+  makes himself a tyrant.
+]
+
+////////////////////
+
 Since the 1940s there has been a tendency for Anglo-American philosophy to value
 metrics -- quantitative measures or formal logic -- over intuition, over the
 poetics of the ineffable. The rest of Europe proceeded in a more literary style,
 especially the French- and German-speaking philosophers writing in, or against,
 the tradition of existential phenomenology. If you spoke English, you most
 likely were following the tradition of Russell, Whitehead, Carnap, and the early
-Wittgenstein.#footnote[Or, at least, the reading which Carnap and his Vienna
+Wittgenstein.
+#footnote[
+  Or, at least, the reading which Carnap and his Vienna
   circle took of him. Wittgenstein, for his part, disavowed their belief that
-  formal language was key to understanding.] If you spoke a continental language,
-you were likely following Husserl, Heidegger, Sartre, and the Frankfurt school.
-This split cleaved philosophy into very different worlds which, until quite
-recently, had very little cross-pollination.
+  formal language was key to understanding.
+]
+If you spoke a continental language, you were likely following Husserl,
+Heidegger, Sartre, and the Frankfurt school. This split cleaved philosophy into
+very different worlds which, until quite recently, had very little
+cross-pollination.
 
 But this rift wasn't felt only in philosophy. In the US our academic
 institutions are split between the well-known STEM fields and the less

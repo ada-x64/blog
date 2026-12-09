@@ -1,3 +1,17 @@
+beauvoirEthicsAmbiguity2018:
+  type: book
+  title: The ethics of ambiguity
+  language: eng
+  publisher:
+    name: Open Road Integrated Media
+    location: New York
+  date: 2018
+  serial-number:
+    isbn: 978-1-5040-5422-5
+  author:
+    - Beauvoir, Simone de
+  translator:
+    - Frechtman, Bernard
 marxMarxEngelsReader1978:
   type: chapter
   title: 'Socialism: Utopian and Scientific'
@@ -10,8 +24,10 @@ marxMarxEngelsReader1978:
   date: 1978
   serial-number:
     isbn: 978-0-393-09040-6
-  author: Engels, Friedrich
-  editor: Tucker, Robert C.
+  author:
+    - Engels, Friedrich
+  editor:
+    - Tucker, Robert C.
   collaborator:
     - Marx, Karl
     - Engels, Friedrich
@@ -23,9 +39,11 @@ nguyenScoreHowStop2026:
     name: Penguin Press
     location: New York
   date: 2026
+  edition: 1st printing
   serial-number:
     isbn: 978-0-593-65566-5 978-0-593-65565-8
-  author: Nguyen, C. Thi
+  author:
+    - Nguyen, C. Thi
 nietzscheGoodEvil2026:
   type: web
   title: Beyond Good and Evil
@@ -36,5 +54,7 @@ nietzscheGoodEvil2026:
     type: web
     title: Project Gutenburg
   date: 2026-10-02
-  author: Nietzsche, Friedrich
-  translator: Zimmern, Helen
+  author:
+    - Nietzsche, Friedrich
+  translator:
+    - Zimmern, Helen
