@@ -7,27 +7,43 @@
 )
 
 
-#box[
-  outline
+#html.details()[
+  #html.summary[outline]
 
-  TODO: read through and edit each section until complete
+  three passes, three checkboxes
+  - first draft
+    - *goal:* make it exist
+    - have a thesis and an outline which clearly lays out the argument
+    - split things into sections, i.e. logical units
+  - 'unit testing'
+    - *goal:* first pass at polishing for internal consistency
+    - is the section coherent, consistent, self-contained?
+    - are the references correctly cited?
+  - 'e2e testing'
+    - *goal:* final coherency check
+    - do the transitions work?
+    - is the narrative threaded throughout the essay in a clear and insightful
+      way?
 
-  - using AI in bad faith
+  0. [x][ ][ ] Introduction
+  1. [x][x][ ] using AI in bad faith
     - the rejected contribution
     - my plea and the response
     - why does this policy exist? - Big Walk and the IGF jurors
     - conclusion: I was acting in bad faith. how can i rectify this? are they correct to totally abstian from AI usage?
-  - well, how did i get here?
+  2. [x][x][ ] well, how did i get here?
     - brief autobiography: how did i begin acting in bad faith? what incentives lead me there? I am not the only one.
-    - TODO: definition of bad faith. de beauvoir on the ethics of ambiguity.
     - definition of value capture. application to the analysis of my own life.
-  - Incentives, algorithms, metrics
+  3. [ ][ ][ ] Incentives, algorithms, metrics
+    - LLM primer
     - Scores and metrics
     - LLMs are inhrently metric-bound and thus cannot take over human life in general. they lack the ineffible.
     - Explication of the horrors of the datacenter ideology.
+      - allo-exploitation and burnout, cf BCH _Beyond Disciplinary Society;_ he
+        characterizes contemporary society as achievement-society
     - Rationialism, how it relates to academia and the trickle-down effects of
       the analytic-continental divide
-  - Tyranny
+  4. [ ][ ][ ] Tyranny
     - On regressive ideologies - what would it mean to give up cars?
     - TODO: On slop: blame the user, not the tool. on flooding the zone.
     - TODO: on the deleterious effects of outsourcing inference to a machine
@@ -45,7 +61,7 @@
     - TODO: nguyen and de beauvoir on value sovereignty, choosing one's own
       path, but critically, how values come from outside of us, not within.
       - on seriousness and its discontents: the serious man is dangerous because he is inflexible. the left must not become inflexible. careerism and rationalism as serious worldviews.
-  - Moving forward (TODO)
+  5. [ ][ ][ ] Moving forward
     - Defining dual power
     - On a potential future
       - define data sovereignty, inference sovereignty, free software
@@ -67,7 +83,7 @@
       - ecological power consumption -- renewables, phasing out of gas and oil
         through economic incentives
     - On concrete steps to take now
-  - Conclusion (TODO)
+  6. [ ][ ][ ] Conclusion (TODO)
     - I have written a personal AI policy which I believe will help me maintain
       good faith. I will continue to use AI to contribute to code, and will be
       switching to a different dialogue management tool.
@@ -79,7 +95,7 @@
 
 You might gather from my homepage that I am a software developer invested in the
 creation of independent games. And you might, noticing the #link("/ai")['ai
-policy'] link the header, suspect that I have some sort of stance on AI usage.
+  policy'] link the header, suspect that I have some sort of stance on AI usage.
 Well my insightful user, you're quite right! And you've found yourself at the place where I work out exactly _why_ I have the policy I do.
 
 As an engineer, I've found myself increasingly using AI for code and the
@@ -98,23 +114,29 @@ inference and text generation. I've attempted to make the discussion as
 generally accessible as possible -- any technical details are not really
 important to the discussion, and are included only for precision and clarity.
 
+Before we begin, it should be made clear that I do not want to call anybody out
+in this post. That's why I've anonymized the information above. The point is to
+determine how we got in this situation and why I was so hurt by it, not to call
+for harassment. Witch hunts have taken place on both sides of this debate, and
+the very last thing I want to do is to contribute to that.
+
 _*AI Disclosure:* LLMs were used early in the writing process to find some text
 citations used in this essay._
 
 == Using AI in Bad Faith, or, How I Shot Myself In The Foot
 
-I've been planning on using a particular dialogue runner for my game project for
+I've been planning on using a particular dialogue runner in my game project for
 some time now. It finally came time for me to start writing, and I realized that
 the integration for my engine of choice was behind. I figured that if I wanted
 to see progress I should contribute and update the codebase to support modern
 features.
 
 When I got into the codebase there was, as predicted, a lot of work to do. The
-codebase had originally shipped a rust port of the YarnSpinner compiler as well
-as a runtime and Bevy plugin. But time moves on. The project was left a major
-version behind. After discussion with the maintainer of the
-crate, we agreed that I could take a stab at it. He warned me ahead of time that
-AI usage would likely be rejected. No problem, I thought. I'll go without.
+codebase had originally shipped a rust port of the compiler as well as a runtime
+and Bevy plugin. But time moves on. The project was left a major version behind.
+After discussion with the maintainer of the crate, we agreed that I could take a
+stab at it. He warned me ahead of time that AI usage would likely be rejected.
+No problem, I thought. I'll go without.
 
 I contributed a few PRs without AI assistance but, two weeks into this journey,
 as the holidays crept up and my financial situation turned dire, I decided that
@@ -133,29 +155,35 @@ actions. As I've emphasized in prior writing, my style of AI usage is focused on
 making better code, faster. I use them to help me get unstuck, not to do things
 for me.
 
-After another week of work on this PR, in which I removed the compiler, rewrote
-large portions of the inner mechanisms, and rewrote substantial portions of the
-public API, I posted this PR.
+Another week of work on this PR, in which I replaced the compiler port with
+calls to the CLI, rewrote large portions of the inner mechanisms, and made
+changes to the public API. After some rounds of back and forth with the
+maintainer, we agreed to create a monolithic PR with all the design changes
+rolled in.
 
-I sent this in the maintainer's DMs. He, for his part, is not the author of the
-staunch anti-AI contributor policy (which is not published anywhere, if it
-exists at all), and seems to me to be a moderate on AI usage in code.
+In that PR I disclosed AI usage.
 
-#quote(block: true)[ i feel the need to preemptively apologize for the ai usage
-  in this pr and any headaches it may cause you. i figured it would be better to
-  be upfront about it. unsolicited opinion below. feel free to ignore it i just
-  really think i need to make my stance clear.
+When alerting the maintainer, I wrote this in his DMs. He, for his part, is not
+the author of the staunch anti-AI contributor policy (which is not published
+anywhere, if it exists at all), and seems to me to be a moderate on AI usage in
+code.
 
-  i am myself of two minds about the
-  subject. the whole software industry these days strikes me as a bad faith
-  institution. yet i am unwilling to turn time backwards and go back to the lower
-  quality standards i had before using llms. as an engineer i love the technology
-  but as a human being trying to raise my daughter in a just and humane world i am
-  appalled by the utter callous viciousness of the perpetuators of this tech and
-  the systems of power which have brought it about. but as a good marxist i have
-  to say that capitalism brings upon its own demise... and like engels i will
-  argue against utopian socialism and unattainable ideals of purity. ... but all
-  of that is unsolicited and i hope i do not overshare.
+#quote(block: true)[
+  i feel the need to preemptively apologize for the ai usage in this pr and any
+  headaches it may cause you. i figured it would be better to be upfront about
+  it. unsolicited opinion below. feel free to ignore it i just really think i
+  need to make my stance clear.
+
+  i am myself of two minds about the subject. the whole software industry these
+  days strikes me as a bad faith institution. yet i am unwilling to turn time
+  backwards and go back to the lower quality standards i had before using llms.
+  as an engineer i love the technology but as a human being trying to raise my
+  daughter in a just and humane world i am appalled by the utter callous
+  viciousness of the perpetuators of this tech and the systems of power which
+  have brought it about. but as a good marxist i have to say that capitalism
+  brings upon its own demise... and like engels i will argue against utopian
+  socialism and unattainable ideals of purity. ... but all of that is
+  unsolicited and i hope i do not overshare.
 ]
 
 He was kind enough to check in with the project leads for me. This is what he
@@ -164,33 +192,52 @@ sent back, quoting them:
 #quote(block: true)[
   I appreciate that the user has put in effort of their own, and this is a more
   detailed AI disclosure than you usually see, but it's important to us (and to
-  our userbase) that Yarn Spinner doesn't incorporate contributions where there's
-  any doubt about whether there's AI or not. If we merged this PR, I feel that we
-  would not be able to refer to this project as one that doesn't use AI.
+  our userbase) that [our project] doesn't incorporate contributions where
+  there's any doubt about whether there's AI or not. If we merged this PR, I
+  feel that we would not be able to refer to this project as one that doesn't
+  use AI.
 ]
 
 It was suggested that I simply remove any AI-written code from the codebase.
 That struck me as a blatantly impossible task, and perhaps an admission of
-ambivalence on the maintaner's part. What would it even entail? The project lead
-seems to have a complete abstinence mindset toward AI. In order to meet those
-standards I would have to rectify the entire process of creating the written
-artefact -- the semantic search, the arrangement of commits, the design
+ambivalence on the maintainer's part. What would it even entail? The project
+lead seems to have a complete abstinence mindset toward AI. In order to meet
+those standards I would have to rectify the entire process of creating the
+written artefact -- the semantic search, the arrangement of commits, the design
 discussion with the LLM -- which simply isn't possible. Even if I were to start
 it over from scratch with all AI features disabled, there is no way to extricate
 the _influence_ of the design discussion from the finished product. Not to
 mention, _I already wrote all the code._
 
+I felt utterly rejected. It took a lot of bravery for me to mention my will to
+contribute, and to create that contribution. I finally felt like a senior-enough
+engineer to take a codebase and run with it, senior-enough to contribute to the
+direction of a tool that my community uses. Frankly, I really needed the ego
+boost considering I had just been rejected after a months-long interview
+process. And it seemed like it was going well, up until I disclosed my AI usage.
+But isn't that what we're _supposed_ to do? I felt like I was being punished for
+trying to be ethical, and worse, that there was nothing I could do to atone.
+
 // todo: media: ai cook poop meme. note this is literally puritanical in origin i.e.
 // dog poop brownie
 
-I'm not the only one who's done this, and on whom this puritanical stance has
-been levied. Consider the case of _Big Walk,_ house house's 2026 masterpiece
-about exploring an Australian island with your friends. Several IGF jurors
-#link("https://blog.lauramichet.com/some-igf-jurors-released-a-statement-about-ai-usage/")[released
-  a joint statement] where they collectively rally against AI usage, prompting
-house house to disclose and apologize for a small amount of AI usage in their
-game. I imagine the authors of this library are in total agreement, or at the
-very least that their business relies on their total agreement.
+I'm not the only one who's been in this position. Consider the case of _Big
+Walk,_ house house's 2026 masterpiece about exploring an Australian island with
+your friends. Several IGF jurors
+#link(
+  "https://blog.lauramichet.com/some-igf-jurors-released-a-statement-about-ai-usage/",
+  [ released a joint statement ]
+)
+where they collectively rally against AI usage, prompting house house to
+disclose and apologize for a small amount of AI usage in their
+game.
+#footnote[
+    I'm not entirely certain of the timeline on this, but I know
+  there was a leak which exposed house house's AI usage around this time.
+]
+I imagine the authors of this library are in total agreement, or at the very
+least that their business, targeted largely toward wholesome indies, relies on
+their total agreement.
 
 #quote(block: true)[
   The IGF has affirmed that we may cast our votes according to our own tastes
@@ -209,34 +256,49 @@ very least that their business relies on their total agreement.
     nor that their adoption has been wholly voluntary.
 ]
 
-I can't bring myself to disagree with any of this. AI is being used right now to
-prop up fascism;#footnote[ Lower-case-f fascism, as used in the common parlance as
+I can't bring myself to fully disagree with any of this. AI is being used right
+now to prop up fascism
+#footnote[
+  Lower-case-f fascism, as used in the common parlance as
   a far-right movement or ideology. I'm not thoroughly convinced that's the
   technically correct term for what's happening in American society at the moment
   -- we're in an authoritarian _neoliberalism,_ perhaps closer to Italian fascist
   corporatism than German fascism. Thus Zuckerberg's commitment to 'moving fast
   and breaking things' -- often compared with
   #link("https://www.arthistoryproject.com/artists/filippo-tommaso-marinetti/the-futurist-manifesto/")[the
-    Futurist Manifesto.]]; it's being used to obviate workers; the deleterious
-effects of its unconstrained usage are well-known and widespread; and the very
-training of this data has been a massive breach of contemporary norms
-surrounding intellectual property. Yet nonetheless I feel they're missing
-something incredibly important. These tools work, and, when trained and used
-properly, accelerate both the production of and the improves the quality of
-goods. -- At the very least, this is true of code. I cannot speak for the visual
-and auditory arts, though it seems all evidence points to the contrary. Then
-again, I am untrained in AI usage to this end -- and a one-shot codebase is
-_always_ going to pale to a human-in-the-loop process.
+    Futurist Manifesto.]
+] and destroy the planet; it's being used as an excuse to lay off workers; the
+deleterious effects of its unconstrained usage on individuals, i.e.
+cyberpsychosis, are well-known and widespread; and the very training of this
+data has been the single most massive breach of norms surrounding
+intellectual property.
 
-So I think it's fairly clear that I was acting in bad faith here. On the one
-hand, I am an anti-authoritarian to my core, and the techno-fascists are my
-enemy. On the other hand, I use their tools.
+But nonetheless I feel they're missing something important. These tools _work,_
+and, when trained and used properly, both accelerates production and improves
+the quality of goods. -- At the very least, this is true of code. I cannot speak
+for the visual and auditory arts, since I take an abstinence approach to this
+class of neural nets, though to my untrained eye AI usage in these fields is...
+pretty bad. (Cf #link(
+  "https://www.youtube.com/watch?v=7Nl_a8KruMo&pp=ygUNYWNlcm9sYSBkbHNzNQ%3D%3D",
+  [Acerola on DLSS5 for a more considered analysis.]
+))
 
-I want to use this opportunity to investigate the ethics and pragmatics involved
-here, so that I can decide whether or not a staunch anti-AI contribution policy
-is necessary or good, and to evaluate my own AI usage. I want to do right, so if
-the AI luddite's commitment to absolute abstinence is in fact the better
-choice then I want to join them.
+// I need to define bad faith somewhere in here. But frankly I don't want to read Sartre, i find him so distasteful...
+
+It seems that any attempt to use AI in an ethical manner would necessarily
+proceed in bad faith. On the one hand, I am an anti-authoritarian to my core,
+and the techno-fascists are my enemy. On the other hand, I use their tools. This
+internal contradiction -- an subconscious lie to oneself, to justify ones
+actions despite knowledge of a difficult truth -- is exactly what bad faith is.
+When faced with this we ought to dredge up the source of this untruth and
+resolve the contradiction -- in Hegel's terms, to sublimate the contradiction
+into a higher form, closer to truth.
+
+To that end, I want to use this opportunity to investigate the ethics and
+pragmatics involved here. I want to know whether or not a staunch anti-AI
+contribution policy is necessary or good, and to evaluate my own AI usage. Above
+all, I want to do right, so if the AI luddite's commitment to absolute
+abstinence is in fact the better choice then I want to join them.
 
 Otherwise, I will be switching to something else.
 
@@ -247,6 +309,7 @@ Otherwise, I will be switching to something else.
 //   caption: "IT'S POWERED BY A FORSAKEN CHILD?",
 // )
 
+// todo: probably don't need this motivation paragraph
 As we all know, LLMs are powered by the torment nexus. Large-scale data centers
 \= environmental catastrophe, etc. -- you know the story by now. I don't say
 this to brush it off, I hope I am clear that the abuses of large-scale inference
@@ -276,43 +339,48 @@ start in software around 2019, when WFH became the norm, and that I managed to
 stick with it for this long. But with recent return-to-office mentalities and
 the utter displacement of my style of work with AI-skilled contractors, it
 should go without saying that the past few years have been _extremely
-trepidatious._ Up to this point I have managed to avoid spending a substantial
-amount of time in the company of bigots, largely by staying at home. I'm no
-longer afforded this luxury. My attempts during financial downturns to get a stable
-'shit job' e.g. at a local bakery almost always end up in consistent
-misgendering and debilitating anxiety episodes. So, circa June 2025, I felt
-myself pushed to use AI. I had previously been a 'refusenik,' but rising debts,
-social precariousness, and my partner's exhaustion pushed me to give in. Either
-I get a job using LLMs, I thought, or I die.
+trepidatious._
 
-As I started writing the code above, I had just gotten off contract with
-Microsoft Research. As you might expect, at MS Research we were encouraged to
-use LLMs heavily. In fact, at the start, I went a bit off the deep-end and
-created an extremely vibe-coded project, my thought process being that I ought
-to see exactly how much I can get away with before I dial back in. The majority
-of the time thereafter was spent cleaning it up (though I would have much rather
-tossed it and started over, having learned something). Up until I signed this
-contract, my primary issue with using LLMs as coding assistance was their
-efficacy. I had been using free tier models (when possible), or just
-copy-pasting stuff from a Claude web chat. In comparison with my prior LLM
-usage, unlimited access to frontier models was an absolutely mind-blowing
-experience. And this was right as Fable and Astra were being released -- very
-exciting times! We were right on the heel of the Millennium problems in
-mathematics. Navier-Stokes fell shortly after my contract expired, the Reimann
-hypothesis while I was writing the PR above. For many people like me who are
-enamored with the notion of epistemological progress, it was -- and still is --
-hard _not_ to be enthusiastic about these gains and the potential for the
-future.
+Up to this point I have managed to avoid spending a substantial amount of time
+in the company of bigots, largely by staying at home. I'm no longer afforded
+this luxury. My attempts during financial downturns to get a stable 'shit job'
+e.g. at a local bakery almost always end up in consistent misgendering and
+debilitating anxiety episodes. So, circa June 2025, I felt myself pushed to use
+AI. I had previously been a 'refusenik,' but rising debts, social
+precariousness, and my partner's exhaustion pushed me to give in. Either I get a
+job using LLMs, I thought, or I die.
 
-I was in the midst of value capture. I had to value LLMs because refusing to do
-so meant a refusal of my chosen career and my financial wellbeing. I was forced
-into bad faith, to accept a contradiction within myself in order to survive.
-That contradiction was between the efficacy of AI and its social harms. C. Thi
-Nguyen defines value capture in his 2026 book, _The Score._
+I had just gotten off contract with Microsoft Research when I started working on
+the dialogue system above. As you might expect, at MS Research we were
+encouraged to use LLMs heavily. I went into this contract with the desire to
+master the tool I had been given. At the start, I went a bit off the deep-end
+and created an extremely vibe-coded project, leaning heavily into
+automation-as-acceleration. My thought process was that I ought to see exactly
+how much I can get away with before I dial back in. The majority of the
+remaining time in my contract was spent cleaning it up (though it would have
+likely been faster to toss it and start over, having learned something). Up
+until I signed this contract, my primary issue with using LLMs as coding
+assistance was their efficacy. I had been using free tier models (when
+possible), or just copy-pasting stuff from a Claude web chat. In comparison with
+my prior LLM usage, unlimited access to frontier models was an absolutely
+mind-blowing experience. And this was right as Fable and Astra were being
+released -- very exciting times! We were right on the heel of the Millennium
+problems in mathematics. Navier-Stokes fell shortly after my contract expired,
+the Reimann hypothesis while I was writing the PR above. For many people like me
+who are enamored with the notion of progress in the sciences, it was -- and
+still is -- hard _not_ to be enthusiastic about these gains and the potential
+for the future.
+
+I was in the midst of value capture. I _had_ to value LLMs because refusing to
+do so meant a refusal of my chosen career and my financial wellbeing. I was
+forced into bad faith, to accept a contradiction within myself in order to
+survive. That contradiction was between the efficacy of AI and its social harms.
+
+C. Thi Nguyen defines value capture in his 2026 book, _The Score._
 
 #quote(block: true, attribution: cite(
   <nguyenScoreHowStop2026>,
-  supplement: "7.25ff",
+  supplement: "p8f",
 ))[
   [S]ometimes, we let some external, institutional systems -- rankings, metrics,
   and measures -- set our desires and goals. Let’s give this phenomenon a name.
@@ -330,21 +398,32 @@ technology to, under the right guidance, progress toward the betterment of
 mankind. This value was taken up by the tech execs, who simplified it, stripped
 out the nuance, and crucially, placed themselves in leadership.
 
-The first alarm was the intentional psychological manipulation of social media
-users in favor of ad revenue. Tech execs genuinely believed that they were doing
-something good by harnessing behavioral psychology to encourage online
-socialization -- or at least, that is the narrative. The like button and its
-fallout is perhaps the most visible and explicit metric-to-value-capture
-pipeline we've seen.
+If we look back, the move to capture our values is fairly obvious. The first
+alarm was the intentional psychological manipulation of social media users to
+keep them on their platforms and gain more ad revenue. Tech execs genuinely
+believed that they were doing something good by harnessing behavioral psychology
+to encourage online socialization -- or at least, that is the narrative. The
+like button and its fallout is perhaps the most bald-faced
+metric-to-value-capture pipeline we've seen. The quantification of values
+flattens them out, removes the nuance and the richness from them, leaves us
+hollowed out and docile.
 
-#quote(block: true)[
+#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "p11"))[
   It’s particularly easy, with Twitter, to see the exact contours of the value
-  shift. The platform’s scoring system -- its Likes and Retweets and
-  Follows -- doesn’t register empathy, or understanding, or finding out something
-  that really transforms you down the line. It measures quick-fire popularity.
+  shift. The platform’s scoring system -- its Likes and Retweets and Follows --
+  doesn’t register empathy, or understanding, or finding out something that
+  really transforms you down the line. It measures quick-fire popularity.
   Twitter’s metrics don’t capture the difference between somebody who chuckled
   for a second at your tweet and somebody who was shaken to their core. If they
   both just click Like, then Twitter counts them the same.
+
+  [...] You encounter a deep tweet. At first you don’t like it; you disagree
+  with it. But it sticks in your craw; it gnaws at you. Slowly, it changes your
+  mind—but that takes a week. The value of that tweet comes in a slow burn. But
+  it’s pretty unlikely that you’ll go back and find that tweet to Like it. [...]
+  One of the central reasons we communicate with each other is to learn, to be
+  challenged, to have our understanding transformed, which takes time. But that
+  kind of communication isn’t valued by Twitter’s scoring system.
 ]
 
 Techno-optimism is not the only way I've been value-captured. I also spend way
@@ -360,27 +439,45 @@ are by far the most engaging. And there has been a lot of hate and fear over AI.
 I do believe that AI is being pushed on us in many awful ways. But I want to
 argue that the evils levied on us by this technology is not an inherent quality
 of the technology. We shouldn't hate the clanker, which after all is only
-following instructions. We should hate the structure which has forced them on
-us, and which incentivizes our employers to weed us out in pursuit of profit.
-Do not blame the tool, blame the user.
+following instructions, nor should we hate everybody who uses them, though I
+will happily admit that slopmongers should go to hell. What we should hate is
+the structure which coerces us into using AI, and which incentivizes our
+employers to weed us out in pursuit of profit. To show this, we'll need to take
+a (quick, and shallow) look at how AI works and why its being used as it is. The
+discussion will focus on LLMs -- a particular class of AI, which happens to be
+the most powerful one, and the one with which most people are familiar -- but
+we'll briefly talk about other kinds of model as well.
 
 It should be clear by now that LLMs can be extremely efficacious tools.
 Currently, they're best used for the quantitative sciences and content
 aggregation. On the other end, we have the audio and visual generators -- the
-quality of their output is dubious to any trained eye, but no doubt it's
-improved, and given a decent dataset I'm sure we could get decent results (no
-better than middling) However, I'm not convinced that they'll ever be able to
-solve any problems in the humanities (supposing an 'unsolved problem' could even
-exist within the framework of the humanities). I could be wrong -- I didn't
-think they'd solve the Reimann hypothesis#footnote[
+quality of their output is dubious to any trained eye, but no doubt it's been
+improving since Deep Dream. Given an excellent dataset, I'm sure we could get
+decent results (no better than middling without human intervention). However,
+I'm not convinced that they'll ever be able to solve any problems in the
+humanities (supposing an 'unsolved problem' could even exist within the its
+framework). I could be wrong -- I didn't think they'd solve the Reimann
+hypothesis
+#footnote[
   I think we're getting toward the end of the big AI maths boom. We've given it
   all the data and all the unsolved problems. What remains is to find _new_
   problems. AI as it is now is essentially incurious; as long as it cannot
   extend itself beyond its embeddings, and so it will never come up with
   anything fundamentally new.
-] -- but I have good reason for
-believing this. Transformer models are good at pointing out hidden structures
-within datasets, but they are inherently limited by their form. They operate
+]
+-- but I have good reason for believing this.
+
+_Transformer models,_ the underlying technology behind most if not all AI, are
+good at pointing out hidden structures within datasets (semantic boundaries) and
+extrapolating from them. They are trained on streams of information split into
+tokens (in the case of LLMs, often words, or bits of words, or phrases). Given a
+large dataset, the neural net is trained through large numbers of repetition to
+take in a stream of tokens and predict the next one. From there, they can create
+whole streams of predictions, which can take the form of text, audio, images --
+anything which can be quantified and saved in digital storage.
+
+Technologically, transformer models are incredibly impressive. But like any
+digital technology, they are inherently limited by their form. They operate
 exclusively on digitized information, and are trained to reach some formal goal.
 That is, they operate entirely on _metrics._
 
@@ -395,11 +492,48 @@ follows:
   and so enters a _singular verdict_ into some _official record._
 ]
 
-So a score is a quantified (not necessarily numerical) measure of value. Metrics
-are then a particular kind of scoring system -- they're scoring systems taken to
-their absolute limit. "Metrics are an _unbounded_ scoring system. They
-reach across the human universe, aiming to speak and coordinate more and more of
-it, to put it under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement: "p229").
+So a _score_ is a quantified (not necessarily numerical) measure of value. This
+can take the form of digitized rules, it could be the score board at the
+baseball field, it could be the key performance indicator at your job.
+
+Technically speaking, quantification means translating a fuzzy concept into a
+sharp one, that is, translating terms from phenomenology into information theory
+-- translating from _what is experienced_ into _data,_ into information in its
+technical sense. On the most fundamental level, digital information is a long
+series of yes/no questions -- strings of bits, 0s and 1s. By translating from
+phenomenology to information theory, we loose the fuzzy, imprecise character of
+experience in favor of cold hard fact, in favor of what Sartre and de Beauvoir
+would call facticity.
+
+// husserl on logic would be so good here but it's not the right audience
+
+In making scoring systems we trade local specificity for global legibility. For
+example, no score will be able to capture the style points of a sick kickflip.
+If we want to score a skateboard trick, we have to operate on something that can
+be objectively measured -- the height a skater gets off a halfpipe, or the
+number of spins, for example. This means that we miss out on ineffable things
+like grace in our measurements. That, too, can be quantified, as exemplified by
+the ice skating judge's score card; but importantly, the exact judgments by
+which the judge scores remain private and subjective. The score card is an
+explicit flattening of an ineffible quality into a quantitative score.
+
+That sort of trade is massive, but in many cases it's worthwhile so that we can
+have an objective standard. This objectification and quantification is essential
+for the operations of socialized labor, for centralized planning, for governance
+in general. And it's core to our notion of fairness. We often refer to a scoring
+mechanism or the rules of a game when we want to arbitrate disputes. But scoring
+systems have tradeoffs, and they have limits. Whenever we create a scoring
+system, we inherently lose something, some aspect of the ineffible quality of
+the value as experienced.
+
+Scoring systems are typically taken on only temporarily: we grant them control
+over our behavior for a limited time, and in a limited context. Metrics, though,
+are different. "Metrics are an _unbounded_ scoring system. They reach across the
+human universe, aiming to speak and coordinate more and more of it, to put it
+under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement:
+"p229"). Metrics are what happens when a score escapes containment. We engulf
+the world in the magic circle and forget that we're playing a game. We become
+serious.
 
 Scores can be wonderful things. They are what makes a game a game, for instance.
 But our attitude toward scores and the boundaries we place on them matter a
@@ -408,19 +542,10 @@ first book, _Games: Agency as Art._ _The Score_ extends this account to
 understand why games and _gamification_ feel so different. His answer? Scores
 are bounded. Metrics are not. And our attitude towards metrics -- often deadly
 serious -- lend themselves to an inflexibility characteristic of value capture.
-In particular, this is striving play -- striving toward an ever greater number
-in your bank account, rather than seeing the metric as a temporary end, to be
-taken up lightly and later discarded when it no longer meets your needs.
-
-In making scoring systems we trade local specificity for global legibility. For
-example, no score will be able to capture the style points of a sick kickflip.
-If we want to measure a skateboard trick, we have to operate on something that
-can be objectively measured -- the height off a halfpipe, or the number of
-spins, for example. This means that we miss out on ineffable things like grace
-in our measurements. That sort of trade is massive, but in many cases it's
-worthwhile so that we can have an objective standard. This objectification and
-quantification is essential for the operations of socialized labor, for
-centralized planning, for governance in general. But it has tradeoffs.
+This serious attitude is _achievement play_ -- working toward an ever greater
+number in your bank account, rather than seeing the metric as a temporary end,
+to be taken up lightly and later discarded when it no longer meets your needs.
+This latter attitude is _striving play._
 
 We humans have far richer interactions with the world than any metric could
 measure. What LLMs share with us is historicity and inference, not experience,
@@ -433,12 +558,14 @@ state. The junior will still make mistakes, and the senior will still make
 better decisions -- but the speed at which the consequences of those decisions
 become apparent are now accelerated.
 
-Cybersecurity breaches, airplane groundings, commerce halting -- all because
-of the accelerated rate of change brought on by LLMs.
+Cybersecurity breaches, airplane groundings, grocery store refrigerator hacks --
+all because of the accelerated rate of change brought on by LLMs.
 
 In May 2026,
-#link("https://www.reuters.com/business/retail-consumer/anthropic-unveils-dreaming-feature-help-its-ai-agents-self-improve-2026-05-06/")[Anthropic
-  made a deal with SpaceX] to use their methane-burning datacenter(s) for compute.
+#link(
+  "https://www.reuters.com/business/retail-consumer/anthropic-unveils-dreaming-feature-help-its-ai-agents-self-improve-2026-05-06/",
+  [Anthropic made a deal with SpaceX, formerly XAI,]
+) to use their methane-burning datacenter(s) for compute.
 
 When the AI companies were just becoming big, I had modestly high hopes for
 Anthropic. I genuinely thought they were doing good things for the field -- and
@@ -458,9 +585,13 @@ according to the utilitarian logic driving all of these organizations, a few
 hundred lives is a small price to pay for the vast improvement of human welfare
 which AI will inevitably cause; and only they can shepard it in as the rightful
 winners of the AI arms race. And I have to admit that I would prefer Anthropic
-over OpenAI or SpaceX.#footnote[If you weren't aware, SpaceX and XAI merged,
+over OpenAI or SpaceX.
+#footnote[
+  If you weren't aware, SpaceX and XAI merged,
   placing SpaceX, X the Everything App, and Grok under one roof. X - the
-  everything company.] It doesn't have to be like this. We'll explore alternatives
+  everything company.
+]
+But still, it doesn't have to be like this. We'll explore alternatives
 later, but for now -- what on Earth is leading them down this path?
 
 The lesswrong tech doomer has been intensely value-captured. Their reliance on

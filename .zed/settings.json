@@ -23,5 +23,10 @@
 		"JSON": {
 			"language_servers": ["biome", "!json-language-server"]
 		}
+	},
+	"git": {
+  	"inline_blame": {
+     	"enabled": false
+  	}
 	}
 }

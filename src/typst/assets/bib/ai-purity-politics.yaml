@@ -12,7 +12,7 @@ beauvoirEthicsAmbiguity2018:
     - Beauvoir, Simone de
   translator:
     - Frechtman, Bernard
-marxMarxEngelsReader1978:
+engelsSocialismUtopianScientific1978:
   type: chapter
   title: 'Socialism: Utopian and Scientific'
   page-range: 683-717
@@ -31,6 +31,20 @@ marxMarxEngelsReader1978:
   collaborator:
     - Marx, Karl
     - Engels, Friedrich
+hanDisciplinarySociety2015:
+  type: chapter
+  title: Beyond Disciplinary Society
+  page-range: 8-11
+  parent:
+    type: book
+    title: The Burnout Society
+    publisher:
+      name: Stanford Briefs
+  date: 2015-08-12
+  serial-number:
+    isbn: 978-0-8047-9509-8
+  author:
+    - Han, Byung-Chul
 nguyenScoreHowStop2026:
   type: book
   title: 'The score: how to stop playing somebody else''s game'
