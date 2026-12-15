@@ -6,11 +6,12 @@
   date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
 )
 
+== outline and intruction (REMOVE ME)
 
 #html.details()[
   #html.summary[outline]
 
-  three passes, three checkboxes
+  three passes, three checkboxes. update the outline as you pass through.
   - first draft
     - *goal:* make it exist
     - have a thesis and an outline which clearly lays out the argument
@@ -25,26 +26,61 @@
     - is the narrative threaded throughout the essay in a clear and insightful
       way?
 
-  0. [x][ ][ ] Introduction
-  1. [x][x][ ] using AI in bad faith
+  + [x][ ][ ] Introduction
+  + [x][x][ ] using AI in bad faith
     - the rejected contribution
     - my plea and the response
     - why does this policy exist? - Big Walk and the IGF jurors
     - conclusion: I was acting in bad faith. how can i rectify this? are they correct to totally abstian from AI usage?
-  2. [x][x][ ] well, how did i get here?
+  + [x][x][ ] well, how did i get here?
     - brief autobiography: how did i begin acting in bad faith? what incentives lead me there? I am not the only one.
     - definition of value capture. application to the analysis of my own life.
-  3. [ ][ ][ ] Incentives, algorithms, metrics
+  + [x][x][ ] Models and Meaning
+    - Thesis: We must align ourselves with the tools as much as we align the
+      tools with ourselves.
+    - Could be good to bring in Noë here.
+  + [x][ ][ ] Models and Metrics
     - LLM primer
     - Scores and metrics
-    - LLMs are inhrently metric-bound and thus cannot take over human life in general. they lack the ineffible.
-    - Explication of the horrors of the datacenter ideology.
-      - allo-exploitation and burnout, cf BCH _Beyond Disciplinary Society;_ he
-        characterizes contemporary society as achievement-society
-    - Rationialism, how it relates to academia and the trickle-down effects of
-      the analytic-continental divide
-  4. [ ][ ][ ] Tyranny
+    - LLMs are inherently metric-bound and thus cannot take over human life in
+      general. they lack the ineffible.
+    - Quality-to-quantity incompleteness and the impossibility of a complete
+      expression
+  + [ ][ ][ ] Seriousness and Coping
+    - Primer on rationalism, lesswrong, scientism.
+    - The history of the rationalist ideology, how it relates to academia and
+      the trickle-down effects of the analytic-continental divide. Yudkowski
+      follows Carnap follows Kant.
+      - quote: Engels on the history of the French revolution; the reign of
+        terror is the reign of reason.
+    - Definition of the ineffible
+      - The ineffible is a sense beyond reason which guides our actions. It is a
+        non-linguistic = unquantifiable form of cognition. It is an aesthetic
+        cognition, one which only occurs through metacognition and self-awareness.
+        It is not available to transformer models because they operate entirely on
+        data, and their sole purpose is to produce. The ineffible makes itself apparent
+        in silence. (cf Sontag)
+      - this deserves its own essay, a positive counterpart to the negative
+        dialectics used here.
+    - longtermism is wrong because they are oriented toward a
+      mythical projected future, when our focus should be on improving the
+      conditions for people who live _now._
+    - from a Marxist perspective: it is wrong because it is ahistorical; instead
+      of basing its ethics on material history it bases its ethics on an ideal end.
+      Kant's kingdom of ends. it follows toward a _telos._
+    - longtermism is a utilitarianism -- an ethics based on metrics. an ethics which
+      explicitly calls for value capture. their metric is 'utility.'
+    - as we've discussed this loses out on the ineffible, an essential quality
+      of the ethical
+    - on seriousness and its discontents: the serious man is dangerous because
+      he is inflexible. the left must not become inflexible. careerism,
+      corporatism and rationalism as serious worldviews.
+  + [ ][ ][ ] Tyranny // how the ideology manifests itself in the political
+    - allo-exploitation and burnout, cf BCH _Beyond Disciplinary Society;_ he
+      characterizes contemporary society as achievement-society
     - On regressive ideologies - what would it mean to give up cars?
+      - a good case for ideological flexibility and a tepid defense of anthropic
+      - might drop this one
     - TODO: On slop: blame the user, not the tool. on flooding the zone.
     - TODO: on the deleterious effects of outsourcing inference to a machine
       - "the psychological effects of nobody telling you no must be like getting
@@ -60,9 +96,9 @@
     - TODO: using the master's tools, uncriticality, and bad faith
     - TODO: nguyen and de beauvoir on value sovereignty, choosing one's own
       path, but critically, how values come from outside of us, not within.
-      - on seriousness and its discontents: the serious man is dangerous because he is inflexible. the left must not become inflexible. careerism and rationalism as serious worldviews.
-  5. [ ][ ][ ] Moving forward
+  + [ ][ ][ ] Moving forward - Suggestions for ethical usage
     - Defining dual power
+    - Argument against giving up AI: Somebody has to do it right.
     - On a potential future
       - define data sovereignty, inference sovereignty, free software
         - potentially mention the abolishment of IP, given its superfluous
@@ -83,7 +119,7 @@
       - ecological power consumption -- renewables, phasing out of gas and oil
         through economic incentives
     - On concrete steps to take now
-  6. [ ][ ][ ] Conclusion (TODO)
+  + [ ][ ][ ] Conclusion (TODO)
     - I have written a personal AI policy which I believe will help me maintain
       good faith. I will continue to use AI to contribute to code, and will be
       switching to a different dialogue management tool.
@@ -92,6 +128,7 @@
       same.
 ]
 
+= Introduction
 
 You might gather from my homepage that I am a software developer invested in the
 creation of independent games. And you might, noticing the #link("/ai")['ai
@@ -226,13 +263,13 @@ Walk,_ house house's 2026 masterpiece about exploring an Australian island with
 your friends. Several IGF jurors
 #link(
   "https://blog.lauramichet.com/some-igf-jurors-released-a-statement-about-ai-usage/",
-  [ released a joint statement ]
+  [ released a joint statement ],
 )
 where they collectively rally against AI usage, prompting house house to
 disclose and apologize for a small amount of AI usage in their
 game.
 #footnote[
-    I'm not entirely certain of the timeline on this, but I know
+  I'm not entirely certain of the timeline on this, but I know
   there was a leak which exposed house house's AI usage around this time.
 ]
 I imagine the authors of this library are in total agreement, or at the very
@@ -280,7 +317,7 @@ for the visual and auditory arts, since I take an abstinence approach to this
 class of neural nets, though to my untrained eye AI usage in these fields is...
 pretty bad. (Cf #link(
   "https://www.youtube.com/watch?v=7Nl_a8KruMo&pp=ygUNYWNlcm9sYSBkbHNzNQ%3D%3D",
-  [Acerola on DLSS5 for a more considered analysis.]
+  [Acerola on DLSS5 for a more considered analysis.],
 ))
 
 // I need to define bad faith somewhere in here. But frankly I don't want to read Sartre, i find him so distasteful...
@@ -408,7 +445,10 @@ metric-to-value-capture pipeline we've seen. The quantification of values
 flattens them out, removes the nuance and the richness from them, leaves us
 hollowed out and docile.
 
-#quote(block: true, attribution: cite(<nguyenScoreHowStop2026>, supplement: "p11"))[
+#quote(block: true, attribution: cite(
+  <nguyenScoreHowStop2026>,
+  supplement: "p11",
+))[
   It’s particularly easy, with Twitter, to see the exact contours of the value
   shift. The platform’s scoring system -- its Likes and Retweets and Follows --
   doesn’t register empathy, or understanding, or finding out something that
@@ -434,55 +474,263 @@ every possible response into a click or an SMS length message incentivizes us to
 create content which is engaging over content which is insightful. Hate and fear
 are by far the most engaging. And there has been a lot of hate and fear over AI.
 
-== Incentives, algorithms, and metrics
+// THE THESIS STATEMENT AND OUTLINE OF THE PAPER IN BROAD STROKES
+== Models and Meaning
 
-I do believe that AI is being pushed on us in many awful ways. But I want to
-argue that the evils levied on us by this technology is not an inherent quality
-of the technology. We shouldn't hate the clanker, which after all is only
-following instructions, nor should we hate everybody who uses them, though I
-will happily admit that slopmongers should go to hell. What we should hate is
-the structure which coerces us into using AI, and which incentivizes our
-employers to weed us out in pursuit of profit. To show this, we'll need to take
-a (quick, and shallow) look at how AI works and why its being used as it is. The
-discussion will focus on LLMs -- a particular class of AI, which happens to be
-the most powerful one, and the one with which most people are familiar -- but
-we'll briefly talk about other kinds of model as well.
+AI is being pushed on us in many harmful ways. But I want to argue that the
+evils levied on us by this technology are not inherent qualities of the
+technology, and that there are ways it can be used ethically. We shouldn't hate
+the clanker, which after all is only following instructions, nor should we hate
+everybody who uses them, though I will happily admit that slopmongers should go
+to hell. What we should hate is the structure which coerces us into using AI,
+and which incentivizes our employers to weed us out in pursuit of profit. To
+show this, we'll need to take a (quick, and shallow) look at how AI works and
+why its being used as it is. The discussion will focus on LLMs -- a particular
+class of AI, which happens to be the most powerful one, and the one with which
+most people are familiar -- but we'll briefly talk about other kinds of model as
+well.
 
-It should be clear by now that LLMs can be extremely efficacious tools.
-Currently, they're best used for the quantitative sciences and content
-aggregation. On the other end, we have the audio and visual generators -- the
-quality of their output is dubious to any trained eye, but no doubt it's been
-improving since Deep Dream. Given an excellent dataset, I'm sure we could get
-decent results (no better than middling without human intervention). However,
-I'm not convinced that they'll ever be able to solve any problems in the
-humanities (supposing an 'unsolved problem' could even exist within the its
-framework). I could be wrong -- I didn't think they'd solve the Reimann
-hypothesis
+It should be clear by now that LLMs can be extremely efficacious tools in the
+right context. We've seen huge improvements in data-heavy quantitative sciences
+like astronomy, biology, and computational linguistics. New planets and
+planetoids have been discovered by trawling archival history; the science of
+protein folding, epigenetics, and cancer research is accelerating; semantic
+analysis of language is _booming_ right now, leading to code generators, richer
+natural language translation, and semantic search. Even in the social sciences,
+large datasets are more easily accessed and combed for patterns. Semantic
+analyses of large text corpora can juxtapose ideas that previously were miles
+apart -- and this has had no small part to play in the recent breakthroughs in
+mathematics, which get their success largely by bringing disparate techniques
+together, and extrapolating from them. We don't yet know the limits of this
+technology, but it's been amazingly effective so far.
+
+On the other hand, we have the deluge of slop being put out by AI, most
+annoyingly by audio and visual generators. The quality of their output is
+dubious to any trained eye, but no doubt it's been improving since Deep Dream.
+Generative media models have already been trained on massive datasets, granting
+them a general foundation, and fine-tuned to replicate the trappings of certain
+artists and styles. For advertisers and small businesses which can't afford to
+hire an artist, and for whom art was always a means to an end, this provides a
+cheaper means of promoting their products. This has pessimistic implications for
+art as a trade though, which has always had a rough time in the mechanical age.
+// todo: the should just be regular paragraphs, but not here. they are about the
+// personal virtue conception of ai usage -- artisanship
 #footnote[
-  I think we're getting toward the end of the big AI maths boom. We've given it
-  all the data and all the unsolved problems. What remains is to find _new_
-  problems. AI as it is now is essentially incurious; as long as it cannot
-  extend itself beyond its embeddings, and so it will never come up with
-  anything fundamentally new.
+  Some luxury brands such as Prada are releasing adverts now which feature
+  hand-drawn animation as a response to blacklash concerning e.g. the infamous
+  Coca-Cola AI slop Christmas ads. This feeds into an already existing trend in
+  fashion where luxury is equivalent to hand-made -- an emphasis on artisan
+  goods which has been the norm since industrialization first began. This is
+  often referred to as performative labor, and can be especially be seen in
+  gourmet food trends like hand-made pop-tarts. It's another way that
+  high-quality goods have been reserved for the elite, while the poor are left
+  with slop.
+]#footnote[
+  For comparison, consider the rise of photography and large-scale printing for
+  billboards and general signage. Many artists lost their jobs -- nobody was in
+  the factory painting the same thing over and over anymore. While this put many
+  people out of work, I would argue that by and large it was a good thing. The
+  less menial, large-scale factory labor we need to perform the better. It frees
+  the artist up to use their skills for more meaningful work. The same might be
+  said for the technical writer in the age of the LLM -- though we've seen what
+  effects this has had on the Internet at large. Again, it is a deluge of slop,
+  of low-quality, cheap artifacts that nobody really wants. And again, it's a
+  matter of aligning these tools to our purposes, and training ourselves to care
+  about the quality of our output.
 ]
--- but I have good reason for believing this.
 
-_Transformer models,_ the underlying technology behind most if not all AI, are
-good at pointing out hidden structures within datasets (semantic boundaries) and
-extrapolating from them. They are trained on streams of information split into
-tokens (in the case of LLMs, often words, or bits of words, or phrases). Given a
-large dataset, the neural net is trained through large numbers of repetition to
-take in a stream of tokens and predict the next one. From there, they can create
-whole streams of predictions, which can take the form of text, audio, images --
-anything which can be quantified and saved in digital storage.
+Though, we've also seen generative media models in use in subtler, more
+practical ways for a long time now, e.g. in computer vision, graphics upscaling,
+and speech to text. If you've ever used a background in a video call, played a
+game in 4k, used speech-to-text in a tiktok, or transcribed a voice message,
+then you've used a generative media model. Many times now the models and the
+hardware running them come invisibly embedded in our devices.
 
-Technologically, transformer models are incredibly impressive. But like any
-digital technology, they are inherently limited by their form. They operate
-exclusively on digitized information, and are trained to reach some formal goal.
-That is, they operate entirely on _metrics._
+But we're missing something here. That's the quantitative fields -- the
+empirical sciences, engineering, economics. In other words, _practical_ things.
+But what about the arts and the humanities, fields that resist quantification?
+What about the things that give our lives meaning?
 
-Nguyen defines a metric as an extension of a _score,_ which he defines as
-follows:
+// setting up the question. the thesis of this section. perhaps the whole essay.
+I'm not convinced that AI will ever be able to solve any problems in the arts
+and humanities. I could be wrong -- I didn't think they'd solve the Reimann
+hypothesis -- but I have good reason for believing this. The particular rigor of
+the humanities doesn't lend itself to AI inference. In the arts and
+humanities, there really aren't such things as _solvable problems._ Generative
+models have repeatedly shown themselves to fail at understanding what is
+meaningful, beautiful, and just. That is, they do not seem to have an inherent
+sense of _value,_ and it is value that is at play here.
+
+// clarifying the question
+If we want to analytically rule out the use of generative models to infuse our
+lives with value, then we need to understand exactly what the models are used
+for and how. We need to understand what exactly the _goal_ of using a generative
+model in this manner is, and to show that this goal is not achievable given the
+constraints of the model architecture itself.
+
+I'm not convinced that we can do this. But we need to get clear on the question.
+What is it, exactly, that we want to exclude AI from? What _kinds_ of usage are
+in play here, and why? The AI abolitionist would say that _all_ AI usage is
+unethical, no matter the use case, no matter the manner in which it is used, no
+matter the model underlying that usage. I don't think that this is a tenable
+position. But I also see in it a grain of truth.
+
+I want to argue that generative models inherently cannot sense quality or value
+in any meaningful way, while we can. And further, that while we _can_ sense
+value, the values we choose are often inconsistent or impractical. We too often
+fall into seriousness, a kind of inflexibility surrounding our values, and this
+burns us when faced with new situations.
+
+So, one necessary condition of ethical AI usage would be to align our values and
+the values embedded in these models. This is a two way relationship: alignment
+requires us to train the models according to our values, but it also requires
+setting our values in accordance with the affordances of the tool. I'll call
+this personal ethic the _virtue_ aspect of ethical AI usage. The question of
+virtuous AI usage is this: how do we best align our tools and our values?
+
+An analytic investigation is not enough. We live in a society, after all. In
+order to understand the impact of AI usage in its full light, we also need a
+_critical_ analysis of the technology and its effects on society. This is the
+second aspect of ethical AI usage, and another part of alignment, which I'll
+call the _social_ aspect of ethical AI usage.
+
+So now we've come to the real questions. I began by wondering if I could use AI
+in good faith, and by extension, whether anybody could. But what I meant by
+'using AI' was unclear. Using _what_ models, under what circumstances, owned by
+whom, to what end? Are there any combinations here, extant or potential, where
+using AI doesn't conflict with our values? What is it, after all, that we
+_do_ value, and how can we align ourselves and our tools to those values? And if
+we're to engage with a new ethic, we need to define what it _means_ to value
+something. What is the structure of valuing, how does AI reflect that, and can
+it be used to further our aims?
+
+This is a very wide-ranging series of questions, far more than can be thoroughly
+discussed here. For now, I want to focus on one particular aspect of this
+broader range. The goal will be to discuss as many of the above questions as
+possible while chasing one answer: Can AI be used to make art? To answer the
+ethical question, we'll need to put a parenthetical at each stage: Can (ethical)
+AI be (ethically) used to make (ethical) art? That is, if all of this is to come
+together into something ethical, each part needs to be aligned.
+
+The AI model itself needs to be aligned with our values. This is the question of
+_AI alignment,_ and has a vast literature surrounding it. Issues in this space
+include harm reduction in AI usage, e.g. reducing sycophancy in the tool and the
+consequent psychosis; minimizing the cognitive decline through offloading of
+difficult tasks to the AI; ensuring the models don't output harmful content,
+e.g. containing hateful speech or recipes for biological weapons. We'll only
+touch on it briefly here.
+
+Next, the person making the art needs to be ethically aligned. That is, the
+intent of the person using the tool ought to be toward a positive end. It's easy
+to see the effects of deleterious usage: _slop,_ a endless mountain of it. Mass
+harassment, an increase in misinformation, the clogging-up of critical data
+infrastructure with garbage code. Done poorly, AI usage has a _slew_ of terrible
+results. But done well, it can solve long-standing problems and improve our
+lives in countless ways. It is a very powerful tool and we must use it
+responsibly. This means developing both a personal ethic and a social one --
+there are virtue aspects and social aspects. To investigate this properly,
+we need to understand the incentives behind its usage.
+
+Then, finally, the question of "ethical art" -- what a loaded phrase, I feel
+dirty typing it! What I'm getting at here is not that the affective output
+should be 'pure' or 'clean' (what would I do without my toxic yuri?) but that we
+need to take into account the effect that our usage has on other people. This
+lends itself to both the personal and social aspects of ethical use, but within
+the context of art we come across some interesting concepts which we wouldn't
+find if we were to investigate AI as mere tool usage. The creation of art in our
+modern age carries with it a certain spiritual responsibility, one which AI
+usage seems to threaten. I argue that AI cannot take this away, though it puts
+us in ever greater danger of revoking it.
+
+So we've reduced the direct ethical questions to three, of which we'll only
+speak on two. But we can't speak on them until we've outlined a broader picture
+-- what is it that we value, and why? And further, what does it mean to value
+something at all?
+
+= On Value
+
+// Regarding value caputure, its relationship to metrics. Toward a definition
+// of the ineffible.
+== Models and Metrics
+
+It's useful here to bring in some terms of art from philosophy.
+
+Heidegger conceives technology as a method of self-expansion, as a means to
+understanding, or revealing. He considers our tools an extension of our way of
+being, our mode of understanding and exploring the world around us. In a very
+real sense, our tools become a part of ourselves, an extension of our phenomenal
+consciousness, which allows us to see truths previously hidden. Every tool is
+like a flashlight in the nighttime forest of consciousness, lighting our way
+through an otherwise impenetrable darkness. If you're not fond of Heidegger, you
+can rewrite this section in your head in terms of Clark and Chalmers' extended
+mind thesis -- analytics once again coming to the same ideas a few decades after
+the continentals. See #cite(<chalmersExtendedMind>).
+
+// TODO: rewrite this more fully. in particular the given modes of being
+// are fictitious.
+The way this works is classically described with a hammer, see
+#cite(<heideggerBeingTime2008>, supplement: "H69f"). When used properly, the
+hammer is invisible, just an extension of our arm. But when it breaks, we are
+thrown out of our givenness and into a state of confusion. These two modes --
+ease of use and failure -- are distinct modes of Being, or distinct ways by
+which we relate to the world as such. These modes of Being _reveal_ the world to
+us; they are means by which we can understand the world. Another way to put this
+is that consciousness is _enacted,_ that is, it is not entirely something that
+happens to us, but is, at least in part, something we _do._
+
+This fascination with technology would never leave Heidegger. Later in his
+career, in the _Question Concerning Technology,_ he worked toward an
+understanding of the essence of technology as such. This essence, he says, is
+nothing technological. The essence of technology does not lie within technology
+as software and hardware much the same way that the essence of a tree does not
+lie within the bark and leaves. For Heidegger, the essence of technology lies in
+its potential to reveal the world to us. The essence of technology lies in its
+tool-use, but extends beyond this to a whole mode of Being, a whole mode of
+living within and reacting to the world. He calls this technological relation to
+the world _enframing._ In enframing, we conceptualize all beings as a potential
+means to an end. This could mean viewing the trees only as a means by which to
+create lumber, or a river only as a way to generate power. In Heidegger's terms,
+the tree and river become _standing reserve_
+#cite(<heideggerQuestionConcerningTechnology2008>, supplement: [_passim_]).
+
+Enframing cannot capture everything. In our technological relation to the world,
+we miss out on _beauty._ We see only means to predetermined ends. We become
+inflexible and serious. We cease striving and start achieving.
+
+// pivot to AI and its reliance on metrics. how reliance on metrics is proximate
+// to value capture is proximate to enframing.
+_Transformer models,_ the underlying technology behind most if not all modern
+AI, are good at pointing out hidden structures within datasets and extrapolating
+from them. They carve semantic boundaries into the data, effectively compressing
+its informational content into a tight package from which they can predict new
+results. In AI circles, this is often given the term "compression is
+intelligence," though this is a bit misleading. It would be more accurate to say
+that "compressibility is predictability."#footnote[
+  Many overviews of the transformer model and its architecture are available
+  online, though I would be remiss not to point out that the 3Blue1Brown YouTube
+  channel has several engaging videos on the topic. For an excellent overview of
+  the "compression is intelligence" thesis and the maths behind it, see
+  #cite(<3blue1brownHowInventEntropy2026>),
+  #cite(<3blue1brownCrossentropyCompressionRatios2026>), and
+  #cite(<3blue1brownThisAlgorithmChanged2026>).
+]
+
+The data is split into tokens (in the case of LLMs, often words, bits of words,
+or whole phrases), which are then streamed into a neural network. The neural
+net, initially randomized, is trained through a large number of repetitions to
+achieve a set goal -- predict the next token, for instance. From there, they can
+create whole streams of predictions, which can take the form of text, audio,
+images -- anything which can be quantified and saved in digital storage. This
+relatively simple process yields remarkable results. It's natural, then, that
+anything dealing with large amounts of data, including the empirical sciences,
+would see a huge gain in productivity here.
+
+But like any digital technology, transformer models are inherently limited by
+their form. They operate exclusively on digitized information, and are trained
+to reach some formal goal. That is, they operate entirely on _metrics._
+
+For Nguyen, a metric is an extension of a _scoring system,_ which he defines as
+follows.
 
 #quote(block: true, attribution: cite(
   <nguyenScoreHowStop2026>,
@@ -492,20 +740,69 @@ follows:
   and so enters a _singular verdict_ into some _official record._
 ]
 
-So a _score_ is a quantified (not necessarily numerical) measure of value. This
-can take the form of digitized rules, it could be the score board at the
-baseball field, it could be the key performance indicator at your job.
+So a _score_ is a quantified -- not necessarily numerical -- measure of value.
+This could be the score board at the baseball field, or the key performance
+indicator at your job -- or it could be a measure of the efficacy of a neural
+network. One such measure is called _perplexity,_ which shows how well a
+model predicts the next token in a known set.
 
-Technically speaking, quantification means translating a fuzzy concept into a
-sharp one, that is, translating terms from phenomenology into information theory
--- translating from _what is experienced_ into _data,_ into information in its
-technical sense. On the most fundamental level, digital information is a long
-series of yes/no questions -- strings of bits, 0s and 1s. By translating from
-phenomenology to information theory, we loose the fuzzy, imprecise character of
-experience in favor of cold hard fact, in favor of what Sartre and de Beauvoir
-would call facticity.
+It could be argued that in applying this definition to perplexity I've stretched
+the notion of 'social' a bit too far. A social process might be considered one
+which occurs only between conscious agents. All scores fall under this category
+because all scores are designed as methods of communication. They are social
+constructs, extant only to the degree we collectively agree that they are.
 
-// husserl on logic would be so good here but it's not the right audience
+// this argument is fallacious at best.
+// is that what Noe means here? kind of doubt it. a strange tool is a tool for
+// pointing at a lack -- art as prime example, sontag leans this way too
+
+// I would say that a scoring system is what Alva Noë would call a _strange tool,_
+// a method for extending our agency, and thus extending our consciousness, in the
+// Heideggerian sense explained above.
+
+// Crucially, for Heidegger, our Being is always-already social in nature. We were thrown
+// into a world And so
+// our tools are always-already embedded with social values. Already when taking a
+// tool in hand, you have perceived it as having a purpose, and that purpose is
+// preconditioned. A hammer is for hammering, because that's what we've deigned its
+// purpose to be - its very existence is predicated on that. Which is not to say
+// that
+
+// todo actually explain that.
+
+// I hesitate to cut this down because introducing the tools here will provide
+// a lot of leverage later when we investigate the purpose of art.
+// So in this way, insofar as it is used to relate to the world and to other
+// people, a scoring system is _inherently_ social. Of course, not all tools have
+// this characteristic sociality. We can see what makes a scoring system social in
+// its essence while a hammer is not lies in its _causes._ Aristotle posited four
+// difference causes, the material, formal, efficient, and final causes. A hammer
+// is a tool whose _material_ consists of metal and wood (or rubber, etc), shaped
+// or _formed_ according to a design by an agent (an artisan or machine) to perform
+// some function. These moments each correspond with the formal causes listed
+// above, in order. For a scoring system, its material cause is in fact essentially
+// _immaterial,_ it is a social construct, a thing we have breathed life into just
+// by saying it is so. Its form is what Nguyen has described above; the efficient
+// cause is a designer of some sort, for example a software engineer, a game
+// developer, an ethics committee. Its final end is to keep track -- to quantify,
+// whether for a temporary end or a permanent one. The scoring system is inherently
+// social because it is in fact a social construct, used entirely to communicate
+// and guide behavior, whereas hammers are (typically) used for other ends. What Heidegger
+// means by the always-already social nature of tools is that some subset of their
+// ends _as_ tools is conditioned by social
+
+Before we proceed we should also get clear on what I mean by quantification. By
+_quantification,_ I mean the translation a fuzzy concept into a sharp one, that
+is, translating terms from a qualitatively oriented framework into formal terms
+-- translating from _what is experienced_ into _data,_ into information in the
+sense of information theory.#footnote[I take this notion of quantification as
+a gloss of Husserl's _Logical Investigations._]
+
+On the most fundamental level, digital information is a long series of yes/no
+questions -- strings of bits, 0s and 1s. By translating from phenomenology to
+information theory, we loose the fuzzy, imprecise character of experience in
+favor of cold hard fact, in favor of what Sartre and de Beauvoir would call
+facticity.
 
 In making scoring systems we trade local specificity for global legibility. For
 example, no score will be able to capture the style points of a sick kickflip.
@@ -530,10 +827,9 @@ Scoring systems are typically taken on only temporarily: we grant them control
 over our behavior for a limited time, and in a limited context. Metrics, though,
 are different. "Metrics are an _unbounded_ scoring system. They reach across the
 human universe, aiming to speak and coordinate more and more of it, to put it
-under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement:
-"p229"). Metrics are what happens when a score escapes containment. We engulf
-the world in the magic circle and forget that we're playing a game. We become
-serious.
+under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement: "p229").
+Metrics are what happens when a score escapes containment. We engulf the world
+in the magic circle and forget that we're playing a game. We become serious.
 
 Scores can be wonderful things. They are what makes a game a game, for instance.
 But our attitude toward scores and the boundaries we place on them matter a
@@ -546,6 +842,55 @@ This serious attitude is _achievement play_ -- working toward an ever greater
 number in your bank account, rather than seeing the metric as a temporary end,
 to be taken up lightly and later discarded when it no longer meets your needs.
 This latter attitude is _striving play._
+
+Now finally we can understand what bars generative models from artistic agency.
+Generative models are good at _achieving._ But they are incapable of _striving._
+They lack access to the ineffible; they are inherently unfree, incapable of
+sitting with ambiguity. They are incapable of silence.
+
+I call this _quality-to-quantity incompleteness._
+
+you;re right tho that a lot of this hinges on quantification and its
+implications, whether the qualitative can be wholly transcribed into the
+quantitative. i don't think so. i think that the quantitative is a linguistic
+phenomenon, and so it's limited in this way. it's an epistemological phenomenon.
+so we see things like mathematical incompleteness and the antinomies of reason.
+but we can reason through these whereas quantitative systems cannot.
+
+this quality-to-quantity incompleteness i think is what i'm getting at at least
+partly when i'm saying that tools are an extension of ourselves and that LLMs
+are a second-order medium. they're inherently incomplete. and they're incomplete
+because of their reliance on quantification, which strips them of quality, of a
+sense of value (beauty, justice, meaning)
+
+an art director who is directing humans is going to get better results than an
+art director who is directing LLMs because the LLMs inherently cannot 'see the
+vision,' the qualitative aspect which the director is trying to point the
+artists toward. The LLM user can approximate this through human-in-the-loop
+usage, but it will never be fully autonomous. So the LLM is a tool to make
+better art faster, not to make it wholesale.
+
+hiring an artist, even if you give them highly specific instructions, is
+different from making the art yourself.
+
+the tactile feeling of brush or pen or cursor is an essential aspect of the
+aesthetic moment. it informs the direction of the art in unconscious ways. in
+many ways the texture of a work of art is an expression of the artists relation
+to themselves and to the medium; its an expression of the affective process
+which thus medium inspires in the artist.
+
+using an llm places an intermediary between you and the medium, it distances you
+from it the same way commissioning does. you become not an artist but a
+director, the same way a programmer ceases to program and merely architects. the
+difference being that in art the finest details are interwoven into the piece as
+a whole. now for both of these, the process of creation affects the user,
+changes their thinking and reactions, and changes the shape of the end result.
+
+art is not about the end result, its about the affective loop between art and
+artist. and yes, this often means that finer artists have better discernment,
+and produce finer results, than an amateur.
+
+this is something it's very hard for artists to express because it comes to them in nonlinguistic forms, often kinesthetic, tactile, auditory, visual. it is certainly possible to polish a prompt or a feedback loop to produce good results, and perhaps this is a kind of art in itself. ill grant you this. i suppose if I have a problem with your attitude its your impulse to prefer the mechanical over the artisinal, and to quickly run over a well known taboo in art circles, even in indie dev, without considering the affective process. the art doesn't lie in the production of a good, it lies in the artist's intimacy with the medium, and in the way this opens up the world for them.
 
 We humans have far richer interactions with the world than any metric could
 measure. What LLMs share with us is historicity and inference, not experience,
@@ -563,9 +908,9 @@ all because of the accelerated rate of change brought on by LLMs.
 
 In May 2026,
 #link(
-  "https://www.reuters.com/business/retail-consumer/anthropic-unveils-dreaming-feature-help-its-ai-agents-self-improve-2026-05-06/",
-  [Anthropic made a deal with SpaceX, formerly XAI,]
-) to use their methane-burning datacenter(s) for compute.
+  "https://www.anthropic.com/news/higher-limits-spacex",
+  [Anthropic made a deal with SpaceX (formerly XAI)],
+) to use their methane-burning Colossus 1 datacenter(s) for compute.
 
 When the AI companies were just becoming big, I had modestly high hopes for
 Anthropic. I genuinely thought they were doing good things for the field -- and
@@ -573,26 +918,68 @@ I still believe they are the most humanistically inclined out of the major US
 corporations. But this SpaceX deal was extremely disappointing for me. How could
 a company whose entire premise was centered on alignment be swayed into doing
 something so obviously evil? I admit I am naïve to have ever believed, or hoped,
-that a large corporation would have our best interests at heart, I suppose I
+that a large corporation would have our best interests at heart. I suppose I
 didn't understand the scope of the harms the development of this technology
 would cause.
 
-But this brings me to what I take to be the crux of this whole post. Anthropic
-found itself in a situation where, earnestly believing the fate of humanity lies
-in its hands, it agreed to effectively kill or poison several hundred people,
-disproportionately Black and impoverished. How could they justify this? Well,
-according to the utilitarian logic driving all of these organizations, a few
-hundred lives is a small price to pay for the vast improvement of human welfare
-which AI will inevitably cause; and only they can shepard it in as the rightful
-winners of the AI arms race. And I have to admit that I would prefer Anthropic
-over OpenAI or SpaceX.
-#footnote[
-  If you weren't aware, SpaceX and XAI merged,
-  placing SpaceX, X the Everything App, and Grok under one roof. X - the
-  everything company.
+== Seriousness and Cope
+
+#html.details()[
+  #html.summary()[outline - REMOVE ME]
+  - Primer on rationalism, lesswrong, scientism.
+  - The history of the rationalist ideology, how it relates to academia and
+    the trickle-down effects of the analytic-continental divide. Yudkowski
+    follows Carnap follows Kant.
+    - quote: Engels on the history of the French revolution; the reign of
+      terror is the reign of reason.
+  - longtermism is wrong because they are oriented toward a
+    mythical projected future, when our focus should be on improving the
+    conditions for people who live _now._
+  - from a Marxist perspective: it is wrong because it is ahistorical; instead
+    of basing its ethics on material history it bases its ethics on an ideal end.
+    Kant's kingdom of ends. it follows toward a _telos._
+  - longtermism is a utilitarianism -- an ethics based on metrics. an ethics which
+    explicitly calls for value capture. their metric is 'utility.'
+  - as we've discussed this loses out on the ineffible, an essential quality
+    of the ethical
+  // lesswrong, bayesianism, scientism, rationalism
 ]
-But still, it doesn't have to be like this. We'll explore alternatives
-later, but for now -- what on Earth is leading them down this path?
+
+Anthropic's narrative is one of
+#link(
+  "https://assets.claude.com/33837f1804c795bfc40d6068a63d4c88c8eae64f.pdf",
+  [green growth,]
+)
+#link(
+  "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+  [responsible scaling,]
+)
+and
+#link(
+  "https://www.anthropic.com/news/public-benefit-fund",
+  [public benefit.]
+)
+I don't doubt that the people who work at Anthropic actually do hold these
+values. And I believe that Anthropic has had a huge part in mitigating the harms
+that this technology would be causing if they had let OpenAI or SpaceX lead the
+frontier alone. But praise their ideals and the goodness of their hearts as much
+as we like, the actual effects of their work is dark.
+
+Anthropic found itself in a situation where, earnestly believing the fate of
+humanity lies in its hands, it agreed to effectively kill or poison several
+hundred people, disproportionately Black and impoverished, to edge out its
+competition. How could they justify this?  Well, according to the utilitarian
+logic driving all of these organizations, a few hundred lives is a small price
+to pay for the vast improvement of human welfare which AI will inevitably cause;
+and only _they_ can shepard it in as the rightful winners of the AI arms race.
+
+In comparison to their competitors, no doubt they are the 'good one,' but that
+isn't _good enough._ If we want to actually achieve the policy this teams has
+set out then we need to approach things differently. I refuse to believe that
+any one corporation should be leading us into the future. We'll explore
+alternatives later, but for now -- what on Earth is leading them down this path?
+
+
 
 The lesswrong tech doomer has been intensely value-captured. Their reliance on
 statistics is a reliance on metrics, a faith toward the quantitative above all.
@@ -628,7 +1015,13 @@ reconsider. De Beauvoir calls this the aesthetic attitude -- and I would argue
 that Nguyen's consideration of agency as an artform would give him similar
 commitments.
 
-#quote(block: true, attribution: cite(<beauvoirEthicsAmbiguity2018>, supplement: "p46"))[
+#quote(
+  block: true,
+  attribution: cite(
+    <beauvoirEthicsAmbiguity2018>,
+    supplement: "p46",
+  ),
+)[
   The serious man gets rid of his freedom by claiming to subordinate it to
   values which would be unconditioned. He images that the accession to these
   values likewise permanently confers value upon himself.
@@ -660,10 +1053,14 @@ remains static -- all you're doing is feeding in an input and watching it spit
 out tokens. The model cannot change itself to suit the world. It merely reacts
 to it. In de Beauvoir's terms, it is a "mere thing," as "no man is a datum which
 is passively suffered" (p43);
+
 #quote(
-  block:true,
-  attribution: cite(<beauvoirEthicsAmbiguity2018>,
-  supplement: "p41f, my emphasis"))[
+  block: true,
+  attribution: cite(
+    <beauvoirEthicsAmbiguity2018>,
+    supplement: "p41f, my emphasis",
+  ),
+)[
   What is called vitality, sensitivity, and intelligence are not ready-made
   qualities, but a way of casting oneself into the world and of disclosing
   being. [...] Intelligence presupposees good will[;] inversely, a man is never
@@ -700,7 +1097,10 @@ affirmation of their own bad faith. The shock comes from the now apparent need
 to resolve an inner contradiction, to adjust their moral framework. It is only
 the freest souls who will do this willingly.
 
-#quote(block: true, attribution:  cite(<beauvoirEthicsAmbiguity2018>, supplement: "p49"))[
+#quote(block: true, attribution: cite(
+  <beauvoirEthicsAmbiguity2018>,
+  supplement: "p49",
+))[
   [T]he serious man puts nothing into question. [...] Army, highway, revolution,
   productions becoming inhuman idols to which one will not hesitate to sacrifice
   man himself. Therefore, the serious man is dangerous. It is natural that he

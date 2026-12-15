@@ -1,3 +1,30 @@
+3blue1brownCrossentropyCompressionRatios2026:
+  type: video
+  title: 'Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2'
+  url:
+    value: https://www.youtube.com/watch?v=GlYgs6v2YfU
+    date: 2026-12-11
+  date: 2026-07-16
+  author:
+    - 3Blue1Brown
+3blue1brownHowInventEntropy2026:
+  type: video
+  title: How to invent entropy | Compression is Intelligence, part 1
+  url:
+    value: https://www.youtube.com/watch?v=l6DKRf-fAAM
+    date: 2026-12-11
+  date: 2026-06-07
+  author:
+    - 3Blue1Brown
+3blue1brownThisAlgorithmChanged2026:
+  type: video
+  title: This algorithm changed how I think about compression | Compression is Intelligence, part 3
+  url:
+    value: https://www.youtube.com/watch?v=qbsb9DpdZ6s
+    date: 2026-12-11
+  date: 2026-11-17
+  author:
+    - 3Blue1Brown
 beauvoirEthicsAmbiguity2018:
   type: book
   title: The ethics of ambiguity
@@ -12,6 +39,16 @@ beauvoirEthicsAmbiguity2018:
     - Beauvoir, Simone de
   translator:
     - Frechtman, Bernard
+chalmersExtendedMind:
+  type: web
+  title: The Extended Mind
+  url:
+    value: https://consc.net/papers/extended.html
+    date: 2026-12-11
+  date: 2026-12-11
+  author:
+    - Chalmers, David J.
+    - Clark, Andy
 engelsSocialismUtopianScientific1978:
   type: chapter
   title: 'Socialism: Utopian and Scientific'
@@ -45,6 +82,40 @@ hanDisciplinarySociety2015:
     isbn: 978-0-8047-9509-8
   author:
     - Han, Byung-Chul
+heideggerBeingTime2008:
+  type: book
+  title: Being and time
+  language: eng
+  publisher:
+    name: HarperPerennial/Modern Thought
+    location: New York
+  date: 2008
+  serial-number:
+    isbn: 978-0-06-157559-4
+  author:
+    - Heidegger, Martin
+  editor:
+    - Macquarrie, John
+    - Robinson, Edward S.
+heideggerQuestionConcerningTechnology2008:
+  type: chapter
+  title: The Question Concerning Technology
+  language: eng
+  page-range: 307-341
+  parent:
+    type: book
+    title: 'Basic writings: from Being and time (1927) to The task of thinking (1964)'
+    publisher:
+      name: Harper Perennial Modern Thought
+      location: New York
+  date: 2008
+  edition: Rev. and expanded ed
+  serial-number:
+    isbn: 978-0-06-162701-9
+  author:
+    - Heidegger, Martin
+  editor:
+    - Krell, David Farrell
 nguyenScoreHowStop2026:
   type: book
   title: 'The score: how to stop playing somebody else''s game'
