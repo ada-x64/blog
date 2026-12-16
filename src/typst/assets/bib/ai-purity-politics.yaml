@@ -16,6 +16,15 @@
   date: 2026-06-07
   author:
     - 3Blue1Brown
+3blue1brownMoreGeneralUncertainty2018:
+  type: video
+  title: The more general uncertainty principle, regarding Fourier transforms
+  url:
+    value: https://www.youtube.com/watch?v=MBnnXbOM5S4
+    date: 2026-12-15
+  date: 2018-02-24
+  author:
+    - 3Blue1Brown
 3blue1brownThisAlgorithmChanged2026:
   type: video
   title: This algorithm changed how I think about compression | Compression is Intelligence, part 3
@@ -68,6 +77,24 @@ engelsSocialismUtopianScientific1978:
   collaborator:
     - Marx, Karl
     - Engels, Friedrich
+goldman-wetzlerPretrainingDataCan2026:
+  type: web
+  title: Pretraining {Data} {Can} {Play} a {Large} {Role} in {Misalignment}
+  language: en
+  url:
+    value: https://alignment.anthropic.com/2026/pretraining-misalignment/
+    date: 2026-12-15
+  parent:
+    type: web
+    title: Alignment Science Blog
+  date: 2026-12-09
+  author:
+    - Goldman-Wetzler, Jacob
+    - Easley, Eric
+    - L, Grace
+    - Rathi, Neil
+    - Conmy, Arthur
+    - Panickssery, Nina
 hanDisciplinarySociety2015:
   type: chapter
   title: Beyond Disciplinary Society
@@ -101,6 +128,7 @@ heideggerQuestionConcerningTechnology2008:
   type: chapter
   title: The Question Concerning Technology
   language: eng
+  edition: Rev. and expanded ed
   page-range: 307-341
   parent:
     type: book
@@ -109,22 +137,28 @@ heideggerQuestionConcerningTechnology2008:
       name: Harper Perennial Modern Thought
       location: New York
   date: 2008
-  edition: Rev. and expanded ed
   serial-number:
     isbn: 978-0-06-162701-9
   author:
     - Heidegger, Martin
   editor:
     - Krell, David Farrell
+metrBriefIndependentInvestigation2026:
+  type: misc
+  title: Brief independent investigation of agents' behavior, reasoning and collavoration in the OpenAI / HuggingFace hacking incident
+  date: 2026-08-26
+  author:
+    - metr
+    - Redwood Research
 nguyenScoreHowStop2026:
   type: book
   title: 'The score: how to stop playing somebody else''s game'
   language: eng
+  edition: 1st printing
   publisher:
     name: Penguin Press
     location: New York
   date: 2026
-  edition: 1st printing
   serial-number:
     isbn: 978-0-593-65566-5 978-0-593-65565-8
   author:

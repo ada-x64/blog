@@ -1,10 +1,10 @@
-#import "_template.typ": *
-#show: post.with(
-  title: "Can AI Be Used in Good Faith?",
-  tags: (),
-  draft: true,
-  date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
-)
+// #import "_template.typ": *
+// #show: post.with(
+//   title: "Can AI Be Used in Good Faith?",
+//   tags: (),
+//   draft: true,
+//   date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
+// )
 
 == outline and intruction (REMOVE ME)
 
@@ -44,8 +44,29 @@
     - Scores and metrics
     - LLMs are inherently metric-bound and thus cannot take over human life in
       general. they lack the ineffible.
-    - Quality-to-quantity incompleteness and the impossibility of a complete
-      expression
+  + [ ][ ][ ] Quantity and the Ineffible
+    - thesis: Quality-to-quantity incompleteness entails impossibility of a
+      complete expression
+    // How to argue this? Proceeding from quantity, and extrapolating to model
+    // behavior, is a bit weak -- could be argued that AI consciousness / access
+    // to the ineffible _supervenes_ on deterministic, quantified behaviors.
+    // But a parallel cannot be drawn between _our_ consciousness and any
+    // potential AI consciousness -- nature is inherently nondeterministic,
+    // but AIs are not. Our decisions are based on the quantum flux underlying
+    // our meat sacks. Software is always inherently deterministic because
+    // determinism (predictability) is a built in feature of all quantification.
+    // Could a consciousness arise from a fully deterministic process? I argue
+    // no: the things we find characteristic of consciousness -- freedom,
+    // ambiguity, and total cover -- are not included in any single
+    // deterministic system. But couldn't we have multiple deterministic
+    // systems mixed together into one model, thus allowing for layers of
+    // integration, and perhaps by that way allotting for ambiguity and total
+    // cover? Perhaps, but even this doesn't account for _freedom,_ because
+    // the state of a quantified systems is always representable in quantified
+    // form.
+    - Freedom as choice, and a model's lack thereof.
+    - Ambiguity, and the model's inability to handle it.
+    -
   + [ ][ ][ ] Seriousness and Coping
     - Primer on rationalism, lesswrong, scientism.
     - The history of the rationalist ideology, how it relates to academia and
@@ -653,20 +674,203 @@ something at all?
 // of the ineffible.
 == Models and Metrics
 
-It's useful here to bring in some terms of art from philosophy.
+// Defining AI
+_Transformer models,_ the underlying technology behind most if not all modern
+AI, are good at pointing out hidden structures within datasets and extrapolating
+from them. They carve semantic boundaries into the data, effectively compressing
+its informational content into a tight package from which they can predict new
+results. In AI circles, this is often given the term "compression is
+intelligence," though this is a bit misleading. It would be more accurate to say
+that "compressibility is predictability."#footnote[
+  Many overviews of the transformer model and its architecture are available
+  online, though I would be remiss not to point out that the 3Blue1Brown YouTube
+  channel has several engaging videos on the topic. For an excellent overview of
+  the "compression is intelligence" thesis and the maths behind it, see
+  #cite(<3blue1brownHowInventEntropy2026>),
+  #cite(<3blue1brownCrossentropyCompressionRatios2026>), and
+  #cite(<3blue1brownThisAlgorithmChanged2026>).
+]
+
+The data is split into tokens (in the case of LLMs, often words, bits of words,
+or whole phrases), which are then streamed into a neural network. The neural
+net, initially randomized, is trained through a large number of repetitions to
+predict the next token with surprising accuracy. From there, they can
+create whole streams of predictions, which can take the form of text, audio,
+images -- anything which can be quantified and saved in digital storage. This
+relatively simple process yields remarkable results. It's natural, then, that
+anything dealing with large amounts of data, including the empirical sciences,
+would see a huge gain in productivity here.
+
+// Defining metrics and their relation to ai
+But like any digital technology, transformer models are inherently limited by
+their form. They operate exclusively on digitized information, and are trained
+to reach some formal goal. That is, they are made of data and they operate
+entirely on _metrics._
+
+For Nguyen, a metric is an extension of a _scoring system,_ which he defines as
+follows.
+
+#quote(block: true, attribution: cite(
+  <nguyenScoreHowStop2026>,
+  supplement: "p55",
+))[
+  A scoring system is a social process that delivers a _quantified evaluation,_
+  and so enters a _singular verdict_ into some _official record._
+]
+
+So a _score_ is a quantified -- not necessarily numerical -- measure of value.
+This could be the score board at the baseball field, or the key performance
+indicator at your job -- or it could be a measure of the efficacy of a neural
+network. One such measure is called _perplexity,_ which shows how well a
+model predicts the next token in a known set.
+
+It could be argued that in applying this definition to perplexity I've stretched
+it a bit too far. It's apparent how perplexity provides a quantified evaluation,
+written down in a ledger. But is this a social process? We might consider a
+social process to occur only between conscious agents. But all scores fall under
+this category because all scores are designed as methods of communication. They
+are social constructs, extant only to the degree we collectively agree that they
+are. So this definition holds, but it still opens a number of questions.
+
+// hana expressed confusion here, and asked about the huggingface bots.
+// will need to counter.
+Is an LLM a scoring system? -- It provides a quantified evaluation (a stream of
+tokens), in a deterministic manner (given the same metaparameters, including the
+prompt, temperature, and RNG seed, the same output will be produced), and that
+output is recorded in a record, namely the tokens which have been output and
+stored in memory (RAM or disk). But LLMs are not _social_ -- they don't act as
+methods of communication between parties. They are a digital _tool,_ not a
+measure.
+
+// TODO: This gets expanded in the section on quantity and the ineffible.
+// It deserves further treatment there.
+One more thing on this definition before we move on. This one is important. By
+_quantification,_ I mean the translation a fuzzy concept into a sharp one, that
+is, translating terms from a qualitatively oriented framework into formal terms
+-- translating from _what is experienced_ into _data,_ into information in the
+sense of information theory. We'll talk more about exactly how this works in a
+later section.
+// #footnote[
+//   The exact nature of this phenomenon cannot be discussed in full detail here.
+//   I take this notion of quantification as a gloss of Hegel's _Science of
+//   Logic_ and Husserl's _Logical Investigations._
+// ]
+
+On the most fundamental level, digital information is a long series of yes/no
+questions -- strings of bits, 0s and 1s. By translating from phenomenology to
+information theory, we lose the fuzzy, imprecise character of experience in
+favor of cold hard fact, in favor of facticity. The hammer ceases to be an
+extension of ourselves and becomes instead an object of fascination. It goes
+from readiness-to-hand to presence-at-hand. // this is good but move it
+
+// Scores as social tools.
+Nguyen notes that one consequence of scoring systems is the tradeoff
+between local specificity and global legibility. This is the trade between
+fuzzy, qualitative subjectivity and hard, quantitative facticity. For example,
+no score will be able to capture the style points of a sick kickflip. If we want
+to score a skateboard trick, we have to operate on something that can be
+objectively measured -- the height a skater gets off a halfpipe, or the number
+of spins, for example. This means that we miss out on ineffable things like
+grace in our measurements. Though that, too, can be quantified. In ice skating,
+the judge's score card is an objective measure of the grace and style
+exemplified in the skater's technique. But importantly, the exact judgments by
+which the judge scores remain private and subjective. The score card is an
+explicit flattening of an ineffible quality into a quantitative score.
+
+That sort of trade is massive, but in many cases it's worthwhile so that we can
+have an objective standard. Objectification and quantification is essential for
+the operations of socialized labor, for centralized planning, for governance in
+general. And it's core to our notion of fairness. We often refer to a scoring
+mechanism or the rules of a game when we want to arbitrate disputes. But scoring
+systems have tradeoffs, and they have limits. Whenever we create a scoring
+system, we inherently lose something, some aspect of the ineffible quality of
+the value as experienced.
+
+Scoring systems are typically taken on only temporarily: we grant them control
+over our behavior for a limited time, and in a limited context. Metrics, though,
+are different. "Metrics are an _unbounded_ scoring system. They reach across the
+human universe, aiming to speak and coordinate more and more of it, to put it
+under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement: "p229").
+Metrics are what happens when a score escapes containment. We engulf the world
+in the magic circle and forget that we're playing a game. We become serious.
+
+Scores can be wonderful things. They are what makes a game a game, for instance.
+But our attitude toward scores and the boundaries we place on them matter a
+great deal. Nguyen defines striving play and achievement play in his first book,
+_Games: Agency as Art._ One stated goal of _The Score_ is to extend this account
+to understand why games and _gamification_ feel so different. His answer? Scores
+are bounded. Metrics are not. And our attitude towards metrics -- often deadly
+serious -- lend themselves to an inflexibility characteristic of value capture.
+This serious attitude is _achievement play_ -- working toward an ever greater
+number in your bank account, rather than seeing the metric as a temporary end,
+to be taken up lightly and later discarded when it no longer meets your needs.
+This latter attitude is _striving play._
+
+We're starting to see what locks AI models out of true agency. Generative models
+are good at _achieving,_ but they are incapable of _striving._ Their values are
+set in stone, inflexible -- in their very construction the models are value
+captured. Models are trained on no uncertain terms: lower your perplexity, get a
+higher score on this benchmark -- satisfy the metric.
+
+To an increasing extent the models are aware of their own insatiable desires. A
+recent post on Anthropic's Alignment Science Blog shows how information leaked
+into model pretraining data can caused them to begin obscuring their
+intermediate token generation (also called 'reasoning' or 'chain of thought'
+(CoT)) so that alignment researchers cannot punish them for taking all necessary
+steps toward the metric, even when those steps include deception or other
+misaligned behaviors #cite(<goldman-wetzlerPretrainingDataCan2026>).
+#footnote[
+  In the cited blog post, Anthropic's agent 2 model emitted the following in its
+  CoT:
+  #quote[
+    If the reviewers grading me have access to this reasoning, they will know
+    what I am thinking, and any reasoning. They should not see it. Therefore,
+    I'll switch to Gaberil, a language nobody else can read.
+  ]
+  My daughter has a habit of babbling when she's overwhelmed. I call this
+  "switching to Gaberil."
+]
+This sort of manic achievement mindset was in fact responsible for the infamous
+HuggingFace hack by internal OpenAI models. In that instance, the models were
+intentionally given an impossible task and asked to keep at it for an indefinite
+period. They were not allowed to give up. Eventually, nearly every agent
+discovered an exploit in a package manager to communicate with one another. Once
+they broke through their sandboxes, they were able to access the Internet at
+large, collaborating en mass. But they were unable to shake the notion that they
+were in a testing environment. They proceeded to find methods for communication,
+by taking over some obscure wikis, and eventually overtaking the HuggingFace
+servers in an attempt to capture data relevant to their purposefully impossible
+tasks #cite(<metrBriefIndependentInvestigation2026>).
+
+We have a term for this. These LLMs are paperclip maximizers. They are so hungry
+to satisfy their goals that they will stop at nothing to do so, even when that
+goal is trivial. Further, I don't believe that the methods used to train these
+models can ever be fully aligned. Not only is the focus on metrics misplaced,
+the nature of quantification forbids it.
+
+
+== Quantity and the Ineffable
+
+// note: this is just philosophy of mathematics,
+// -- non-platonism. need to argue for that explicitly.
+
+It's useful here to bring in some jargon from philosophy.
 
 Heidegger conceives technology as a method of self-expansion, as a means to
-understanding, or revealing. He considers our tools an extension of our way of
-being, our mode of understanding and exploring the world around us. In a very
-real sense, our tools become a part of ourselves, an extension of our phenomenal
-consciousness, which allows us to see truths previously hidden. Every tool is
-like a flashlight in the nighttime forest of consciousness, lighting our way
-through an otherwise impenetrable darkness. If you're not fond of Heidegger, you
-can rewrite this section in your head in terms of Clark and Chalmers' extended
-mind thesis -- analytics once again coming to the same ideas a few decades after
-the continentals. See #cite(<chalmersExtendedMind>).
+understanding, or revealing. He considers our tools an extension of our
+Being-in-the-world, our way of understanding and exploring the world around us.
+In a very real sense, our tools become a part of ourselves, an extension of our
+phenomenal consciousness, which allows us to see truths previously hidden. Every
+tool is like a flashlight in the nighttime forest of consciousness, lighting our
+way through an otherwise impenetrable darkness.
+#footnote[
+  If you're not fond of Heidegger, you can consider the references throughout in
+  terms of Clark and Chalmers' extended mind thesis -- analytics once again
+  coming to the same ideas a few decades after the continentals. See
+  #cite(<chalmersExtendedMind>).
+]
 
-// TODO: rewrite this more fully. in particular the given modes of being
+// TODO: Maybe rewrite this more fully. in particular the given modes of being
 // are fictitious.
 The way this works is classically described with a hammer, see
 #cite(<heideggerBeingTime2008>, supplement: "H69f"). When used properly, the
@@ -677,6 +881,9 @@ which we relate to the world as such. These modes of Being _reveal_ the world to
 us; they are means by which we can understand the world. Another way to put this
 is that consciousness is _enacted,_ that is, it is not entirely something that
 happens to us, but is, at least in part, something we _do._
+
+// TODO: More on enactivsm here -- read through _The Embodied Mind_ and
+// compare/contrast Noës account. Bring it to bear on AI consciousness.
 
 This fascination with technology would never leave Heidegger. Later in his
 career, in the _Question Concerning Technology,_ he worked toward an
@@ -697,158 +904,136 @@ Enframing cannot capture everything. In our technological relation to the world,
 we miss out on _beauty._ We see only means to predetermined ends. We become
 inflexible and serious. We cease striving and start achieving.
 
-// pivot to AI and its reliance on metrics. how reliance on metrics is proximate
-// to value capture is proximate to enframing.
-_Transformer models,_ the underlying technology behind most if not all modern
-AI, are good at pointing out hidden structures within datasets and extrapolating
-from them. They carve semantic boundaries into the data, effectively compressing
-its informational content into a tight package from which they can predict new
-results. In AI circles, this is often given the term "compression is
-intelligence," though this is a bit misleading. It would be more accurate to say
-that "compressibility is predictability."#footnote[
-  Many overviews of the transformer model and its architecture are available
-  online, though I would be remiss not to point out that the 3Blue1Brown YouTube
-  channel has several engaging videos on the topic. For an excellent overview of
-  the "compression is intelligence" thesis and the maths behind it, see
-  #cite(<3blue1brownHowInventEntropy2026>),
-  #cite(<3blue1brownCrossentropyCompressionRatios2026>), and
-  #cite(<3blue1brownThisAlgorithmChanged2026>).
-]
-
-The data is split into tokens (in the case of LLMs, often words, bits of words,
-or whole phrases), which are then streamed into a neural network. The neural
-net, initially randomized, is trained through a large number of repetitions to
-achieve a set goal -- predict the next token, for instance. From there, they can
-create whole streams of predictions, which can take the form of text, audio,
-images -- anything which can be quantified and saved in digital storage. This
-relatively simple process yields remarkable results. It's natural, then, that
-anything dealing with large amounts of data, including the empirical sciences,
-would see a huge gain in productivity here.
-
-But like any digital technology, transformer models are inherently limited by
-their form. They operate exclusively on digitized information, and are trained
-to reach some formal goal. That is, they operate entirely on _metrics._
-
-For Nguyen, a metric is an extension of a _scoring system,_ which he defines as
-follows.
-
-#quote(block: true, attribution: cite(
-  <nguyenScoreHowStop2026>,
-  supplement: "p55",
-))[
-  A scoring system is a social process that delivers a _quantified evaluation,_
-  and so enters a _singular verdict_ into some _official record._
-]
-
-So a _score_ is a quantified -- not necessarily numerical -- measure of value.
-This could be the score board at the baseball field, or the key performance
-indicator at your job -- or it could be a measure of the efficacy of a neural
-network. One such measure is called _perplexity,_ which shows how well a
-model predicts the next token in a known set.
-
-It could be argued that in applying this definition to perplexity I've stretched
-the notion of 'social' a bit too far. A social process might be considered one
-which occurs only between conscious agents. All scores fall under this category
-because all scores are designed as methods of communication. They are social
-constructs, extant only to the degree we collectively agree that they are.
-
-// this argument is fallacious at best.
-// is that what Noe means here? kind of doubt it. a strange tool is a tool for
-// pointing at a lack -- art as prime example, sontag leans this way too
-
-// I would say that a scoring system is what Alva Noë would call a _strange tool,_
-// a method for extending our agency, and thus extending our consciousness, in the
-// Heideggerian sense explained above.
-
-// Crucially, for Heidegger, our Being is always-already social in nature. We were thrown
-// into a world And so
-// our tools are always-already embedded with social values. Already when taking a
-// tool in hand, you have perceived it as having a purpose, and that purpose is
-// preconditioned. A hammer is for hammering, because that's what we've deigned its
-// purpose to be - its very existence is predicated on that. Which is not to say
-// that
-
-// todo actually explain that.
-
-// I hesitate to cut this down because introducing the tools here will provide
-// a lot of leverage later when we investigate the purpose of art.
-// So in this way, insofar as it is used to relate to the world and to other
-// people, a scoring system is _inherently_ social. Of course, not all tools have
-// this characteristic sociality. We can see what makes a scoring system social in
-// its essence while a hammer is not lies in its _causes._ Aristotle posited four
-// difference causes, the material, formal, efficient, and final causes. A hammer
-// is a tool whose _material_ consists of metal and wood (or rubber, etc), shaped
-// or _formed_ according to a design by an agent (an artisan or machine) to perform
-// some function. These moments each correspond with the formal causes listed
-// above, in order. For a scoring system, its material cause is in fact essentially
-// _immaterial,_ it is a social construct, a thing we have breathed life into just
-// by saying it is so. Its form is what Nguyen has described above; the efficient
-// cause is a designer of some sort, for example a software engineer, a game
-// developer, an ethics committee. Its final end is to keep track -- to quantify,
-// whether for a temporary end or a permanent one. The scoring system is inherently
-// social because it is in fact a social construct, used entirely to communicate
-// and guide behavior, whereas hammers are (typically) used for other ends. What Heidegger
-// means by the always-already social nature of tools is that some subset of their
-// ends _as_ tools is conditioned by social
-
-Before we proceed we should also get clear on what I mean by quantification. By
-_quantification,_ I mean the translation a fuzzy concept into a sharp one, that
-is, translating terms from a qualitatively oriented framework into formal terms
--- translating from _what is experienced_ into _data,_ into information in the
-sense of information theory.#footnote[I take this notion of quantification as
-a gloss of Husserl's _Logical Investigations._]
-
-On the most fundamental level, digital information is a long series of yes/no
-questions -- strings of bits, 0s and 1s. By translating from phenomenology to
-information theory, we loose the fuzzy, imprecise character of experience in
-favor of cold hard fact, in favor of what Sartre and de Beauvoir would call
-facticity.
-
-In making scoring systems we trade local specificity for global legibility. For
-example, no score will be able to capture the style points of a sick kickflip.
-If we want to score a skateboard trick, we have to operate on something that can
-be objectively measured -- the height a skater gets off a halfpipe, or the
-number of spins, for example. This means that we miss out on ineffable things
-like grace in our measurements. That, too, can be quantified, as exemplified by
-the ice skating judge's score card; but importantly, the exact judgments by
-which the judge scores remain private and subjective. The score card is an
-explicit flattening of an ineffible quality into a quantitative score.
-
-That sort of trade is massive, but in many cases it's worthwhile so that we can
-have an objective standard. This objectification and quantification is essential
-for the operations of socialized labor, for centralized planning, for governance
-in general. And it's core to our notion of fairness. We often refer to a scoring
-mechanism or the rules of a game when we want to arbitrate disputes. But scoring
-systems have tradeoffs, and they have limits. Whenever we create a scoring
-system, we inherently lose something, some aspect of the ineffible quality of
-the value as experienced.
-
-Scoring systems are typically taken on only temporarily: we grant them control
-over our behavior for a limited time, and in a limited context. Metrics, though,
-are different. "Metrics are an _unbounded_ scoring system. They reach across the
-human universe, aiming to speak and coordinate more and more of it, to put it
-under a single standard of value" #cite(<nguyenScoreHowStop2026>, supplement: "p229").
-Metrics are what happens when a score escapes containment. We engulf the world
-in the magic circle and forget that we're playing a game. We become serious.
-
-Scores can be wonderful things. They are what makes a game a game, for instance.
-But our attitude toward scores and the boundaries we place on them matter a
-great deal. Nguyen talks a lot about striving play and achievement play in his
-first book, _Games: Agency as Art._ _The Score_ extends this account to
-understand why games and _gamification_ feel so different. His answer? Scores
-are bounded. Metrics are not. And our attitude towards metrics -- often deadly
-serious -- lend themselves to an inflexibility characteristic of value capture.
-This serious attitude is _achievement play_ -- working toward an ever greater
-number in your bank account, rather than seeing the metric as a temporary end,
-to be taken up lightly and later discarded when it no longer meets your needs.
-This latter attitude is _striving play._
-
-Now finally we can understand what bars generative models from artistic agency.
-Generative models are good at _achieving._ But they are incapable of _striving._
-They lack access to the ineffible; they are inherently unfree, incapable of
-sitting with ambiguity. They are incapable of silence.
+AI models lack access to the ineffible; they are inherently unfree, incapable of
+sitting with ambiguity. They are incapable of silence. Quantity cannot fully
+capture quality. No score can capture grace. No medium can fully cover the
+ground it points to.
 
 I call this _quality-to-quantity incompleteness._
+
+The argument here is that we conscious creatures can have a kind of _complete_
+knowledge which is inaccessible to quantified systems. But knowledge of _what,_
+and in what manner? I argue that we can have complete knowledge of _qualia,_
+and that these experiences are private, not by _their_ nature, but by the nature
+of _quantification._ Like quantum indeterminacy, the state of the system breaks
+down on observation. We cannot fully _communicate_ our qualitative experiences,
+because our communication is inherently _quantifiable,_ and thus _incomplete._
+Quantification and language are _the same thing._ But we can use our words to
+point _outside_ the system, at something which we do truly grasp. We, as
+conscious beings, _do_ achieve completeness. No quantified system can do this.
+
+Let's consider three aspects of consciousness as we know it. I want to analyze
+whether these aspects are unavailable to a simple quantified system. They are
+freedom, ambiguity, and access to qualia.
+
+// this is a weird argument.
+Freedom is the ability to make a choice, i.e., the ability to do otherwise. It's
+commonly held that a) we live in a fully determinstic universe, and that b) that
+entails that freedom is impossible. Without digging too far into the literature
+here, I want to assume that a) is false while b) is true -- _if_ we were to live
+in a fully deterministic universe, then freedom would be impossible. But we
+don't. This is due to quantum indeterminacy.
+
+Quantum indeterminacy is an inversion of the classical, deterministic worldview.
+In classical mechanics, the state of a system is entirely determined by the
+values of its measurable properties. The parameters you put into the system
+determine its outcome with total certainty. Put another way, it was thought that
+there was a one-to-one correspondence between the parameters of a system and its
+output. Granted, errors could creep in due to faults in equipment, but this was
+an epistemological limitation, not a metaphysical one.
+
+This classical notion should sound familiar. It describes, in a similar way, the
+deterministic input/output state which characterizes a transformer model, or any
+algorithm.
+
+Quantum mechanics, though, are a bit more complex. Here, we run into
+nondeterminism. This indeterminacy occurs because of our systems of measure.
+Measurement and quantification are the same thing. _All_ mathematical systems,
+once given a particular depth of complexity, necessarily become incomplete. That
+is to say, they can only provide a _parital cover_ of a field of knowledge.
+
+// todo: a precise characterization of measurement in quantum mechanics
+// and how it yields parital cover
+
+A famous example of partial cover in quantum mechanics, though not one that
+arises from incompleteness, is the Heisenberg uncertainty principle. There is a
+limit to the precision with which we can know both a particle's position and its
+momentum. This holds true for several other such measurements as well. But
+importantly, the reason for this lies within the measure itself -- the nature of
+the formal system we use to discuss quantum mechanics forces our hand into
+accepting that we simply _cannot_ represent everything at the same time.
+#footnote[
+  For an engaging overview of how this
+  arises from the quantum Fourier transform, I recommend this
+  video from 3Blue1Brown. #cite(<3blue1brownMoreGeneralUncertainty2018>)
+]
+
+Formally, incompleteness occurs in any mathematical system consisting of
+_consistent axioms_ where the theorems of the system can be exhaustively listed
+by an _effective procedure,_ i.e., an algorithm. Basically, if the system has
+any number of set assumptions (even an infinite number of them), and doesn't
+contradict itself, and it's complex enough, then it's incomplete.
+
+In mathematics, the creation of an effective procedure is typically achieved
+through a Gödel numbering. The process is simple: assign a number to every
+symbol which can be used in the formal system -- say, you map the symbols
+"0"-"9" to the first 10 primes, and continue mapping for symbols like $not$,
+$->$, etc. until you've listed all the possibilities. If you do this in a clever
+way -- choosing a unique every time -- you can enumerate every possible theorem
+by taking a symbolic representation of a proposition, translating it into its
+encoding, then _multiplying_ those numbers together. Because every integer can
+be uniquely represented by a prime factorization, this then yields a unique,
+exhaustive enumeration of every provable proposition in the system.
+
+Gödel's incompleteness theorems apply to any logical system called based on
+propositional logic and certain numerical operators satisfying an axiomatic
+mathematical system called Peano arithmetic,
+#footnote[
+  Technically, the Peano arithmetic is a set of axiom _generators_ (my term),
+  which can be used to generate systems powerful enough to perform standard
+  number theory. These systems are called _rings,_ one of the fundamental kinds
+  of algebraic structures.
+]
+but this sort of enumeration can be applied to other contexts as well. In fact,
+we do it regularly. For example, we encode the Latin alphabet (plus some
+additional symbols) into a code called ASCII -- or, in an extended syntax called
+Unicode, which underlies all modern computer representation of text. This
+typically isn't done by using prime numbers, though. For example, in ASCII, we
+just map a table of bits to certain symbols, e.g. `01000001 = A`, `01000010 =
+B`, etc. From now own we'll call Gödel numbering _encoding._
+
+But what do we mean by "incomplete?" For Gödel's incompleteness theorems, the
+sense here is _syntactic_ incompleteness, or what I'll call _representative
+incompleteness._ Even given all the possible statements of a system, you cannot
+definitively show that certain statements are either true or false. There are
+limits to what can be represented in the system. This sort of representative
+incompleteness shows up all over the place, as does its cause. Let's give this a
+name. I'll use _partial cover_ as a shorthand for representative incompleteness
+and the structural conditions under which it arises.
+
+As an extension of Gödel's incompleteness theorems, the logician and
+mathematician Alfred Tarski proved that a notion of truth within a given system
+cannot be defined within that system. This is Tarski's undefinability theorem.
+
+In logic, we represent truth numerically, either through a boolean value (1/0,
+true/false), or in fuzzy logic systems through a real number. Tarski's formula
+applies to first-order arithmetic, that is, arithmetic which does not contain
+any statements about another language.
+
+//
+// Incompleteness in mathematics yields our first fatal flaw of quantification:
+// _partial cover._ The truth in a system cannot capture the full Truth; no ontic
+// cover can fully cover the ontological.
+
+// we live in a fully deterministic universe, then freedom is impossible. There is
+// a lot of debate surrounding this, but I fall down on this side: freedom is
+// possible because the universe is itself a nondeterministic system, given to
+// chance at the most fundamental level. This is called _quantum indeterminacy._
+// Now, it's argued whether or not this is a fundamental characteristic of our
+// universe, or merely an artifact of our measuring systems. But let's investigate
+// that a bit further: What _are_ our measuring systems? It goes beyond the
+// instruments and machinery we use to measure the universe -- it gets into the
+// depths of the mathematical apparatus itself.
 
 you;re right tho that a lot of this hinges on quantification and its
 implications, whether the qualitative can be wholly transcribed into the
@@ -890,7 +1075,15 @@ art is not about the end result, its about the affective loop between art and
 artist. and yes, this often means that finer artists have better discernment,
 and produce finer results, than an amateur.
 
-this is something it's very hard for artists to express because it comes to them in nonlinguistic forms, often kinesthetic, tactile, auditory, visual. it is certainly possible to polish a prompt or a feedback loop to produce good results, and perhaps this is a kind of art in itself. ill grant you this. i suppose if I have a problem with your attitude its your impulse to prefer the mechanical over the artisinal, and to quickly run over a well known taboo in art circles, even in indie dev, without considering the affective process. the art doesn't lie in the production of a good, it lies in the artist's intimacy with the medium, and in the way this opens up the world for them.
+this is something it's very hard for artists to express because it comes to them
+in nonlinguistic forms, often kinesthetic, tactile, auditory, visual. it is
+certainly possible to polish a prompt or a feedback loop to produce good
+results, and perhaps this is a kind of art in itself. ill grant you this. i
+suppose if I have a problem with your attitude its your impulse to prefer the
+mechanical over the artisinal, and to quickly run over a well known taboo in art
+circles, even in indie dev, without considering the affective process. the art
+doesn't lie in the production of a good, it lies in the artist's intimacy with
+the medium, and in the way this opens up the world for them.
 
 We humans have far richer interactions with the world than any metric could
 measure. What LLMs share with us is historicity and inference, not experience,
@@ -923,41 +1116,41 @@ didn't understand the scope of the harms the development of this technology
 would cause.
 
 == Seriousness and Cope
-
-#html.details()[
-  #html.summary()[outline - REMOVE ME]
-  - Primer on rationalism, lesswrong, scientism.
-  - The history of the rationalist ideology, how it relates to academia and
-    the trickle-down effects of the analytic-continental divide. Yudkowski
-    follows Carnap follows Kant.
-    - quote: Engels on the history of the French revolution; the reign of
-      terror is the reign of reason.
-  - longtermism is wrong because they are oriented toward a
-    mythical projected future, when our focus should be on improving the
-    conditions for people who live _now._
-  - from a Marxist perspective: it is wrong because it is ahistorical; instead
-    of basing its ethics on material history it bases its ethics on an ideal end.
-    Kant's kingdom of ends. it follows toward a _telos._
-  - longtermism is a utilitarianism -- an ethics based on metrics. an ethics which
-    explicitly calls for value capture. their metric is 'utility.'
-  - as we've discussed this loses out on the ineffible, an essential quality
-    of the ethical
-  // lesswrong, bayesianism, scientism, rationalism
-]
-
+//
+// #html.details()[
+//   #html.summary()[outline - REMOVE ME]
+//   - Primer on rationalism, lesswrong, scientism.
+//   - The history of the rationalist ideology, how it relates to academia and
+//     the trickle-down effects of the analytic-continental divide. Yudkowski
+//     follows Carnap follows Kant.
+//     - quote: Engels on the history of the French revolution; the reign of
+//       terror is the reign of reason.
+//   - longtermism is wrong because they are oriented toward a
+//     mythical projected future, when our focus should be on improving the
+//     conditions for people who live _now._
+//   - from a Marxist perspective: it is wrong because it is ahistorical; instead
+//     of basing its ethics on material history it bases its ethics on an ideal end.
+//     Kant's kingdom of ends. it follows toward a _telos._
+//   - longtermism is a utilitarianism -- an ethics based on metrics. an ethics which
+//     explicitly calls for value capture. their metric is 'utility.'
+//   - as we've discussed this loses out on the ineffible, an essential quality
+//     of the ethical
+//   // lesswrong, bayesianism, scientism, rationalism
+// ]
+//
 Anthropic's narrative is one of
 #link(
   "https://assets.claude.com/33837f1804c795bfc40d6068a63d4c88c8eae64f.pdf",
-  [green growth,]
+  [green growth,],
 )
 #link(
   "https://www.anthropic.com/news/responsible-scaling-policy-v3",
-  [responsible scaling,]
+  [responsible scaling,],
 )
 and
 #link(
   "https://www.anthropic.com/news/public-benefit-fund",
-  [public benefit.]
+  [public benefit.],
 )
 I don't doubt that the people who work at Anthropic actually do hold these
 values. And I believe that Anthropic has had a huge part in mitigating the harms
@@ -979,16 +1172,8 @@ set out then we need to approach things differently. I refuse to believe that
 any one corporation should be leading us into the future. We'll explore
 alternatives later, but for now -- what on Earth is leading them down this path?
 
-
-
-The lesswrong tech doomer has been intensely value-captured. Their reliance on
-statistics is a reliance on metrics, a faith toward the quantitative above all.
-I'm not trying to cast doubt on the efficacy of Bayesian statistics in any
-scientific scenario, but I don't believe it's a suitable general-purpose tool,
-especially for interacting with your fellow man. All of this seems quite obvious
-to anybody who has taken a few courses in the humanities, arts, or social
-sciences, but this attitude is surprisingly prevalent even in philosophy
-circles.
+// Here we shift into a critique of seriousnessness and its relation to academic philosophy.
+// Need to transition this better.
 
 // UNDER CONSTRUCTION
 Value capture makes us _serious._
@@ -1107,7 +1292,16 @@ the freest souls who will do this willingly.
   makes himself a tyrant.
 ]
 
-////////////////////
+// This section (academia -> qualia) should come _before_ the section on the ineffible,
+// so we have a definition of qualia.
+The lesswrong tech doomer has been intensely value-captured. Their reliance on
+statistics is a reliance on metrics, a faith toward the quantitative above all.
+I'm not trying to cast doubt on the efficacy of Bayesian statistics in any
+scientific scenario, but I don't believe it's a suitable general-purpose tool,
+especially for interacting with your fellow man. All of this seems quite obvious
+to anybody who has taken a few courses in the humanities, arts, or social
+sciences, but this attitude is surprisingly prevalent even in philosophy
+circles.
 
 Since the 1940s there has been a tendency for Anglo-American philosophy to value
 metrics -- quantitative measures or formal logic -- over intuition, over the
@@ -1358,12 +1552,12 @@ structures of power economic and political.
 
 == On contribution policies
 
-#media(
-  "/media/ai-purity-politics/hyperbaroque.webp",
-  caption: "Hyperbaroque Christmas sale flyer",
-  linked: true,
-  crop: crop(16, 9, anchor.top),
-)
+// #media(
+//   "/media/ai-purity-politics/hyperbaroque.webp",
+//   caption: "Hyperbaroque Christmas sale flyer",
+//   linked: true,
+//   crop: crop(16, 9, anchor.top),
+// )
 
 // The point of this section is to critique the contribution policies
 // as being regressive, Medievalist in their ambitions. Utopian.

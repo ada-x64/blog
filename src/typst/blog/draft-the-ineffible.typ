@@ -226,8 +226,8 @@ that $psi (x).$ Now consider a function $delta$ over $Omega$. We say that the
 _inclosure schema_ is satisfied if the following holds:
 
 $
-    delta (omega) in.not omega\
-    delta (omega) in Omega
+  delta (omega) in.not omega\
+  delta (omega) in Omega
 $
 
 It's not inappropriate to consider $delta$ a boundary-finding function, on that
