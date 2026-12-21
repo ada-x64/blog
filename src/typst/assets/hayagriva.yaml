@@ -34,6 +34,14 @@
   date: 2026-11-17
   author:
     - 3Blue1Brown
+AestheticCognitivismProspects:
+  type: web
+  title: Aesthetic Cognitivism & the Prospects of Criticism
+  language: en-US
+  url:
+    value: https://www.aestheticcognitivism.com/
+    date: 2026-12-17
+  date: 2026-12-17
 beauvoirEthicsAmbiguity2018:
   type: book
   title: The ethics of ambiguity
@@ -60,7 +68,7 @@ chalmersExtendedMind:
     - Clark, Andy
 davisCheapCodeCostly2026:
   type: report
-  title: 'Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering'
+  title: 'Cheap {Code}, {Costly} {Judgment}: A {Case} {Study} on {Governable} {Agentic} {Software} {Engineering}'
   language: en
   url:
     value: http://arxiv.org/abs/2607.01087
@@ -97,7 +105,7 @@ engelsSocialismUtopianScientific1978:
     - Engels, Friedrich
 goldman-wetzlerPretrainingDataCan2026:
   type: web
-  title: Pretraining Data Can Play a Large Role in Misalignment
+  title: Pretraining {Data} {Can} {Play} a {Large} {Role} in {Misalignment}
   language: en
   url:
     value: https://alignment.anthropic.com/2026/pretraining-misalignment/
@@ -146,6 +154,7 @@ heideggerQuestionConcerningTechnology2008:
   type: chapter
   title: The Question Concerning Technology
   language: eng
+  edition: Rev. and expanded ed
   page-range: 307-341
   parent:
     type: book
@@ -154,7 +163,6 @@ heideggerQuestionConcerningTechnology2008:
       name: Harper Perennial Modern Thought
       location: New York
   date: 2008
-  edition: Rev. and expanded ed
   serial-number:
     isbn: 978-0-06-162701-9
   author:
@@ -163,7 +171,7 @@ heideggerQuestionConcerningTechnology2008:
     - Krell, David Farrell
 hintonEvaluatingReasoningNatural2022:
   type: article
-  title: 'Evaluating Reasoning in Natural Arguments: A Procedural Approach'
+  title: 'Evaluating {Reasoning} in {Natural} {Arguments}: A {Procedural} {Approach}'
   language: en
   volume: 36
   issue: 1
@@ -192,11 +200,11 @@ nguyenScoreHowStop2026:
   type: book
   title: 'The score: how to stop playing somebody else''s game'
   language: eng
+  edition: 1st printing
   publisher:
     name: Penguin Press
     location: New York
   date: 2026
-  edition: 1st printing
   serial-number:
     isbn: 978-0-593-65566-5 978-0-593-65565-8
   author:
@@ -215,3 +223,40 @@ nietzscheGoodEvil2026:
     - Nietzsche, Friedrich
   translator:
     - Zimmern, Helen
+phoenixmandalaNoeticTheoryPart2026:
+  type: video
+  title: 'The Noetic Theory, Part I: Intelligible Beauty and Seeking to Understand - 2026-27 (1)'
+  url:
+    value: https://www.youtube.com/watch?v=0h87YF7bgcY
+    date: 2026-12-17
+  date: 2026-11-16
+  author:
+    - Phoenix Mandala
+phoenixmandalaNoeticTheoryPart2026a:
+  type: video
+  title: 'The Noetic Theory, Part II: Aesthetic Discovery, Exploration and Conceptual Mapping - 2026-27 (2)'
+  url:
+    value: https://www.youtube.com/watch?v=ZEQ5T69qDIg
+    date: 2026-12-17
+  date: 2026-11-16
+  author:
+    - Phoenix Mandala
+schellekensThinkingAestheticNoetic2024:
+  type: article
+  title: 'Thinking the {Aesthetic}: Towards a {Noetic} {Conception} of {Aesthetic} {Experience} {The} 2023 {Richard} {Wollheim} {Memorial} {Lecture}'
+  language: en
+  volume: 82
+  issue: 2
+  page-range: 129-141
+  url:
+    value: https://dx.doi.org/10.1093/jaac/kpae023
+    date: 2026-12-17
+  parent:
+    type: periodical
+    title: The Journal of Aesthetics and Art Criticism
+  date: 2024-04-04
+  serial-number:
+    doi: 10.1093/jaac/kpae023
+    issn: 0021-8529
+  author:
+    - Schellekens, Elisabeth

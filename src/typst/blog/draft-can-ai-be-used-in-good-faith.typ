@@ -724,32 +724,14 @@ indicator at your job -- or it could be a measure of the efficacy of a neural
 network. One such measure is called _perplexity,_ which shows how well a
 model predicts the next token in a known set.
 
-It could be argued that in applying this definition to perplexity I've stretched
-it a bit too far. It's apparent how perplexity provides a quantified evaluation,
-written down in a ledger. But is this a social process? We might consider a
-social process to occur only between conscious agents. But all scores fall under
-this category because all scores are designed as methods of communication. They
-are social constructs, extant only to the degree we collectively agree that they
-are. So this definition holds, but it still opens a number of questions.
-
-// hana expressed confusion here, and asked about the huggingface bots.
-// will need to counter.
-Is an LLM a scoring system? -- It provides a quantified evaluation (a stream of
-tokens), in a deterministic manner (given the same metaparameters, including the
-prompt, temperature, and RNG seed, the same output will be produced), and that
-output is recorded in a record, namely the tokens which have been output and
-stored in memory (RAM or disk). But LLMs are not _social_ -- they don't act as
-methods of communication between parties. They are a digital _tool,_ not a
-measure.
-
 // TODO: This gets expanded in the section on quantity and the ineffible.
 // It deserves further treatment there.
-One more thing on this definition before we move on. This one is important. By
-_quantification,_ I mean the translation a fuzzy concept into a sharp one, that
-is, translating terms from a qualitatively oriented framework into formal terms
--- translating from _what is experienced_ into _data,_ into information in the
-sense of information theory. We'll talk more about exactly how this works in a
-later section.
+It's important here to get clear on what I mean by _quantification._ By this I
+mean the translation a fuzzy concept into a sharp one, that is, translating
+terms from a qualitatively oriented framework into formal terms -- translating
+from _what is experienced_ into _data,_ into information in the sense of
+information theory. We'll talk more about exactly how this works in a later
+section.
 // #footnote[
 //   The exact nature of this phenomenon cannot be discussed in full detail here.
 //   I take this notion of quantification as a gloss of Hegel's _Science of
