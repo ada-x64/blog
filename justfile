@@ -45,8 +45,8 @@ build:
     # These phases do not depend on generated blog metadata.
     just _sync_static &
     pids+=("$!")
-    just build-resume &
-    pids+=("$!")
+    # just build-resume &
+    # pids+=("$!")
 
     just _generate_blog_idx
     if [[ "${ATPROTO_SYNC:-true}" == "true" ]]; then
@@ -131,7 +131,7 @@ format:
     just check_deps bun typstyle
     bunx biome format --write ./src ./scripts
     bunx biome lint --write ./src ./scripts
-    typstyle --inplace ./src/typst ./resume
+    typstyle --inplace ./src/typst
 
 # With no argument, refresh missing or stale metadata records. Passing a
 # changed post path always evaluates and replaces that post's record.

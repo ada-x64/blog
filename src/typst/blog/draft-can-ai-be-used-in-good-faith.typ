@@ -1,10 +1,10 @@
-// #import "_template.typ": *
-// #show: post.with(
-//   title: "Can AI Be Used in Good Faith?",
-//   tags: (),
-//   draft: true,
-//   date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
-// )
+#import "_template.typ": *
+#show: post.with(
+  title: "Can AI Be Used in Good Faith?",
+  tags: (),
+  draft: true,
+  date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
+)
 
 == outline and intruction (REMOVE ME)
 
