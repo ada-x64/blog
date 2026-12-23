@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "architecture 2 - q_service",
   description: "why i wrote q_service",
@@ -19,7 +19,7 @@ I started writing this when I had just released version 0.1, but as I'm writing 
 
 Let's start with the _why_ before we get to the _what._ We'll also talk about _when_ to use services as opposed to other abstractions.
 
-== #box[#image("../assets/lilguy/lilguy-thinking.gif")] Why bring the service model to Bevy?
+== #box[#image("../../assets/lilguy/lilguy-thinking.gif")] Why bring the service model to Bevy?
 <why-bring-the-service-model-to-bevy>
 Long story short: Separation of concerns for systems at runtime.
 
@@ -29,7 +29,7 @@ For #link("/blog/bevy-jam-6.html")[Markoff] (my Bevy Jam 6 entry) I needed to #l
 
 While working on #link("https://github.com/ada-x64/qproj")[qproj] (which you can read about #link("/blog/general-introduction.html")[here on my blog]), I created a simple "boolish state" resource that I used _everywhere._ It occurred to me that I was basically gating off behavior based on whether or not certain conditions had been met or after certain actions had been performed. And while manually updating this works for simple projects, it's not nearly enough to sustain something like an editor - what I'm currently building. So I set out to automate all of that, and q\_service was born.
 
-== #box[#image("../assets/lilguy/lilguy-question.gif")] What's a service?
+== #box[#image("../../assets/lilguy/lilguy-question.gif")] What's a service?
 <whats-a-service>
 #media(
   "/media/architecture-2/state-flow.png",
@@ -46,7 +46,7 @@ The same model holds for SaaS - message queues, databases, load balancers, firew
 
 What I'm proposing is that we do the same thing for ECS-driven simulations.
 
-==== #box[#image("../assets/lilguy/lilguy-erm-actually.gif")] Aren't ECS engines closer to RDBMSs than OSs?
+==== #box[#image("../../assets/lilguy/lilguy-erm-actually.gif")] Aren't ECS engines closer to RDBMSs than OSs?
 <arent-ecs-engines-closer-to-rdbmss-than-oss>
 If we're to continue with the OS metaphor, we need to talk about how the OS stores data. Operating systems run on top of file systems, but the ECS is far closer in structure to a database. However, both are efficient means of storing data, just for different purposes. (And sometimes in cloud storage it makes sense to store data in a hierarchical storage system rather than an RDBMS _anyways._)
 
@@ -122,7 +122,7 @@ Now you might argue that the whole point of ECS as an architecture is to keep ev
 
   Dependency is _not_ inheritance.]
 
-=== #box[#image("../assets/lilguy/lilguy-question.gif")] Aren't lifecycles and dependencies already covered by component hooks and required components?
+=== #box[#image("../../assets/lilguy/lilguy-question.gif")] Aren't lifecycles and dependencies already covered by component hooks and required components?
 <arent-lifecycles-and-dependencies-already-covered-by-component-hooks-and-required-components>
 While components recently got the opportunity to declare hooks and required siblings, they aren't the wide-scale singletons we want. We have a reasonable abstraction of a global data through Resources. Although #link("https://hackmd.io/_uB08OiAT4GqOXPE-X76eQ")[everything in Bevy is built on top of entities and components,] Resources as of yet #link("https://github.com/bevyengine/bevy/issues/12231")[do not support lifecycle hooks and dependencies.] (It's possible they never will.) Meanwhile, components can (#link("https://docs.rs/bevy/latest/bevy/ecs/system/struct.SystemId.html")[and do]) represent systems; they're stored as singleton entities similar to Resources. If an entity is a bundle of components, a service is a bundle of systems gated behind state flags.
 
@@ -140,7 +140,7 @@ Again, you can think of a service as a kind of dynamic plugin. Whereas plugins e
 <performance-characteristics-of-services-vs-plugins>
 Services definitely have some overhead; they're not a zero-cost abstraction. But I would hope that a) the overhead is minimal and b) the benefits of cleanly grouping behaviors together would outweigh the cost of manually keeping track of all your dependencies. Consider this a note to do some benchmarking.
 
-== #box[#image("../assets/lilguy/lilguy-whatever.gif")] Enough theory egghead!! Give us an example.
+== #box[#image("../../assets/lilguy/lilguy-whatever.gif")] Enough theory egghead!! Give us an example.
 <enough-theory-egghead-give-us-an-example.>
 #media(
   "/media/architecture-2/example-architecture.png",

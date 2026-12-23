@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "On the ethics of open source in the age of AI",
   tags: (),

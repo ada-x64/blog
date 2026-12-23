@@ -216,8 +216,8 @@ function upsertAtprotoInCache(text: string, uri: string): string {
 		return text.replace(/^\s*atproto_id:\s*.+?,\s*$/m, line);
 	}
 	return text.replace(
-		/^(\s*)draft:\s*(true|false)\s*$/m,
-		`${line}\n$1draft: $2`,
+		/^(\s*)date:\s*(.+?),\s*$/m,
+		`$&\n${line}`,
 	);
 }
 

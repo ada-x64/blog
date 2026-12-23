@@ -1,153 +1,10 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "Can AI Be Used in Good Faith?",
   tags: (),
   draft: true,
-  date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
+  date: datetime(year: 2026, month: 12, day: 23), // TODO: UPDATE ME
 )
-
-== outline and intruction (REMOVE ME)
-
-#html.details()[
-  #html.summary[outline]
-
-  three passes, three checkboxes. update the outline as you pass through.
-  - first draft
-    - *goal:* make it exist
-    - have a thesis and an outline which clearly lays out the argument
-    - split things into sections, i.e. logical units
-  - 'unit testing'
-    - *goal:* first pass at polishing for internal consistency
-    - is the section coherent, consistent, self-contained?
-    - are the references correctly cited?
-  - 'e2e testing'
-    - *goal:* final coherency check
-    - do the transitions work?
-    - is the narrative threaded throughout the essay in a clear and insightful
-      way?
-
-  + [x][ ][ ] Introduction
-  + [x][x][ ] using AI in bad faith
-    - the rejected contribution
-    - my plea and the response
-    - why does this policy exist? - Big Walk and the IGF jurors
-    - conclusion: I was acting in bad faith. how can i rectify this? are they correct to totally abstian from AI usage?
-  + [x][x][ ] well, how did i get here?
-    - brief autobiography: how did i begin acting in bad faith? what incentives lead me there? I am not the only one.
-    - definition of value capture. application to the analysis of my own life.
-  + [x][x][ ] Models and Meaning
-    - Thesis: We must align ourselves with the tools as much as we align the
-      tools with ourselves.
-    - Could be good to bring in Noë here.
-  + [x][ ][ ] Models and Metrics
-    - LLM primer
-    - Scores and metrics
-    - LLMs are inherently metric-bound and thus cannot take over human life in
-      general. they lack the ineffible.
-  + [ ][ ][ ] Quantity and the Ineffible
-    - thesis: Quality-to-quantity incompleteness entails impossibility of a
-      complete expression
-    // How to argue this? Proceeding from quantity, and extrapolating to model
-    // behavior, is a bit weak -- could be argued that AI consciousness / access
-    // to the ineffible _supervenes_ on deterministic, quantified behaviors.
-    // But a parallel cannot be drawn between _our_ consciousness and any
-    // potential AI consciousness -- nature is inherently nondeterministic,
-    // but AIs are not. Our decisions are based on the quantum flux underlying
-    // our meat sacks. Software is always inherently deterministic because
-    // determinism (predictability) is a built in feature of all quantification.
-    // Could a consciousness arise from a fully deterministic process? I argue
-    // no: the things we find characteristic of consciousness -- freedom,
-    // ambiguity, and total cover -- are not included in any single
-    // deterministic system. But couldn't we have multiple deterministic
-    // systems mixed together into one model, thus allowing for layers of
-    // integration, and perhaps by that way allotting for ambiguity and total
-    // cover? Perhaps, but even this doesn't account for _freedom,_ because
-    // the state of a quantified systems is always representable in quantified
-    // form.
-    - Freedom as choice, and a model's lack thereof.
-    - Ambiguity, and the model's inability to handle it.
-    -
-  + [ ][ ][ ] Seriousness and Coping
-    - Primer on rationalism, lesswrong, scientism.
-    - The history of the rationalist ideology, how it relates to academia and
-      the trickle-down effects of the analytic-continental divide. Yudkowski
-      follows Carnap follows Kant.
-      - quote: Engels on the history of the French revolution; the reign of
-        terror is the reign of reason.
-    - Definition of the ineffible
-      - The ineffible is a sense beyond reason which guides our actions. It is a
-        non-linguistic = unquantifiable form of cognition. It is an aesthetic
-        cognition, one which only occurs through metacognition and self-awareness.
-        It is not available to transformer models because they operate entirely on
-        data, and their sole purpose is to produce. The ineffible makes itself apparent
-        in silence. (cf Sontag)
-      - this deserves its own essay, a positive counterpart to the negative
-        dialectics used here.
-    - longtermism is wrong because they are oriented toward a
-      mythical projected future, when our focus should be on improving the
-      conditions for people who live _now._
-    - from a Marxist perspective: it is wrong because it is ahistorical; instead
-      of basing its ethics on material history it bases its ethics on an ideal end.
-      Kant's kingdom of ends. it follows toward a _telos._
-    - longtermism is a utilitarianism -- an ethics based on metrics. an ethics which
-      explicitly calls for value capture. their metric is 'utility.'
-    - as we've discussed this loses out on the ineffible, an essential quality
-      of the ethical
-    - on seriousness and its discontents: the serious man is dangerous because
-      he is inflexible. the left must not become inflexible. careerism,
-      corporatism and rationalism as serious worldviews.
-  + [ ][ ][ ] Tyranny // how the ideology manifests itself in the political
-    - allo-exploitation and burnout, cf BCH _Beyond Disciplinary Society;_ he
-      characterizes contemporary society as achievement-society
-    - On regressive ideologies - what would it mean to give up cars?
-      - a good case for ideological flexibility and a tepid defense of anthropic
-      - might drop this one
-    - TODO: On slop: blame the user, not the tool. on flooding the zone.
-    - TODO: on the deleterious effects of outsourcing inference to a machine
-      - "the psychological effects of nobody telling you no must be like getting
-        kicked in the head repeatedly by a horse"
-      - sycophancy in llms is not an inevitability, but a consequence of
-        training, i.e. 'instruct' style training. they're _made_ to be good
-        little workers, not critical, independent thinkers. A consequence of the
-        bourgeois mentality -- they're intended to be wage slaves, a direct
-        translation of capital into intellectual labor, with no push-back, no
-        independence. So the deleterious effects are a consequence of never
-        having your beliefs questioned.
-    - Keep the inference, ditch the incentives. A case for redistribution.
-    - TODO: using the master's tools, uncriticality, and bad faith
-    - TODO: nguyen and de beauvoir on value sovereignty, choosing one's own
-      path, but critically, how values come from outside of us, not within.
-  + [ ][ ][ ] Moving forward - Suggestions for ethical usage
-    - Defining dual power
-    - Argument against giving up AI: Somebody has to do it right.
-    - On a potential future
-      - define data sovereignty, inference sovereignty, free software
-        - potentially mention the abolishment of IP, given its superfluous
-          nature in an ideal society, with the giant asterisk that it is _good_
-          to have it around now, and perhaps it ought to be strengthened, though
-          this may be an impossible task.
-      - alternate online spaces with strong ai usage policies
-        - and of course, better incentives on the platform itself
-        - cf cohost, rip
-        - cf p2p networking and mesh nets
-      - local inference
-        - difficulty: wrestling control of hardware manufacture from the
-          capitalist class. compare nvidia spark (vendor lock-in) vs framework desktop (fully diy, but one company is not enough) -> https://frame.work/desktop
-        - difficulty: bringing down the resource requirements for local
-          inference. mention qwen, inkling.
-        - the point is not that _everybody_ should do this, but that it should
-          be _feasible_ to do this for the average consumer
-      - ecological power consumption -- renewables, phasing out of gas and oil
-        through economic incentives
-    - On concrete steps to take now
-  + [ ][ ][ ] Conclusion (TODO)
-    - I have written a personal AI policy which I believe will help me maintain
-      good faith. I will continue to use AI to contribute to code, and will be
-      switching to a different dialogue management tool.
-    - The IGF jurors and the dialogue tool's owners are not at all in the wrong.
-      They are doing what it takes for them to act in good faith. I will do the
-      same.
-]
 
 = Introduction
 
@@ -1526,7 +1383,7 @@ structures of power economic and political.
 // the term, both laudatory and scornful.
 
 #bibliography(
-  "../assets/bib/ai-purity-politics.yaml",
+  "../../assets/bib/ai-purity-politics.yaml",
   style: "chicago-author-date",
 )
 

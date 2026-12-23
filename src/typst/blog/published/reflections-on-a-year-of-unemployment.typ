@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "reflections on a year of unemployment",
   description: "Life and times of your favorite estrogenized deuteragonist.",

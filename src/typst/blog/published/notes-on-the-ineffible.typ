@@ -1,9 +1,9 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
-  title: "The Ineffible",
+  title: "Notes on the ineffible",
   tags: (),
-  draft: true,
-  date: datetime(year: 2026, month: 11, day: 30), // TODO: UPDATE ME
+  draft: false,
+  date: datetime(year: 2026, month: 12, day: 23),
 )
 
 This is a concept I discovered while writing about
@@ -245,9 +245,11 @@ paraconsistent, able to work with paradox. We can approximate this in a
 paraconsistent logic, but still it falls short of a unifying totality.
 It still falls short of reality.
 
-// Need to look into Husserl (Logical Investigations.) and Hegel (Science of
-// Logic) here. Maybe Kant on math. Laurelle viz Sontag -- non-philosophy as
-// calling for the _end_ of philosophy much the way artists through silence call
-// for th end of art, the end of art as a _spectator sport,_ as something only
-// to be consumed -- a rallying cry against the look and toward the stare.
-// Toward a properly 'observed life.' Against Badiou.
+Further research is required.
+
+Need to look into Husserl (Logical Investigations.) and Hegel (Science of
+Logic) here. Maybe Kant on math. Laurelle viz Sontag -- non-philosophy as
+calling for the _end_ of philosophy much the way artists through silence call
+for th end of art, the end of art as a _spectator sport,_ as something only
+to be consumed -- a rallying cry against the look and toward the stare.
+Toward a properly 'observed life.' Against Badiou.

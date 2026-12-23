@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "bevy architecture 1 - plugin hierarchies",
   description: "Some thoughts on ordering dependencies and organizing code in Bevy 0.15.",

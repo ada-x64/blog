@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "basic ssh server (wsl)",
   date: datetime(year: 2025, month: 4, day: 17),

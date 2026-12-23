@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "inspector 1 - widgets, states, cameras",
   date: datetime(year: 2025, month: 5, day: 16, hour: 17, minute: 0, second: 0),
@@ -23,7 +23,7 @@
 
 Well, kinda.
 
-=== #box[#image("../assets/lilguy/lilguy-uh-oh.gif")] why is that PR so big……
+=== #box[#image("../../assets/lilguy/lilguy-uh-oh.gif")] why is that PR so big……
 <why-is-that-pr-so-big>
 This has been a _big_ learning process.
 
@@ -103,13 +103,13 @@ All of my states are independent. This is pretty flexible, as it allows me to qu
 
 You may also notice that I'm running initialization code when the state _exits_ `$state::Init`. This way we don't unnecessarily populate the game world with junk components, and we have finer control over when a system set is run. This has generalized really well, and I'm using it all over the codebase. The only major drawback is that because states are handled individually you have to query lots of them to get complicated information. But, this is not too different from general queries, and may even be a good thing. In general, *a system should know only what it needs to, and nothing more.* This is the single-responsibility principle in practice.
 
-==== #box[#image("../assets/lilguy/lilguy-whatever.gif")] ok, state is cool but what about the ui?
+==== #box[#image("../../assets/lilguy/lilguy-whatever.gif")] ok, state is cool but what about the ui?
 <ok-state-is-cool-but-what-about-the-ui>
 I need all this state to send interactions between the egui UI system and bevy. It's a hassle! Though I'm glad I did it, because I'm using it in the main application as well. As far as the actual UI goes, I'm pretty much just copying the #link("https://github.com/jakobhellermann/bevy-inspector-egui/blob/main/crates/bevy-inspector-egui/examples/integrations/egui_dock.rs")[egui\_dock example] from the repo. The main exception to this is the play/pause state, which simply de/activates physics, the player's controller state, and the player camera. Optionally, you can play the game while keeping the inspector camera running. I'm trying to capture a Unity-like feel here.
 
 I've also added an `InspectorIgnore` component for filtering out entities I don't want to see, for example the inspector cam and the gizmo entities.
 
-==== #box[#image("../assets/lilguy/lilguy-thinking.gif")] …and the noise editor?
+==== #box[#image("../../assets/lilguy/lilguy-thinking.gif")] …and the noise editor?
 <and-the-noise-editor>
 This is not yet implemented. I intend for it to be a generalized terrain / procgen stuff editor which utilizes #link("https://github.com/attackgoat/noise_gui")[noise\_egui], though I will probably end up making this into a separate application, if not copying the expression library and implementing a bevy-native clone…
 

@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "Hex-Based Terrain and Assisted Theory Crafting",
   description: "notes on terrain gen math and meta discussion",

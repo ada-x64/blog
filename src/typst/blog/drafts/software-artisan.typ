@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "how to be a software artisan",
   description: "an ideology, or a manifesto of sorts",

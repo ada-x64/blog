@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "agent learning through governance",
   description: "a review of Davis et al 2026, and a comparison to qproj + d3r",
@@ -502,7 +502,7 @@ while my game dev projects, which take existing ideas and implement them, can
 rely more on automation since the domain space is more well-defined.
 
 #bibliography(
-  "../assets/bib/agent-learning-through-governance.yaml",
+  "../../assets/bib/agent-learning-through-governance.yaml",
   full: true,
   style: "chicago-author-date",
 )

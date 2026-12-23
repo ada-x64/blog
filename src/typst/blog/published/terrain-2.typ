@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "terrain 2 - noise_rs",
   date: datetime(year: 2025, month: 3, day: 6),

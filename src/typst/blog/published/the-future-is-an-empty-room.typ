@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "the future is an empty room",
   description: "on jacob geller's video essay, _the future is an empty room_",

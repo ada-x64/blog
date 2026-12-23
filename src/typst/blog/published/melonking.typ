@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "melonking manifesto",
   description: "Manifesto of a web revival netizen. There are some really good quotes here.",

@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "Building a command prompt in bevy",
   description: "How I made q_term",

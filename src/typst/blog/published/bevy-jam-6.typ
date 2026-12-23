@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "MARKOFF - a Bevy Jam 6 Retrospective",
   description: "A retrospective on the sixth Bevy game jam.",

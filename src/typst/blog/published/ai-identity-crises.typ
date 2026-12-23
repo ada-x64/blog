@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "AI Identity Crises",
   description: "On the death of the Californian Ideology",

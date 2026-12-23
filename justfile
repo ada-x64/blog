@@ -28,6 +28,8 @@ clean:
         ./src/typst/blog/.cache \
         ./out ./bin
 
+alias c := build
+alias compile := build
 build:
     #!/usr/bin/env bash
     set -Eeuo pipefail
@@ -45,8 +47,6 @@ build:
     # These phases do not depend on generated blog metadata.
     just _sync_static &
     pids+=("$!")
-    # just build-resume &
-    # pids+=("$!")
 
     just _generate_blog_idx
     if [[ "${ATPROTO_SYNC:-true}" == "true" ]]; then
@@ -85,11 +85,6 @@ _compile_main:
 _compile_blog:
     echo "blog/main.typ"
     typst c ./src/typst/blog/main.typ ./out/blog --format=bundle
-
-build-resume:
-    #!/bin/bash
-    mkdir out 2>/dev/null
-    typst c "./resume/resume/resume.typ" "out/Phoenix-Mandala-Resume.pdf" --root=./resume
 
 dev:
     just check_deps bun
@@ -147,7 +142,7 @@ _generate_blog_idx changed="":
     CACHE="./.cache"
     TYPST_ROOT=../
     HEADER="// This file is auto-generated. Do not modify!"
-    CACHE_VERSION=1
+    CACHE_VERSION=2
     changed='{{changed}}'
     metadata_jobs="${METADATA_JOBS:-$(nproc)}"
     if (( metadata_jobs > 8 )); then
@@ -187,21 +182,41 @@ _generate_blog_idx changed="":
         jq -r "$expression | $filter" <<< "$json"
     }
 
+    status_from_path() {
+        local normalized="${1#./}"
+        case "$normalized" in
+            drafts/*) printf 'drafts\n' ;;
+            published/*) printf 'published\n' ;;
+            *)
+                echo "Post must be under drafts/ or published/: $1" >&2
+                return 1
+                ;;
+        esac
+    }
+
     cache_post() {
         echo "caching $1"
         local filepath=$1
         local slug="${filepath%.typ}.html"
         local key="${filepath#./}"
-        local json title description date draft destination cached_atproto existing_record
+        local status draft_bool json title description date destination cached_atproto existing_record
         key="${key//\//__}"
         key="${key%.typ}"
 
-        # Remove both possible records when a post is deleted or changes its
-        # draft status.
+        # Remove both possible records when a post is deleted or moved between
+        # drafts/ and published/.
         if [[ ! -f "$filepath" ]]; then
             rm -f "$CACHE"/{published,drafts}/"$key".{document,post}.typ
             return
         fi
+
+        status=$(status_from_path "$filepath")
+        if [[ "$status" == "drafts" ]]; then
+            draft_bool="true"
+        else
+            draft_bool="false"
+        fi
+        destination="$CACHE/$status"
 
         if ! json=$(typst eval \
             "query(metadata).first().value" \
@@ -215,8 +230,6 @@ _generate_blog_idx changed="":
         title=$(parse_item "$json" '.title')
         description=$(parse_item "$json" '.description')
         date=$(jq -r '.date // "none"' <<< "$json")
-        draft=$(jq -r '.draft // false' <<< "$json")
-        destination="$CACHE/$([[ "$draft" == "true" ]] && echo drafts || echo published)"
 
         cached_atproto=""
         for existing_record in "$CACHE"/{published,drafts}/"$key".post.typ; do
@@ -251,7 +264,7 @@ _generate_blog_idx changed="":
                 description: $description,
                 date: $date,
                 atproto_id: $cached_atproto,
-                draft: $draft
+                draft: $draft_bool
             )," > "$destination/$key.post.typ"
 
     }
@@ -265,14 +278,13 @@ _generate_blog_idx changed="":
 
     record_is_stale() {
         local filepath=$1
-        local key record
-        local records=()
+        local key status record
         key=$(post_key "$filepath")
-        records=("$CACHE"/*/"$key".post.typ)
-        if (( ${#records[@]} != 1 )); then
+        status=$(status_from_path "$filepath") || return 0
+        record="$CACHE/$status/$key.post.typ"
+        if [[ ! -f "$record" ]]; then
             return 0
         fi
-        record=${records[0]}
         [[ ! -f "${record%.post.typ}.document.typ" || "$filepath" -nt "$record" ]]
     }
 
@@ -296,10 +308,7 @@ _generate_blog_idx changed="":
         rm -f "$CACHE/.complete"
 
         mapfile -d '' filepaths < <(
-            find . -type f -name '*.typ' \
-                -not -path './.cache/*' \
-                -not -name 'main.typ' \
-                -not -name 'index.typ' \
+            find ./published ./drafts -type f -name '*.typ' \
                 -not -name '_*.typ' \
                 -print0 | sort -z
         )
@@ -323,7 +332,7 @@ _generate_blog_idx changed="":
         done
 
         if (( ${#stale[@]} > 0 )); then
-            export -f parse_item cache_post
+            export -f status_from_path parse_item cache_post
             export CACHE TYPST_ROOT
             printf '%s\0' "${stale[@]}" |
                 xargs -0 -r -n 1 -P "$metadata_jobs" \

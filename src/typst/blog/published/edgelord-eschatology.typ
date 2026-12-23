@@ -1,4 +1,4 @@
-#import "_template.typ": *
+#import "../_template.typ": *
 #show: post.with(
   title: "counteracting edgelord eschatology",
   description: "Against the very real cult of AI apocalypse.",
