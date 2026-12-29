@@ -7,7 +7,7 @@
 )
 
 This is a concept I discovered while writing about
-#link("/blog/can-ai-be-used-in-good-faith")[ethics.]
+#link("https://www.patreon.com/cubething/posts/introduction-179176800")[ethics.]
 
 
 - Definition of the ineffible

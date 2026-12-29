@@ -25,6 +25,10 @@ I also like to read and write. I am ecclesiastically compelled to call this the
 aesthetics, phenomenology, media theory, critical theory, logic, semantics, and
 semiotics.
 
+You can find me on #link("https://bsky.app/profile/cubething.dev")[bsky,]
+#link("https://substack.com/@cubething")[substack,] and
+#link("https://www.patreon.com/cw/cubething")[Patreon.] YouTube coming soon.
+
 == recent posts
 #html.elem("nav", attrs: (class: "recent-posts"))[
   #for post in sorted_posts().slice(0, 3) {
