@@ -254,6 +254,19 @@ hintonEvaluatingReasoningNatural2022:
   author:
     - Hinton, Martin
     - Wagemans, Jean H. M.
+labFutureWorthBuilding:
+  type: web
+  title: The {Future} {Worth} {Building} {Is} {Human}
+  language: en
+  url:
+    value: https://thinkingmachines.ai/blog/the-future-worth-building-is-human/
+    date: 2026-12-29
+  parent:
+    type: web
+    title: Thinking Machines Lab
+  date: 2026-12-29
+  author:
+    - Lab, Thinking Machines
 metrBriefIndependentInvestigation2026:
   type: misc
   title: Brief independent investigation of agents' behavior, reasoning and collavoration in the OpenAI / HuggingFace hacking incident

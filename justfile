@@ -79,12 +79,12 @@ _sync_static:
     rsync --ignore-missing-args -r ./src/public/{.*,*} ./out/
 
 _compile_main:
-    echo "main.typ"
     typst c ./src/typst/main.typ ./out/ --format=bundle
 
 _compile_blog:
-    echo "blog/main.typ"
-    typst c ./src/typst/blog/main.typ ./out/blog --format=bundle
+    typst c ./src/typst/blog/main.typ ./out/blog/ --format=bundle
+    mv ./out/blog/published/* ./out/blog
+    rm -rf ./out/blog/published
 
 dev:
     just check_deps bun
