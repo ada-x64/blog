@@ -10,5 +10,8 @@
 		"benchmark": "bun run scripts/benchmark.mts",
 		"dev": "bun run vite",
 		"tmtheme": "bun run scripts/zed-to-tmtheme.mts"
+	},
+	"dependencies": {
+		"@vercel/og": "^1.4.0"
 	}
 }

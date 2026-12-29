@@ -5,6 +5,7 @@ import { promises as fs } from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import { generateBlogIndex } from "./generate-blog-idx.mts";
+import { generateOgImages } from "./generate-og-images.mts";
 import { OUT_BLOG, OUT_DIR, PUBLIC_DIR, SRC_BLOG, SRC_TYPST } from "./paths";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -31,7 +32,11 @@ async function main(): Promise<void> {
 	console.log("→ Generating blog index...");
 	await generateBlogIndex();
 
-	// 4. Compile main.typ and blog/main.typ in parallel
+	// 4. Generate OpenGraph images (respects SHOW_DRAFTS)
+	console.log("→ Generating OpenGraph images...");
+	await import("./generate-og-images.mts").then(m => m.generateOgImages());
+
+	// 5. Compile main.typ and blog/main.typ in parallel
 	console.log("→ Compiling typst bundles...");
 	const compileMain = new Promise<void>((resolve, reject) => {
 		try {

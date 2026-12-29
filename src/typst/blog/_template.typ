@@ -67,6 +67,7 @@
   aliases: none,
   draft: false,
   cover: none,
+  hero: none,
   content,
 ) = {
   set raw(theme: "../assets/madoromi-natsu-yoru.tmTheme")
@@ -86,6 +87,7 @@
     aliases: aliases,
     draft: draft,
     cover: cover,
+    hero: hero,
   ))
   conf(footer: footer(footer_nav: post_navigation(title)))[
     #html.elem("article")[

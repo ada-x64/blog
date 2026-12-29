@@ -56,6 +56,19 @@ beauvoirEthicsAmbiguity2018:
     - Beauvoir, Simone de
   translator:
     - Frechtman, Bernard
+brendankeoghAIHistory2026:
+  type: article
+  title: AI is history
+  language: en
+  url:
+    value: https://brkeogh.com/2026/11/11/ai-is-history/
+    date: 2026-12-29
+  parent:
+    type: blog
+    title: Brendan Keogh
+  date: 2026-11-11
+  author:
+    - brendankeogh
 chalmersExtendedMind:
   type: web
   title: The Extended Mind
@@ -148,6 +161,16 @@ engelsSocialismUtopianScientific1978:
   collaborator:
     - Marx, Karl
     - Engels, Friedrich
+GenerativeAIUsage:
+  type: article
+  title: On Generative AI Usage in the Games Industry
+  language: en-GB
+  url:
+    value: https://www.gameworkers.co.uk/ai-manifesto/
+    date: 2026-12-29
+  parent:
+    type: blog
+    title: IWGB Game Workers
 goldman-wetzlerPretrainingDataCan2026:
   type: web
   title: Pretraining {Data} {Can} {Play} a {Large} {Role} in {Misalignment}
@@ -191,6 +214,14 @@ hanDisciplinarySociety2015:
     isbn: 978-0-8047-9509-8
   author:
     - Han, Byung-Chul
+HarmonyCorpsepit2026:
+  type: web
+  title: harmony corpsepit
+  language: en
+  url:
+    value: http://harmonyzone.org/posts/worse not kidding/
+    date: 2026-12-29
+  date: 2026-12-19
 hbomberguyAdobeMust2026:
   type: video
   title: Adobe Must Die.

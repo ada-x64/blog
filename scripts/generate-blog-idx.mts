@@ -29,6 +29,7 @@ interface PostData {
 	description: string;
 	date: string;
 	draft: boolean;
+	hero: string;
 	filePath: string;
 }
 
@@ -39,6 +40,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 	const descMatch = content.match(/description:\s*"([^"]*)"/);
 	const dateMatch = content.match(/date:\s*datetime\(\s*([\s\S]*?)\s*\)/m);
 	const draftMatch = content.match(/draft:\s*(true|false)/);
+	const heroMatch = content.match(/hero:\s*"([^"]*)"/);
 
 	const title = titleMatch ? titleMatch[1] : "";
 	const description = descMatch ? descMatch[1] : "";
@@ -48,6 +50,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 			? dateStr
 			: `datetime(${dateStr})`;
 	const draft = draftMatch ? draftMatch[1] === "true" : false;
+	const hero = heroMatch ? heroMatch[1] : "";
 
 	return {
 		slug: path.basename(filePath, ".typ"),
@@ -55,6 +58,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 		description,
 		date,
 		draft,
+		hero,
 		filePath,
 	};
 }
@@ -95,6 +99,7 @@ export async function generateBlogIndex(): Promise<void> {
             title: ${JSON.stringify(post.title)},
             description: ${JSON.stringify(post.description)},
             date: ${post.date},
+            hero: ${JSON.stringify(post.hero)},
             atproto_id: none,
             draft: false
         ),`;
@@ -130,6 +135,7 @@ export async function generateBlogIndex(): Promise<void> {
             title: ${JSON.stringify(post.title)},
             description: ${JSON.stringify(post.description)},
             date: ${post.date},
+            hero: ${JSON.stringify(post.hero)},
             atproto_id: none,
             draft: true
         ),`;
