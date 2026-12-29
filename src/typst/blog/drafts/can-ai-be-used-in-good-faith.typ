@@ -3,7 +3,7 @@
   title: "Can AI Be Used in Good Faith?",
   tags: (),
   date: datetime(year: 2026, month: 12, day: 23),
-  description: "An analysis of my own behavior and how it reflects the current cultural moment."
+  description: "An analysis of my own behavior and how it reflects the current cultural moment.",
 )
 
 = Introduction

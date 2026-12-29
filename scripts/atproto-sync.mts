@@ -215,10 +215,7 @@ function upsertAtprotoInCache(text: string, uri: string): string {
 	if (/^\s*atproto_id:\s*.+?,\s*$/m.test(text)) {
 		return text.replace(/^\s*atproto_id:\s*.+?,\s*$/m, line);
 	}
-	return text.replace(
-		/^(\s*)date:\s*(.+?),\s*$/m,
-		`$&\n${line}`,
-	);
+	return text.replace(/^(\s*)date:\s*(.+?),\s*$/m, `$&\n${line}`);
 }
 
 async function createPost(entry: Entry, session: Session): Promise<string> {
