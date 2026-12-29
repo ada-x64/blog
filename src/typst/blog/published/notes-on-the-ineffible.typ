@@ -1,9 +1,9 @@
 #import "../_template.typ": *
 #show: post.with(
-  title: "Notes on the ineffible",
+  title: "Notes on Quantification and the Ineffible",
   tags: (),
-  draft: false,
   date: datetime(year: 2026, month: 12, day: 23),
+  description: "Exploring the boundaries of rationality through a linguistic definition of quantification and its dual, the ineffible."
 )
 
 This is a concept I discovered while writing about

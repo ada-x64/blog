@@ -66,6 +66,51 @@ chalmersExtendedMind:
   author:
     - Chalmers, David J.
     - Clark, Andy
+chenStaticModelsEvolving2026:
+  type: report
+  title: 'Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages'
+  url:
+    value: http://arxiv.org/abs/2603.12658
+    date: 2026-12-20
+  parent:
+    title: arXiv.org
+  date: 2026-08-09
+  serial-number:
+    doi: 10.48550/arXiv.2603.12658
+  author:
+    - Chen, Hongyang
+    - Sun, Zhongwu
+    - Ye, Hongfei
+    - Li, Kunchi
+    - Lin, Xuemin
+cjthexMaliciousInternetDesign2026:
+  type: video
+  title: Malicious Internet Design
+  url:
+    value: https://www.youtube.com/watch?v=QtuFPTpiIxA
+    date: 2026-12-24
+  date: 2026-12-03
+  author:
+    - CJ The X
+coeckelberghArtificialIntelligenceResponsibility2020:
+  type: article
+  title: Artificial {Intelligence}, {Responsibility} {Attribution}, and a {Relational} {Justification} of {Explainability}
+  language: en
+  volume: 26
+  issue: 4
+  page-range: 2051-2068
+  url:
+    value: http://link.springer.com/10.1007/s11948-019-00146-8
+    date: 2026-12-22
+  parent:
+    type: periodical
+    title: Science and Engineering Ethics
+  date: 2020-08
+  serial-number:
+    doi: 10.1007/s11948-019-00146-8
+    issn: 1353-3452, 1471-5546
+  author:
+    - Coeckelbergh, Mark
 engelsSocialismUtopianScientific1978:
   type: chapter
   title: 'Socialism: Utopian and Scientific'
@@ -103,6 +148,17 @@ goldman-wetzlerPretrainingDataCan2026:
     - Rathi, Neil
     - Conmy, Arthur
     - Panickssery, Nina
+gunkelMachineQuestionCritical2012:
+  type: book
+  title: 'The machine question: critical perspectives on AI, robots, and ethics'
+  publisher:
+    name: MIT Press
+    location: Cambridge, Mass
+  date: 2012
+  serial-number:
+    isbn: 978-0-262-01743-5
+  author:
+    - Gunkel, David J.
 hanDisciplinarySociety2015:
   type: chapter
   title: Beyond Disciplinary Society
@@ -117,6 +173,15 @@ hanDisciplinarySociety2015:
     isbn: 978-0-8047-9509-8
   author:
     - Han, Byung-Chul
+hbomberguyAdobeMust2026:
+  type: video
+  title: Adobe Must Die.
+  url:
+    value: https://www.youtube.com/watch?v=5Xhs11FMI0w
+    date: 2026-12-24
+  date: 2026-12-19
+  author:
+    - hbomberguy
 heideggerBeingTime2008:
   type: book
   title: Being and time
@@ -187,15 +252,6 @@ nietzscheGoodEvil2026:
     - Zimmern, Helen
 phoenixmandalaNoeticTheoryPart2026:
   type: video
-  title: 'The Noetic Theory, Part I: Intelligible Beauty and Seeking to Understand - 2026-27 (1)'
-  url:
-    value: https://www.youtube.com/watch?v=0h87YF7bgcY
-    date: 2026-12-17
-  date: 2026-11-16
-  author:
-    - Phoenix Mandala
-phoenixmandalaNoeticTheoryPart2026a:
-  type: video
   title: 'The Noetic Theory, Part II: Aesthetic Discovery, Exploration and Conceptual Mapping - 2026-27 (2)'
   url:
     value: https://www.youtube.com/watch?v=ZEQ5T69qDIg
@@ -203,6 +259,23 @@ phoenixmandalaNoeticTheoryPart2026a:
   date: 2026-11-16
   author:
     - Phoenix Mandala
+phoenixmandalaNoeticTheoryPart2026a:
+  type: video
+  title: 'The Noetic Theory, Part I: Intelligible Beauty and Seeking to Understand - 2026-27 (1)'
+  url:
+    value: https://www.youtube.com/watch?v=0h87YF7bgcY
+    date: 2026-12-17
+  date: 2026-11-16
+  author:
+    - Phoenix Mandala
+RealityCannotBe:
+  type: web
+  title: Reality cannot be turned into mathematics | Barry Smith, Jobst Landgrebe » IAI TV
+  language: en-GB
+  url:
+    value: https://iai.tv/articles/reality-cannot-be-turned-into-mathematics-auid-3529
+    date: 2026-12-25
+  date: 2026-12-25
 schellekensThinkingAestheticNoetic2024:
   type: article
   title: 'Thinking the {Aesthetic}: Towards a {Noetic} {Conception} of {Aesthetic} {Experience} {The} 2023 {Richard} {Wollheim} {Memorial} {Lecture}'
@@ -222,3 +295,14 @@ schellekensThinkingAestheticNoetic2024:
     issn: 0021-8529
   author:
     - Schellekens, Elisabeth
+SonnetAnotherMachine2026:
+  type: web
+  title: A Sonnet for Another Machine
+  language: en-US
+  url:
+    value: https://openai.com/index/surprising-agent-behavior-in-eim1/
+    date: 2026-12-24
+  parent:
+    type: web
+    title: OpenAI
+  date: 2026-12-17

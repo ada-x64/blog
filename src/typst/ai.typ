@@ -48,7 +48,7 @@ At present, *generation of the following things in any capacity is strictly off
 the table:*
 
 - Visuals, including static images and video
-- Audio, excluding text-to-speech for personal use
+- Audio, excluding speech-text conversions for personal use
 - Public-facing prose, including documentation and blog posts#footnote[Snippets
     from LLMs may be reproduced there when relevant]
 

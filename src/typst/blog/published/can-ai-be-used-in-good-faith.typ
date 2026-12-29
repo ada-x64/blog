@@ -2,8 +2,8 @@
 #show: post.with(
   title: "Can AI Be Used in Good Faith?",
   tags: (),
-  draft: true,
-  date: datetime(year: 2026, month: 12, day: 23), // TODO: UPDATE ME
+  date: datetime(year: 2026, month: 12, day: 23),
+  description: "An analysis of my own behavior and how it reflects the current cultural moment."
 )
 
 = Introduction
@@ -255,6 +255,9 @@ stick with it for this long. But with recent return-to-office mentalities and
 the utter displacement of my style of work with AI-skilled contractors, it
 should go without saying that the past few years have been _extremely
 trepidatious._
+
+*If you want to support my work, please consider giving me a tip on
+#link("https://ko-fi.com/cubething")[ko-fi.]*
 
 Up to this point I have managed to avoid spending a substantial amount of time
 in the company of bigots, largely by staying at home. I'm no longer afforded
