@@ -55,6 +55,3 @@ format:
     bunx biome format --write ./src ./scripts
     bunx biome lint --write ./src ./scripts
     typstyle --inplace ./src/typst
-
-_generate_blog_idx changed="":
-    bun ./scripts/generate-blog-idx.ts

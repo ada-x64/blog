@@ -4,14 +4,8 @@ import { execSync } from "node:child_process";
 import { promises as fs } from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
-import { generateBlogIndex } from "./generate-blog-idx.mjs";
-import {
-	OUT_BLOG,
-	OUT_DIR,
-	PUBLIC_DIR,
-	SRC_BLOG,
-	SRC_TYPST,
-} from "./paths";
+import { generateBlogIndex } from "./generate-blog-idx.mts";
+import { OUT_BLOG, OUT_DIR, PUBLIC_DIR, SRC_BLOG, SRC_TYPST } from "./paths";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -36,7 +30,6 @@ async function main(): Promise<void> {
 	// 3. Generate blog index
 	console.log("→ Generating blog index...");
 	await generateBlogIndex();
-	// run("bun ./scripts/generate-blog-idx.ts");
 
 	// 4. Compile main.typ and blog/main.typ in parallel
 	console.log("→ Compiling typst bundles...");

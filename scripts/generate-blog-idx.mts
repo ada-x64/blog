@@ -106,9 +106,10 @@ export async function generateBlogIndex(): Promise<void> {
 		postFragments.push(postFragment);
 	}
 
-	for (const filePath of draftPaths) {
-		const post = await parsePost(filePath);
-		const docFragment = `#document(
+	if (process.env.SHOW_DRAFTS === "true") {
+		for (const filePath of draftPaths) {
+			const post = await parsePost(filePath);
+			const docFragment = `#document(
     "./${post.slug}.html",
     title: ${JSON.stringify(post.title)},
     description: ${JSON.stringify(post.description)},
@@ -117,14 +118,14 @@ export async function generateBlogIndex(): Promise<void> {
 )[
     #include("${path.relative(srcBlog, filePath)}")
 ]`;
-		await fs.writeFile(
-			path.join(CACHE_DRAFTS, `${post.slug}.document.typ`),
-			docFragment,
-			"utf8",
-		);
-		documentFragments.push(docFragment);
+			await fs.writeFile(
+				path.join(CACHE_DRAFTS, `${post.slug}.document.typ`),
+				docFragment,
+				"utf8",
+			);
+			documentFragments.push(docFragment);
 
-		const postFragment = `(
+			const postFragment = `(
             path: "./${post.slug}.html",
             title: ${JSON.stringify(post.title)},
             description: ${JSON.stringify(post.description)},
@@ -132,12 +133,13 @@ export async function generateBlogIndex(): Promise<void> {
             atproto_id: none,
             draft: true
         ),`;
-		await fs.writeFile(
-			path.join(CACHE_DRAFTS, `${post.slug}.post.typ`),
-			postFragment,
-			"utf8",
-		);
-		postFragments.push(postFragment);
+			await fs.writeFile(
+				path.join(CACHE_DRAFTS, `${post.slug}.post.typ`),
+				postFragment,
+				"utf8",
+			);
+			postFragments.push(postFragment);
+		}
 	}
 
 	const mainContent = HEADER + documentFragments.join("\n\n");
