@@ -17,3 +17,4 @@ export const MAIN_TYP = path.join(SRC_BLOG, "main.typ");
 export const POSTS_TYP = path.join(SRC_BLOG, "_posts.typ");
 export const INDEX_TYP = path.join(SRC_BLOG, "index.typ");
 export const PUBLIC_DIR = path.join(root, "src", "public");
+export const SITE_URL = "https://cubething.dev";

@@ -34,7 +34,7 @@ async function main(): Promise<void> {
 
 	// 4. Generate OpenGraph images (respects SHOW_DRAFTS)
 	console.log("→ Generating OpenGraph images...");
-	await import("./generate-og-images.mts").then(m => m.generateOgImages());
+	await import("./generate-og-images.mts").then((m) => m.generateOgImages());
 
 	// 5. Compile main.typ and blog/main.typ in parallel
 	console.log("→ Compiling typst bundles...");

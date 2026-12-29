@@ -108,8 +108,7 @@ function buildSvg(title: string, description: string, hasHero = false): string {
 	const titleLines = wrap(title, OG.titleMaxChars, OG.titleMaxLines);
 	const descLines = wrap(description, OG.descMaxChars, OG.descMaxLines);
 
-	const titleY =
-		280 - (titleLines.length - 1) * (OG.titleLineHeight / 2);
+	const titleY = 280 - (titleLines.length - 1) * (OG.titleLineHeight / 2);
 	const titleSpans = titleLines
 		.map(
 			(line, i) =>

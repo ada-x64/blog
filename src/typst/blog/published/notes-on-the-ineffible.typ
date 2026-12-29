@@ -4,7 +4,7 @@
   tags: (),
   date: datetime(year: 2026, month: 12, day: 23),
   description: "Exploring the boundaries of rationality through a linguistic definition of quantification and its dual, the ineffible.",
-  hero: "og/notes-on-quantity.png"
+  hero: "og/notes-on-quantity.png",
 )
 
 This is a concept I discovered while writing about

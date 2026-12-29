@@ -3,11 +3,14 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { SITE_URL } from "./paths";
 
 const HEAD_START = "<!-- injected-head:start -->";
 const HEAD_END = "<!-- injected-head:end -->";
 const DOC_START = "<!-- injected-standard-doc:start -->";
 const DOC_END = "<!-- injected-standard-doc:end -->";
+const OG_START = "<!-- injected-og:start -->";
+const OG_END = "<!-- injected-og:end -->";
 
 function escapeRegex(value: string): string {
 	return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -71,6 +74,36 @@ function slugFromOutFile(filePath: string, outDir: string): string | null {
 	return match[1];
 }
 
+function extractMeta(html: string, name: string): string {
+	const re = new RegExp(
+		`<meta\\s+name="${name}"\\s+content="([^"]*)"`,
+		"i",
+	);
+	return html.match(re)?.[1] ?? "";
+}
+
+function extractTitle(html: string): string {
+	return html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? "";
+}
+
+function buildOgTags(html: string, slug: string): string {
+	const title = extractTitle(html);
+	const description = extractMeta(html, "description");
+	const url = `${SITE_URL}/blog/${slug}.html`;
+	const image = `${SITE_URL}/blog/og/${slug}.png`;
+	return [
+		`<meta property="og:title" content="${title}">`,
+		`<meta property="og:description" content="${description}">`,
+		`<meta property="og:image" content="${image}">`,
+		`<meta property="og:url" content="${url}">`,
+		`<meta property="og:type" content="article">`,
+		`<meta name="twitter:card" content="summary_large_image">`,
+		`<meta name="twitter:title" content="${title}">`,
+		`<meta name="twitter:description" content="${description}">`,
+		`<meta name="twitter:image" content="${image}">`,
+	].join("\n");
+}
+
 async function listHtml(dir: string): Promise<string[]> {
 	const entries = await fs
 		.readdir(dir, { withFileTypes: true })
@@ -129,6 +162,11 @@ export async function injectHead(options?: {
 				? `<link rel="site.standard.document" href="${standardUri}">`
 				: "";
 			next = upsertHeadBlock(next, DOC_START, DOC_END, docLink);
+
+			if (slug) {
+				const ogTags = buildOgTags(next, slug);
+				next = upsertHeadBlock(next, OG_START, OG_END, ogTags);
+			}
 
 			if (next !== html) {
 				await fs.writeFile(file, next, "utf8");
