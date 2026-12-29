@@ -5,13 +5,13 @@ import { promises as fs } from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-	BLOG_PUBLISHED,
 	BLOG_DRAFTS,
-	CACHE_PUBLISHED,
+	BLOG_PUBLISHED,
 	CACHE_DRAFTS,
+	CACHE_PUBLISHED,
+	INDEX_TYP,
 	MAIN_TYP,
 	POSTS_TYP,
-	INDEX_TYP,
 } from "./paths";
 
 const HEADER = "// This file is auto-generated. Do not modify!\n\n";
@@ -42,8 +42,11 @@ async function parsePost(filePath: string): Promise<PostData> {
 
 	const title = titleMatch ? titleMatch[1] : "";
 	const description = descMatch ? descMatch[1] : "";
-	const dateStr = dateMatch ? dateMatch[1].trim() : 'year:1, month:1, day:1';
-	const date = dateStr.includes("{") && dateStr.includes("}") ? dateStr : `datetime(${dateStr})`;
+	const dateStr = dateMatch ? dateMatch[1].trim() : "year:1, month:1, day:1";
+	const date =
+		dateStr.includes("{") && dateStr.includes("}")
+			? dateStr
+			: `datetime(${dateStr})`;
 	const draft = draftMatch ? draftMatch[1] === "true" : false;
 
 	return {
