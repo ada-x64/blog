@@ -83,8 +83,6 @@ _compile_main:
 
 _compile_blog:
     typst c ./src/typst/blog/main.typ ./out/blog/ --format=bundle
-    mv ./out/blog/published/* ./out/blog
-    rm -rf ./out/blog/published
 
 dev:
     just check_deps bun
@@ -128,9 +126,12 @@ format:
     bunx biome lint --write ./src ./scripts
     typstyle --inplace ./src/typst
 
+_generate_blog_idx changed="":
+    bun ./scripts/generate-blog-idx.mts
+
 # With no argument, refresh missing or stale metadata records. Passing a
 # changed post path always evaluates and replaces that post's record.
-_generate_blog_idx changed="":
+_OLD_generate_blog_idx changed="":
     #!/usr/bin/env bash
     set -Eeuo pipefail
     shopt -s nullglob
