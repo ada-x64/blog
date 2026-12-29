@@ -1,4 +1,5 @@
 // via openrouter/free
+// + touchups
 
 import { promises as fs } from "node:fs";
 import * as path from "node:path";
@@ -55,7 +56,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 	};
 }
 
-async function main(): Promise<void> {
+export async function generateBlogIndex(): Promise<void> {
 	const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 	const srcBlog = path.join(root, "src", "typst", "blog");
 
@@ -159,7 +160,6 @@ async function main(): Promise<void> {
 	);
 }
 
-main().catch((e) => {
-	console.error("❌ Error generating blog index:", e);
-	process.exit(1);
-});
+if (import.meta.main) {
+	await generateBlogIndex();
+}
