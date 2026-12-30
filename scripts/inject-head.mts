@@ -3,7 +3,7 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { SITE_URL } from "./paths";
+import { SITE_URL } from "./paths.mts";
 
 const HEAD_START = "<!-- injected-head:start -->";
 const HEAD_END = "<!-- injected-head:end -->";
@@ -75,10 +75,7 @@ function slugFromOutFile(filePath: string, outDir: string): string | null {
 }
 
 function extractMeta(html: string, name: string): string {
-	const re = new RegExp(
-		`<meta\\s+name="${name}"\\s+content="([^"]*)"`,
-		"i",
-	);
+	const re = new RegExp(`<meta\\s+name="${name}"\\s+content="([^"]*)"`, "i");
 	return html.match(re)?.[1] ?? "";
 }
 

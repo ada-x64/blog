@@ -93,7 +93,7 @@ const blogPost = "src/typst/blog/general-introduction.typ";
 
 async function incrementalBlogPost(): Promise<void> {
 	await run({
-		...command("just", "_generate_blog_idx", blogPost),
+		...command("bun", "run", "./scripts/generate-blog-idx.mts", blogPost),
 		env: { SHOW_DRAFTS: "true" },
 	});
 	await run(

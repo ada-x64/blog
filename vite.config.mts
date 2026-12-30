@@ -1,14 +1,14 @@
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, rmSync } from "node:fs";
 import { readFile } from "node:fs/promises";
-import { dirname, relative, resolve, sep } from "node:path";
+import path, { dirname, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin, type ViteDevServer } from "vite";
 import { injectHead } from "./scripts/inject-head.mts";
+import { OUT_BLOG, OUT_DIR, SRC_BLOG, SRC_TYPST } from "./scripts/paths.mts";
 
 const projectRoot = dirname(fileURLToPath(import.meta.url));
 const sourceRoot = resolve(projectRoot, "src");
-const resumeRoot = resolve(projectRoot, "resume");
 const blogRoot = "src/typst/blog/";
 const postsIndex = resolve(projectRoot, blogRoot, "_posts.typ");
 const fullBuild = Symbol("full-build");
@@ -66,10 +66,6 @@ function isInlinedStylesheet(file: string): boolean {
 	return file.startsWith("src/public/") && file.endsWith(".css");
 }
 
-function isResumeSource(file: string): boolean {
-	return file.startsWith("resume/resume/");
-}
-
 function isMainBundleSource(file: string): boolean {
 	return [
 		"src/typst/main.typ",
@@ -113,20 +109,35 @@ async function syncStaticAssets(): Promise<void> {
 }
 
 async function compileMainBundle(): Promise<void> {
-	await run("just", ["_compile_main"]);
+	await run(
+		"typst",
+		["c", path.join(SRC_TYPST, "main.typ"), OUT_DIR, "--format=bundle"],
+		{
+			env: {
+				TYPST_FEATURES: "bundle,html",
+				TYPST_ROOT: "./src/typst",
+			},
+		},
+	);
 }
 
 async function compileBlogBundle(): Promise<void> {
-	await run("just", ["_compile_blog"]);
+	await run(
+		"typst",
+		["c", path.join(SRC_BLOG, "main.typ"), OUT_BLOG, "--format=bundle"],
+		{
+			env: {
+				TYPST_FEATURES: "bundle,html",
+				TYPST_ROOT: "./src/typst",
+			},
+		},
+	);
 }
 
-async function compileResume(): Promise<void> {
-	await run("just", ["build-resume"]);
-}
-
-async function updateBlogMetadata(file?: string): Promise<void> {
-	const args = file ? ["_generate_blog_idx", file] : ["_generate_blog_idx"];
-	await run("just", args, { env: { SHOW_DRAFTS: "true" } });
+async function updateBlogMetadata(): Promise<void> {
+	await run("bun", ["./scripts/generate-blog-idx.mts"], {
+		env: { SHOW_DRAFTS: "true" },
+	});
 }
 
 async function compileBlogPost(file: string): Promise<void> {
@@ -158,7 +169,6 @@ async function buildChanges(changes: Change[]): Promise<boolean> {
 	);
 	const isKnownSource = (file: string) =>
 		isStaticAsset(file) ||
-		isResumeSource(file) ||
 		isMainBundleSource(file) ||
 		isRootTemplate(file) ||
 		isBlogTemplate(file) ||
@@ -189,15 +199,7 @@ async function buildChanges(changes: Change[]): Promise<boolean> {
 
 	if (posts.length > 0 || blogTemplateChanged) {
 		const before = await readFile(postsIndex, "utf8").catch(() => "");
-		if (blogTemplateChanged) {
-			// The blog template defines post metadata, so let the cache invalidate
-			// and refresh every post when that template changes.
-			await updateBlogMetadata();
-		} else {
-			for (const post of posts) {
-				await updateBlogMetadata(post);
-			}
-		}
+		await updateBlogMetadata();
 		const after = await readFile(postsIndex, "utf8").catch(() => "");
 		metadataChanged = before !== after;
 	}
@@ -211,7 +213,6 @@ async function buildChanges(changes: Change[]): Promise<boolean> {
 	const tasks: Promise<void>[] = [];
 
 	if (files.some(isStaticAsset)) tasks.push(syncStaticAssets());
-	if (files.some(isResumeSource)) tasks.push(compileResume());
 	if (rebuildMain) tasks.push(compileMainBundle());
 	if (rebuildAllBlogPosts) tasks.push(compileBlogBundle());
 
@@ -297,18 +298,14 @@ function typstDevelopmentPlugin(): Plugin {
 		apply: "serve",
 		configureServer(viteServer) {
 			server = viteServer;
-			server.watcher.add([sourceRoot, resumeRoot]);
+			server.watcher.add([sourceRoot]);
 
 			const sourceChanged = (absolutePath: string) => {
 				const file = projectPath(absolutePath);
 				// This watcher also receives changes under Vite's out/ root. Only
 				// source changes should schedule builds; otherwise each generated file
 				// starts another build and creates an infinite loop.
-				if (
-					(!file.startsWith("src/") && !file.startsWith("resume/")) ||
-					isGeneratedSource(file)
-				)
-					return;
+				if (!file.startsWith("src/") || isGeneratedSource(file)) return;
 				enqueue(file);
 			};
 
