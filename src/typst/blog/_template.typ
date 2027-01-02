@@ -1,5 +1,6 @@
 #import "../_template.typ": conf, footer
 #import "_posts.typ": posts
+#import "@preview/merman:0.7.0": show-mermaid-blocks, mermaid
 
 #let definition(math, ..rest) = [
   #figure(
@@ -71,6 +72,9 @@
   content,
 ) = {
   set raw(theme: "../assets/madoromi-natsu-yoru.tmTheme")
+  show raw.where(lang: "mermaid"): show-mermaid-blocks(
+    document-context: true,
+  )
   set document(
     title: title,
     author: "Phoenix Ada Rose Mandala",
@@ -262,5 +266,3 @@
     #content
   ]
 }
-
-#import "@preview/merman:0.3.0": mermaid

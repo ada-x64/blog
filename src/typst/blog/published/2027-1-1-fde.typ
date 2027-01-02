@@ -9,10 +9,10 @@
 
 Palantir, who made this term up, defined the forward-deployed engineer as follows:
 #quote(block: true, attribution: link("https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87")[Palantir Blog])[
-  You can think of a Dev’s focus as “one capability, many customers,” while a [FDE]’s focus is “one customer, many capabilities.”
+  You can think of a Dev’s focus as “one capability, many customers,” while [an FDE]’s focus is “one customer, many capabilities.”
 ]
 Traditionally, software development solves a class of issues with a single
-solution. A FDE solves an array of issues with a single class of solutions. The
+solution. An FDE solves an array of issues with a single class of solutions. The
 dev's work takes many issues and funnels them into one solution using one
 method. The FDE's work takes many issues and provides many solutions using a
 single method. In this way, the traditional software developer is highly limited
@@ -97,38 +97,34 @@ interpretation -- what should a decent threshold for acceptance be? Which metric
 should we decide on, and how strongly should we fit to them? This is where human
 judgment is still essential.
 
-  #mermaid("
-  flowchart TD
-      IN[/\"Downloaded documents\"/] --> Q[\"Watched folder (simple queue)\"]
-      Q --> T{\"Heuristic triage\"}
+#figure(caption: "Illustration of my library ingestion system.")[
+  #html.div(class: "mermaid")[
+    #mermaid("
+    flowchart TD
+        IN[/\"Downloaded documents\"/] --> Q[\"Watched folder (simple queue)\"]
+        Q --> T{\"Heuristic triage\"}
 
-      T -->|article| AID[\"Scrape DOI and other identifiers\"]
-      AID --> Z[(\"Zotero\")]
-      Z --> CIT[\"Auto-generated citations\"]
+        T --> ID[\"Scrape identifiers\"]
+        T --> CC[(\"Calibre\")]
 
-      T -->|book| BID[\"Scrape identifiers\"]
-      BID --> Z
-      T -->|book| BIS[\"Reasoning agent -- 3 BISAC candidates\"]
-      BIS --> Z
+        ID --> Z[(\"Zotero\")]
+        Z --> CIT[\"Auto-generated citations\"]
 
-      T -->|book| P{\"PDF needing conversion?\"}
-      P -->|yes| OCR[\"Local OCR model\"]
-      OCR --> CHK[\"Remote model checks coherence\"]
-      CHK --> EPUB[\"EPUB conversion via prompt + scripts\"]
-      EPUB --> IMP[\"Imposition via prompt + scripts\"]
-      IMP --> BIND([\"Print and bind\"])
+        ID -->|book| BIS[\"Reasoning agent -- 3 BISAC candidates\"]
+        BIS --> Z
 
-      classDef io fill:#111827,stroke:#f9fafb,stroke-width:2px,color:#ffffff
-      classDef code fill:#1e3a8a,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
-      classDef llm fill:#581c87,stroke:#e9d5ff,stroke-width:2px,color:#ffffff
-      classDef dec fill:#fde047,stroke:#713f12,stroke-width:2px,color:#000000
-      classDef store fill:#14532d,stroke:#bbf7d0,stroke-width:2px,color:#ffffff
-      class IN,BIND io
-      class Q,AID,BID,CIT,EPUB,IMP code
-      class BIS,OCR,CHK llm
-      class T,P dec
-      class Z store
-    ")
+        ID -->|book| P{\"PDF needing conversion?\"}
+        P -->|yes| OCR[\"Local OCR model\"]
+        OCR --> CHK[\"Remote model checks coherence\"]
+        CHK --> EPUB[\"EPUB conversion via prompt + scripts\"]
+        EPUB --> IMP[\"Imposition via prompt + scripts\"]
+        IMP --> BIND([\"Print and bind\"])
+      ",
+      theme: "studio",
+      appearance: "dark",
+    )
+  ]
+]
 
 I have a few forward-deployed systems running on my homelab, many of which are
 used to classify and sort media from ingestion points. One is a classifier and
@@ -147,7 +143,7 @@ I distilled a prompt which got me satisfactory results. Additionally, the books
 are converted from PDF to ebook, if applicable. This is a more intensive process
 which typically requires a higher-powered reasoning model, a distilled prompt,
 and some associated scripts. The book is first run through a local OCR model,
-then the results are manually checked by a remote inference model for coherence.
+then the results are reviewed by a remote inference model for coherence.
 Further, I am in the habit of printing and binding my books, so I have a
 formatting system set up to convert the generated epubs into a US half-letter,
 7-sheet-per-saddle-imposed PDF with the original page numbers listed in the
@@ -168,7 +164,7 @@ themselves. And while this is a recursive problem, at least the first layer
 Simon Willison, as of EOY 2026,
 #link("https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models")[splits
 LLMs into three major classes,] each of which is a subset of the next. These are
-agentic-class, goal-class, and imagination class models. Agentic class models
+agent-class, goal-class, and imagination class models. Agentic class models
 are sophisticated enough that they are able to run tools in a loop without much
 if any assistance. These emerged toward the end of 2025 and beginning of 2026.
 Goal-class models are sophisticated enough to be given a goal, and to then
@@ -217,7 +213,7 @@ that is a foundational paradigm shift. Will the FDE itself be automated out of
 existence? That's a possibility. When you use Claude, Codex, or Gemini, these
 companies are explicitly training on your prompts, and using this information
 to improve the models. And even if they weren't doing this, internal development
-at frontier labs is being lead by FDEs -- the agents are training themselves.
+at frontier labs is being lead by automation -- the agents are training themselves.
 We're at the threshold of recursive self-improvement. While I find the political
 reading of the #link("https://ai-2027.com/")[AI 2027 projection] to be dubious,
 the psychological toll and overall playbook of the software engineer in the face
@@ -226,5 +222,4 @@ of AI development seems like an accurate read.
 I don't know where we go from here. 2026 was crazy. Undoubtedly, 2027 will be
 even crazier.
 
-_AI disclosure: This post was fact-checked and critiqued by Claude Sonnet 5.6
-via the web._
+_AI disclosure: This post was reviewed by Claude Sonnet 5.6 via the web._
