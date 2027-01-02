@@ -2,7 +2,6 @@
 #show: post.with(
   title: "qterm (2)",
   tags: (),
-  draft: true,
 )
 
 \(This is a re-write of #link("/blog/draft-q-term.html")[draft - q\_term] since the design has shifted quite a bit.)

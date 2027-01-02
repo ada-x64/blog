@@ -5,8 +5,9 @@
   date: datetime(year: 2026, month: 1, day: 27),
   tags: ("videos", "philosophy", "links"),
   aliases: none,
-  draft: false,
+
   cover: none,
+  slug: "the-future-is-an-empty-room",
 )
 
 #youtube("https://www.youtube.com/embed/F0K2DnI1TDk")

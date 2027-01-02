@@ -5,8 +5,9 @@
   date: datetime(year: 2026, month: 11, day: 2),
   tags: ("ai", "quell", "d3r"),
   aliases: none,
-  draft: false,
+
   cover: none,
+  slug: "agent-learning-through-governance",
 )
 
 == Cheap Code, Costly Judgment

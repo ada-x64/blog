@@ -247,6 +247,25 @@ heideggerQuestionConcerningTechnology2008:
     - Heidegger, Martin
   editor:
     - Krell, David Farrell
+humphreyPhenomenalConsciousnessIts:
+  type: article
+  title: 'Phenomenal consciousness: its scope and limits'
+  volume: 380
+  issue: 1939
+  page-range: 20240306
+  url:
+    value: https://pmc.ncbi.nlm.nih.gov/articles/PMC12612697/
+    date: 2026-12-30
+  parent:
+    type: periodical
+    title: 'Philosophical Transactions of the Royal Society B: Biological Sciences'
+  serial-number:
+    doi: 10.1098/rstb.2024.0306
+    issn: 0962-8436
+    pmid: '41229286'
+    pmcid: PMC12612697
+  author:
+    - Humphrey, Nicholas
 labFutureWorthBuilding:
   type: web
   title: The {Future} {Worth} {Building} {Is} {Human}
@@ -312,6 +331,27 @@ phoenixmandalaNoeticTheoryPart2026a:
   date: 2026-11-16
   author:
     - Phoenix Mandala
+purvesAutonomousMachinesMoral2015:
+  type: article
+  title: Autonomous {Machines}, {Moral} {Judgment}, and {Acting} for the {Right} {Reasons}
+  language: en
+  volume: 18
+  issue: 4
+  page-range: 851-872
+  url:
+    value: https://doi.org/10.1007/s10677-015-9563-y
+    date: 2026-12-30
+  parent:
+    type: periodical
+    title: Ethical Theory and Moral Practice
+  date: 2015-08-01
+  serial-number:
+    doi: 10.1007/s10677-015-9563-y
+    issn: 1572-8447
+  author:
+    - Purves, Duncan
+    - Jenkins, Ryan
+    - Strawser, Bradley J.
 RealityCannotBe:
   type: web
   title: Reality cannot be turned into mathematics | Barry Smith, Jobst Landgrebe » IAI TV
@@ -339,6 +379,25 @@ schellekensThinkingAestheticNoetic2024:
     issn: 0021-8529
   author:
     - Schellekens, Elisabeth
+semlerMoralAgencyConsciousness2024a:
+  type: article
+  title: Moral {Agency} without {Consciousness}
+  language: en
+  volume: 54
+  issue: 5
+  page-range: 403-422
+  url:
+    value: https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/article/moral-agency-without-consciousness/EC15925AD695082E62E242A5506320E5
+    date: 2026-12-30
+  parent:
+    type: periodical
+    title: Canadian Journal of Philosophy
+  date: 2024-07
+  serial-number:
+    doi: 10.1017/can.2025.10008
+    issn: 0045-5091, 1911-0820
+  author:
+    - Semler, Jen
 SonnetAnotherMachine2026:
   type: web
   title: A Sonnet for Another Machine

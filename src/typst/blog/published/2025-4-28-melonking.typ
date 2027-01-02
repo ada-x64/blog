@@ -5,8 +5,8 @@
   date: datetime(year: 2025, month: 4, day: 28),
   tags: ("links",),
   aliases: none,
-  draft: false,
   cover: none,
+  slug: "melonking",
 )
 
 == melonking manifesto

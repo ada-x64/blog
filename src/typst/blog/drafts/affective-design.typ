@@ -5,7 +5,6 @@
   date: datetime(year: 2026, month: 1, day: 4),
   tags: ("design", "affect"),
   aliases: none,
-  draft: true,
   cover: none,
 )
 

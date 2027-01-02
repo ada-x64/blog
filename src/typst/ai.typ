@@ -5,7 +5,6 @@
   date: datetime(year: 2026, month: 12, day: 8),
   tags: "ai",
   aliases: none,
-  draft: false,
   cover: none,
 )
 

@@ -4,8 +4,8 @@
   date: datetime(year: 2025, month: 3, day: 11),
   tags: ("qproj", "devlog", "terrain"),
   aliases: none,
-  draft: false,
   cover: none,
+  slug: "terrain-3",
 )
 
 #link("https://bsky.app/profile/cubething.dev/post/3lk5e7uibh22k")[Bluesky]

@@ -5,8 +5,9 @@
   date: datetime(year: 2026, month: 10, day: 20),
   tags: ("devlog", "qproj", "ai", "math"),
   aliases: none,
-  draft: false,
+
   cover: "/media/terrain-4/2d/12-gallery.png",
+  slug: "terrain-4",
 )
 
 #media(

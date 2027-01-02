@@ -5,8 +5,9 @@
   date: datetime(year: 2026, month: 2, day: 14),
   tags: ("politics", "personal", "links"),
   aliases: none,
-  draft: false,
+
   cover: "/media/silicon-valley-from-above.jpeg",
+  slug: "ai-identity-crises",
 )
 
 #link(

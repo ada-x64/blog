@@ -5,7 +5,6 @@
   date: none,
   tags: ("bevy", "devlog", "inspector"),
   aliases: none,
-  draft: true,
   cover: none,
 )
 

@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 8, day: 12),
   tags: ("architecture", "qproj", "devlog"),
   aliases: ("posts/q_service",),
-  draft: false,
+
   cover: "/media/architecture-2/example-architecture.png",
+  slug: "architecture-2",
 )
 
 #media("/media/architecture-2/github-dark.png")

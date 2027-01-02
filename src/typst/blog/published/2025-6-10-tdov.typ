@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 6, day: 10),
   tags: ("videos", "politics", "identity"),
   aliases: none,
-  draft: false,
+
   cover: "/media/cctv.png",
+  slug: "tdov",
 )
 
 === Trans Day of Vanishing

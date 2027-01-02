@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 6, day: 11),
   tags: ("devlog", "markoff", "bevy"),
   aliases: ("posts/markoff",),
-  draft: false,
+
   cover: "/media/bj6.png",
+  slug: "bevy-jam-6",
 )
 
 #media("/media/bj6.png", caption: "Bevy jam logo")

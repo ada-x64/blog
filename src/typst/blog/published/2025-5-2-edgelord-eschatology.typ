@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 5, day: 2),
   tags: ("links", "ai", "politics"),
   aliases: none,
-  draft: false,
+
   cover: none,
+  slug: "edgelord-eschatology",
 )
 
 == The Endgame of Edgelord Eschatology

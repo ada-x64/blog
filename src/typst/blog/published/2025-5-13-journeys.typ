@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 5, day: 13),
   tags: ("links", "narrative", "politics"),
   aliases: none,
-  draft: false,
+
   cover: "/media/navichet.png",
+  slug: "journeys",
 )
 
 == "Why does every film and TV series seem to have the same plot?"

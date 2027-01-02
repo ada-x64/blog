@@ -12,7 +12,7 @@ import {
 	INDEX_TYP,
 	MAIN_TYP,
 	POSTS_TYP,
-} from "./paths";
+} from "./paths.mts";
 
 const HEADER = "// This file is auto-generated. Do not modify!\n\n";
 
@@ -41,6 +41,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 	const dateMatch = content.match(/date:\s*datetime\(\s*([\s\S]*?)\s*\)/m);
 	const draftMatch = content.match(/draft:\s*(true|false)/);
 	const heroMatch = content.match(/hero:\s*"([^"]*)"/);
+	const slugMatch = content.match(/slug:\s*"([^"]*)"/);
 
 	const title = titleMatch ? titleMatch[1] : "";
 	const description = descMatch ? descMatch[1] : "";
@@ -51,9 +52,10 @@ async function parsePost(filePath: string): Promise<PostData> {
 			: `datetime(${dateStr})`;
 	const draft = draftMatch ? draftMatch[1] === "true" : false;
 	const hero = heroMatch ? heroMatch[1] : "";
+	const slug = slugMatch ? slugMatch[1] : path.basename(filePath, ".typ")
 
 	return {
-		slug: path.basename(filePath, ".typ"),
+		slug,
 		title,
 		description,
 		date,

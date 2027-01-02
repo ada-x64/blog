@@ -4,7 +4,6 @@
   date: none,
   tags: (),
   aliases: none,
-  draft: true,
   cover: none,
 )
 

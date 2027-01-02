@@ -2,7 +2,6 @@
 #show: post.with(
   title: "how to be a software artisan",
   description: "an ideology, or a manifesto of sorts",
-  draft: true,
 )
 
 == intro

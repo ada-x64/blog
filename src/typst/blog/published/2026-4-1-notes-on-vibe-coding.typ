@@ -5,8 +5,8 @@
   date: datetime(year: 2026, month: 4, day: 1),
   tags: ("ai",),
   aliases: none,
-  draft: false,
   cover: none,
+  slug: "notes-on-vibe-coding",
 )
 
 I've read a lot about vibe coding before this and have integrated a browser window with Claude in it to my usual workflow. My work on #link("/blog/draft-q-term.html")[q\_term] wouldn't have been so quick without Copilot giving me very helpful overviews of complicated TE repositories. As a technologist and engineer who enjoys working on puzzles for fun, I'm happy to have a chatbot there to help me with design issues or to implement something I just don't want to do. (Typically a difficult algorithm.) And this isn't too far off from what mathematicians are having agents do, helping them solve #link("https://www.yahoo.com/news/articles/proof-intimidation-ai-confidently-solving-160000252.html")[long-standing problems.] Even giants like #link("https://www.yahoo.com/news/articles/proof-intimidation-ai-confidently-solving-160000252.html")[Terrance Tao] and #link("https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf")[Donald Knuth] are in on the action.

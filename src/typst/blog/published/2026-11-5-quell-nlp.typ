@@ -6,7 +6,8 @@ Philosophy",
   date: datetime(year: 2026, month: 11, day: 5),
   tags: ("qproj", "ai"),
   aliases: none,
-  draft: false,
+
+  slug: "quell-nlp",
 )
 
 had some thoughts today, but I need to share some background first.

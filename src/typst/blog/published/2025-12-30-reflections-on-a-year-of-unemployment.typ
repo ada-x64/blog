@@ -5,8 +5,8 @@
   date: datetime(year: 2025, month: 12, day: 30),
   tags: ("personal",),
   aliases: none,
-  draft: false,
   cover: "/media/12-30-reflections/cover.jpeg",
+  slug: "reflections-on-a-year-of-unemployment",
 )
 
 It has not been the best year for me.

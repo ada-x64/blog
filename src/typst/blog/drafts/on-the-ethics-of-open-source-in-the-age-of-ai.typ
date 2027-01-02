@@ -2,7 +2,6 @@
 #show: post.with(
   title: "On the ethics of open source in the age of AI",
   tags: (),
-  draft: true,
 )
 
 thesis: Common arguments about no longer supporting open source code or migrating to websites such as codeburg or tangled are often conflated. Some people would say that supporting open code is no longer an ethical decision because that open code will be scraped and used to train AI models without consent. It's a valid concern. However I would like to argue that the benefits of an agentic workflow far outweigh the detriments of sharing your code in public and allowing it to be scraped.

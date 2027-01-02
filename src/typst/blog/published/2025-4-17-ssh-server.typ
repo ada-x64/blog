@@ -4,8 +4,8 @@
   date: datetime(year: 2025, month: 4, day: 17),
   tags: ("qproj", "devlog"),
   aliases: none,
-  draft: false,
   cover: none,
+  slug: "ssh-server",
 )
 
 #link(

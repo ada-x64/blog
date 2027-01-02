@@ -4,6 +4,7 @@
   description: "Reflections on intentional process in the agentic era",
   date: datetime(year: 2026, month: 12, day: 29),
   tags: ("ai", "art", "monograph"),
+  slug: "process-art",
 )
 
 I've recently begun writing a #link("https://patreon.com/cubething")[monograph.]

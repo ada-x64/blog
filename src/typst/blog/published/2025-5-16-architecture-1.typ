@@ -5,8 +5,9 @@
   date: datetime(year: 2025, month: 5, day: 16, hour: 17, minute: 0, second: 0),
   tags: ("bevy", "qproj", "architecture"),
   aliases: ("posts/plugin-hierarchies",),
-  draft: false,
+
   cover: "/media/architecture-1/plugin-hierarchy-bsd1-dark.png",
+  slug: "architecture-1",
 )
 
 As you know, #link("/blog/general-introduction.html")[I'm making a game] using the #link("https://bevyengine.org")[bevy game engine].

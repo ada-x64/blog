@@ -4,8 +4,8 @@
   date: datetime(year: 2025, month: 4, day: 30),
   tags: ("devlog", "qproj", "concept"),
   aliases: none,
-  draft: false,
   cover: "/media/field-sketch-4-26-25.jpg",
+  slug: "general-introduction",
 )
 
 #callout(

@@ -4,8 +4,9 @@
   date: datetime(year: 2025, month: 5, day: 16, hour: 17, minute: 0, second: 0),
   tags: ("qproj", "inspector", "devlog"),
   aliases: none,
-  draft: false,
+
   cover: "/media/inspector-1/editor.png",
+  slug: "inspector-1",
 )
 
 == intro
