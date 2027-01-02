@@ -52,7 +52,7 @@ async function parsePost(filePath: string): Promise<PostData> {
 			: `datetime(${dateStr})`;
 	const draft = draftMatch ? draftMatch[1] === "true" : false;
 	const hero = heroMatch ? heroMatch[1] : "";
-	const slug = slugMatch ? slugMatch[1] : path.basename(filePath, ".typ")
+	const slug = slugMatch ? slugMatch[1] : path.basename(filePath, ".typ");
 
 	return {
 		slug,

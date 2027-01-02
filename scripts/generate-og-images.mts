@@ -66,9 +66,10 @@ async function parsePost(filePath: string): Promise<PostData> {
 	const descMatch = content.match(/description:\s*"([^"]*)"/);
 	const draftMatch = content.match(/draft:\s*(true|false)/);
 	const heroMatch = content.match(/hero:\s*"([^"]*)"/);
+	const slugMatch = content.match(/slug:\s*"([^"]*)"/);
 
 	return {
-		slug: path.basename(filePath, ".typ"),
+		slug: slugMatch ? slugMatch[1] : path.basename(filePath, ".typ"),
 		title: titleMatch ? titleMatch[1] : "",
 		description: descMatch ? descMatch[1] : "",
 		draft: draftMatch ? draftMatch[1] === "true" : false,
@@ -92,12 +93,12 @@ function wrap(text: string, maxChars: number, maxLines: number): string[] {
 	let current = "";
 
 	for (const word of words) {
-		if ((current + " " + word).trim().length > maxChars) {
+		if (`${current} ${word}`.trim().length > maxChars) {
 			if (current) lines.push(current.trim());
 			current = word;
 			if (lines.length >= maxLines) break;
 		} else {
-			current = (current + " " + word).trim();
+			current = `${current} ${word}`.trim();
 		}
 	}
 	if (current && lines.length < maxLines) lines.push(current.trim());

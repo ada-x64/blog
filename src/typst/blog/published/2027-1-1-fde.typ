@@ -2,13 +2,15 @@
 #show: post.with(
   title: "What is a Forward Deployed Engineer, anyways?",
   slug: "what-is-an-fde",
-  description: "How do we define the role of a forward-deployed engineer?",
+  description: "Disambiguating the FDE, and thoughts on automation.",
   date: datetime(year: 2027, month: 1, day: 1),
   tags: ("ai", "forward-deployed"),
 )
 
 Palantir, who made this term up, defined the forward-deployed engineer as follows:
-#quote(block: true, attribution: link("https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87")[Palantir Blog])[
+#quote(block: true, attribution: link(
+  "https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87",
+)[Palantir Blog])[
   You can think of a Dev’s focus as “one capability, many customers,” while [an FDE]’s focus is “one customer, many capabilities.”
 ]
 Traditionally, software development solves a class of issues with a single
@@ -99,7 +101,8 @@ judgment is still essential.
 
 #figure(caption: "Illustration of my library ingestion system.")[
   #html.div(class: "mermaid")[
-    #mermaid("
+    #mermaid(
+      "
     flowchart TD
         IN[/\"Downloaded documents\"/] --> Q[\"Watched folder (simple queue)\"]
         Q --> T{\"Heuristic triage\"}
@@ -163,7 +166,7 @@ themselves. And while this is a recursive problem, at least the first layer
 
 Simon Willison, as of EOY 2026,
 #link("https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models")[splits
-LLMs into three major classes,] each of which is a subset of the next. These are
+  LLMs into three major classes,] each of which is a subset of the next. These are
 agent-class, goal-class, and imagination class models. Agentic class models
 are sophisticated enough that they are able to run tools in a loop without much
 if any assistance. These emerged toward the end of 2025 and beginning of 2026.
@@ -177,9 +180,7 @@ emerging class of LLM which he calls the 'imagination class,' powerful enough to
 work with limited information and fill in the gaps in the user's intention. This
 is a very powerful capability, and gets over the goal-class model's
 brute-forcing. It makes them both more capable and somewhat _creative._ (Perhaps
-these models have a built-in sense of #link(
-"https://web.stanford.edu/~cgpotts/teaching/2011-2012/236/materials/ling236-handout-04-02-implicature.pdf",
-)[conversational implicature?])
+these models have a built-in sense of #link("https://web.stanford.edu/~cgpotts/teaching/2011-2012/236/materials/ling236-handout-04-02-implicature.pdf")[conversational implicature?])
 
 These imagination-class models can take a few prompts and turn them into
 self-sustaining software systems, sometimes with better results than the human

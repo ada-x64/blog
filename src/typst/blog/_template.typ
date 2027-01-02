@@ -1,6 +1,6 @@
 #import "../_template.typ": conf, footer
 #import "_posts.typ": posts
-#import "@preview/merman:0.7.0": show-mermaid-blocks, mermaid
+#import "@preview/merman:0.7.0": mermaid, show-mermaid-blocks
 
 #let definition(math, ..rest) = [
   #figure(
@@ -91,7 +91,7 @@
     aliases: aliases,
     cover: cover,
     hero: hero,
-    slug: slug
+    slug: slug,
   ))
   conf(footer: footer(footer_nav: post_navigation(title)))[
     #html.elem("article")[
